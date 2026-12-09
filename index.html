@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberLearn – Introduction to Cybersecurity | مقدمة في الأمن السيبراني</title>
+<style>
+:root{--bg:#0b1020;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#e8ecf8;--mu:#9aa6c7;--ac:#6ee7b7;--ac2:#60a5fa;--bad:#f87171;--ok:#34d399;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;background:radial-gradient(900px 500px at 10% -10%,#1d2b6b55,transparent),radial-gradient(800px 500px at 100% 0,#0d6b5a44,transparent),var(--bg);color:var(--tx);min-height:100vh;line-height:1.65}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 24px;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5;background:#0b1020e6;backdrop-filter:blur(10px)}
+.logo{font-weight:800;font-size:20px;cursor:pointer}.logo span,.g{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hr{display:flex;gap:8px;align-items:center}
+.btn{all:unset;cursor:pointer;padding:9px 16px;border-radius:12px;border:1px solid var(--bd);font-size:14px;font-weight:600;transition:.2s;background:#ffffff0a}
+.btn:hover{border-color:var(--ac2)}.btn.p,.tab.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#06121f;border-color:transparent}
+.btn[disabled]{opacity:.35;cursor:default}
+.wrap{max-width:1050px;margin:0 auto;padding:22px}
+.hero{text-align:center;padding:44px 10px 30px}.hero h1{font-size:clamp(30px,6vw,50px);line-height:1.2}.hero p{color:var(--mu);max-width:560px;margin:14px auto 0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}.card i{font-style:normal;font-size:34px}
+.card h3{font-size:19px}.card small,.mu{color:var(--mu)}
+.bar{height:8px;border-radius:9px;background:#ffffff14;overflow:hidden}.bar div{height:100%;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:.4s}
+.pl{display:flex;justify-content:space-between;font-size:13px;color:var(--mu);margin-bottom:6px}
+section{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:24px;margin-top:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.top h2{font-size:24px}
+.tabs{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}.tab{all:unset;cursor:pointer;padding:9px 16px;border-radius:12px;border:1px solid var(--bd);font-size:14px;font-weight:600}
+.slide{min-height:300px;animation:in .3s}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.slide h2{font-size:27px;margin-bottom:12px}.slide li,.ov li{margin:8px 0;margin-inline-start:22px}.slide p{margin:8px 0}.slide em{color:var(--mu)}
+.key{margin-top:18px;padding:12px 16px;border-inline-start:4px solid var(--ac);background:#6ee7b712;border-radius:12px;font-weight:600}
+.nav{display:flex;align-items:center;justify-content:space-between;margin-top:18px;gap:10px;flex-wrap:wrap}
+.ov{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.ov>div{padding:16px;border-radius:16px;border:1px solid var(--bd);background:#00000022}.ov h4{margin-bottom:6px;color:var(--ac)}
+.q{padding:18px;border-radius:16px;border:1px solid var(--bd);background:#00000022;margin-bottom:14px}
+.q h3{font-size:16px;margin-bottom:10px}.q h3 span{color:var(--ac);margin-inline-end:6px}
+.msg{direction:ltr;text-align:left;padding:10px 14px;border-radius:12px;background:#ffffff0d;margin:8px 0;font-size:14px}
+.opts,.acts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.opt.ok{background:#34d39933;border-color:var(--ok)}.opt.no{background:#f8717133;border-color:var(--bad)}
+.hint,.ans{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;font-size:14px}
+.hint{background:#fbbf2418;border:1px solid #fbbf2455}.ans{background:#34d39918;border:1px solid #34d39955}.show{display:block}
+#drawer{position:fixed;inset-inline-end:0;top:0;bottom:0;width:min(380px,100%);background:#0f1630f2;border-inline-start:1px solid var(--bd);padding:22px;transform:translateX(105%);transition:.3s;z-index:10;display:flex;flex-direction:column;gap:12px}
+[dir=rtl] #drawer{transform:translateX(-105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}
+textarea{flex:1;background:#00000033;color:var(--tx);border:1px solid var(--bd);border-radius:14px;padding:14px;font:inherit;resize:none}
+[dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}
+</style>
+</head>
+<body>
+<header><div class="logo" onclick="home()">🛡️ Cyber<span>Learn</span></div><div class="hr"><button class="btn" id="hb" onclick="home()"></button><button class="btn p" onclick="lang()" id="lb"></button></div></header>
+<div class="wrap" id="app"></div>
+<div id="drawer"><div class="top"><b id="nh"></b><button class="btn" onclick="toggleNotes()">✕</button></div><small class="mu" id="nt"></small><textarea id="note"></textarea></div>
+
+<script>
+/* HOW TO ADD A LESSON: copy one object in LESSONS. Write en{} and ar{} with the same structure.
+   slides:[title,html,keyIdea]  qs:[question,hint,answer]  qm (shared): [optionSet|null, correctIndex, messageIndex?] */
+const UI={
+en:{lang:"العربية",home:"Main menu",hero:"Learn Cybersecurity",heroP:"Interactive lessons with slides, practice questions, hints and your own notes. Pick a session to begin.",ses:"Session",min:"3 hours",start:"Start lesson",cont:"Continue",done:"Completed ✓",over:"Overview",slides:"Slides",qs:"Questions",notes:"Notes",myn:"My notes",ph:"Write your notes for this slide… (saved in your browser)",prog:"Progress",prev:"Previous",next:"Next",pr:"Go to questions",out:"Learning outcomes",flow:"Session flow",del:"Student deliverable",ass:"Assessment",nxt:"Up next",inst:"Instructor",hint:"Hint",ans:"Show answer",a:"Answer:",sl:"Slide",from:"From:",ob:"Questions answered"},
+ar:{lang:"English",home:"القائمة الرئيسية",hero:"تعلّم الأمن السيبراني",heroP:"دروس تفاعلية تضم شرائح وأسئلة تدريبية وتلميحات وملاحظات خاصة بك. اختر جلسة لتبدأ.",ses:"الجلسة",min:"3 ساعات",start:"ابدأ الدرس",cont:"أكمل الدرس",done:"اكتمل ✓",over:"نظرة عامة",slides:"الشرائح",qs:"الأسئلة",notes:"ملاحظات",myn:"ملاحظاتي",ph:"اكتب ملاحظاتك عن هذه الشريحة… (تُحفظ في متصفحك)",prog:"التقدّم",prev:"السابق",next:"التالي",pr:"انتقل إلى الأسئلة",out:"مخرجات التعلّم",flow:"مسار الجلسة",del:"المطلوب من الطالب",ass:"التقييم",nxt:"الجلسة التالية",inst:"المحاضِرة",hint:"تلميح",ans:"إظهار الإجابة",a:"الإجابة:",sl:"الشريحة",from:"من:",ob:"أسئلة تمت الإجابة عنها"}};
+const OPT={
+a:{en:["Threat","Vulnerability","Control","Attack"],ar:["تهديد","ثغرة","ضابط أمان","هجوم"]},
+c:{en:["Confidentiality","Integrity","Availability"],ar:["السرية","سلامة البيانات","التوافر"]},
+m:{en:["Ransomware","Trojan Horse","Phishing","Brute Force Attack"],ar:["برمجيات الفدية","حصان طروادة","التصيّد الاحتيالي","هجوم القوة الغاشمة"]},
+l:{en:["Legitimate","Suspicious","Phishing"],ar:["سليمة","مشبوهة","تصيّد احتيالي"]}};
+const MSG=[
+["security@netf1ix-support.com","Dear Customer, your account is suspended due to billing failure. Update your payment info immediately within 24 hours: [Click Here]."],
+["Vodafone Egypt (Official Short code)","Your Vodafone Cash transfer of 200 EGP was successful. Current balance is 1,450 EGP. For support, call 888."],
+["hr-department@auc-edu-portal-example.com","Urgent update required from all staff. Please log in using your university credentials to verify your annual tax forms on our external link."],
+["support@apple-id-verify-secure.com","Your Apple ID was used to sign in from a new device in Russia. If this wasn't you, click here immediately to secure your account."],
+["Local University Library (library@university.edu)","Dear Student, your borrowed book 'Introduction to Cybersecurity' is due in 3 days. You can renew it online through your student portal."],
+["delivery-update@fedex-express-track.net","Package delivery failed due to missing street number. Pay 15 EGP customs fee via this link to reschedule delivery."],
+["admin@microsoft-security-alert-center.com","Critical security alert: Your enterprise password will expire today. Click here to keep your current password."],
+["Bank Customer Care (Official SMS)","Dear Customer, your purchase of 500 EGP at Carrefour was authorized successfully. For inquiries, call the number on the back of your card."],
+["billing-department@amazon-eg-rewards.com","Dear Valued Customer, you have been selected to receive a 1,000 EGP shopping voucher as a loyalty reward! To claim your voucher, click the link below and enter your banking card details within the next 2 hours before the offer expires."]];
+
+const LESSONS=[
+{icon:"🔐",qm:[["a",1],["a",2],["c",1],null,null,null],
+en:{title:"Cybersecurity Foundations",sub:"Core concepts, the CIA Triad and why security matters",
+out:["Define cybersecurity in simple terms and name what needs protection","Understand the core concepts: Asset, Threat, Vulnerability and Risk","Explain confidentiality, integrity and availability (CIA)","Recognize that security means people, process and technology"],
+flow:["Welcome + diagnostic","Foundations","Terminology","Break","CIA + people/process/technology","Scenario activity","Debrief + quiz","Exit ticket"],
+del:"Completed scenario worksheet",ass:"3-question exit quiz + a one-minute explanation of the CIA Triad",nxt:"Session 2 — Cyber Threats & Attack Landscape",
+slides:[
+["What is cybersecurity?","<p>The practice of protecting <b>systems, networks, programs, devices and data</b> from digital attacks, unauthorized access, damage or theft.</p><p><em>Analogy: you lock your front door and install cameras; cybersecurity is your digital lock.</em></p><ul><li><b>Personal data:</b> passwords, photos, ID numbers, messages</li><li><b>Accounts:</b> email, social media, banking apps</li><li><b>Devices:</b> smartphones, laptops, home routers</li></ul>","Cybersecurity protects what matters in the digital world."],
+["Security vocabulary","<ul><li><b>Asset:</b> something of value that needs protection</li><li><b>Threat:</b> anything that can cause harm (hacker, malware, phishing, human error). A threat does not mean an attack has already happened.</li><li><b>Vulnerability:</b> a weakness that can be exploited (weak password, unpatched software)</li><li><b>Attack:</b> an attempt to exploit a weakness to cause harm</li><li><b>Risk:</b> the possibility that a threat exploits a vulnerability and causes impact</li></ul>","A threat meets a vulnerability: risk to an asset."],
+["Attack chain & controls","<p><b>Vulnerability → Exploitation → Attack → Impact</b><br>Weak password → account compromise → unauthorized access → data exposure</p><p><b>Controls</b> prevent, detect or reduce impact:</p><ul><li>Weak password → strong password</li><li>No MFA → enable MFA</li><li>Outdated software → security updates</li><li>Suspicious email → awareness + verification</li><li>Data loss → backups</li></ul>","Four questions: What are we protecting? Who could harm it? What could happen? How do we reduce the risk?"],
+["The CIA Triad","<ul><li><b>Confidentiality:</b> only authorized people access sensitive information (a private WhatsApp message)</li><li><b>Integrity:</b> data is accurate and not tampered with (your bank balance)</li><li><b>Availability:</b> systems are accessible when needed (an ATM at 2 AM)</li></ul><p><em>Online banking: only you access the account, balances stay accurate, the account works when needed.</em></p>","Every incident harms at least one of C, I or A."],
+["People, Process, Technology","<ul><li><b>People:</b> the first line of defense, or the weakest link if untrained</li><li><b>Process:</b> rules and procedures (lock your screen when you leave your desk)</li><li><b>Technology:</b> antivirus, firewalls, encryption</li></ul>","Good security needs all three."]],
+qs:[
+["A weak password is a:","It is a weakness that can be exploited, not the one doing the harm.","Vulnerability."],
+["Multi-factor authentication (MFA) is an example of a:","It is a measure used to reduce risk.","Control."],
+["Someone changes your bank balance without authorization. Which CIA property is affected?","The data is no longer accurate or trustworthy.","Integrity (data was altered without authorization)."],
+["Scenario A: Sarah leaves her laptop unlocked; her younger brother deletes half of her school project. Identify the asset, threat, vulnerability and CIA element.","What was changed, who touched it, and what did Sarah forget to do?","Asset: the school project / laptop. Threat: unauthorized access (brother altering the file). Vulnerability: laptop left unlocked and unattended. CIA: Integrity."],
+["Scenario B: A criminal sends a fake text pretending to be the mobile provider and tricks a user into revealing their online banking password. Identify the asset, threat, vulnerability and CIA element.","A secret ended up in the wrong hands.","Asset: online banking account and credentials. Threat: social engineering / phishing attacker. Vulnerability: human trust, lack of phishing awareness. CIA: Confidentiality."],
+["Scenario C: A university server crashes before final exams because too many students log in at once, with no proper scaling. Identify the asset, threat, vulnerability and CIA element.","Students cannot reach the system when they need it.","Asset: exam submission portal / server. Threat: traffic surge / overload. Vulnerability: inadequate capacity, no load balancing. CIA: Availability."]]},
+ar:{title:"أساسيات الأمن السيبراني",sub:"المفاهيم الأساسية وثالوث CIA وأهمية الأمان في حياتنا",
+out:["تعريف الأمن السيبراني بعبارات بسيطة وتحديد ما يحتاج إلى حماية","فهم المفاهيم الأساسية: الأصل والتهديد والثغرة والمخاطر","شرح السرية وسلامة البيانات والتوافر (ثالوث CIA)","إدراك أن الأمان يقوم على الأشخاص والعمليات والتقنية"],
+flow:["الترحيب والاختبار التشخيصي","الأساسيات","المصطلحات","استراحة","ثالوث CIA والأشخاص/العمليات/التقنية","نشاط السيناريوهات","مراجعة واختبار قصير","تذكرة الخروج"],
+del:"ورقة عمل السيناريوهات مكتملة",ass:"اختبار خروج من 3 أسئلة + شرح ثالوث CIA في دقيقة واحدة",nxt:"الجلسة 2 — التهديدات السيبرانية وبيئة الهجمات",
+slides:[
+["ما هو الأمن السيبراني؟","<p>هو ممارسة حماية <b>الأنظمة والشبكات والبرامج والأجهزة والبيانات</b> من الهجمات الرقمية والوصول غير المصرّح به والتلف أو السرقة.</p><p><em>تشبيه: كما تقفل باب بيتك وتركّب كاميرات مراقبة، فالأمن السيبراني هو قفلك الرقمي.</em></p><ul><li><b>البيانات الشخصية:</b> كلمات المرور والصور وأرقام الهوية والرسائل</li><li><b>الحسابات:</b> البريد الإلكتروني ووسائل التواصل وتطبيقات البنوك</li><li><b>الأجهزة:</b> الهواتف الذكية والحواسيب وأجهزة الراوتر المنزلية</li></ul>","الأمن السيبراني يحمي كل ما له قيمة في العالم الرقمي."],
+["مصطلحات الأمان","<ul><li><b>الأصل (Asset):</b> كل ما له قيمة ويحتاج إلى حماية</li><li><b>التهديد (Threat):</b> أي شيء قد يسبب ضررًا (مخترق، برمجية خبيثة، تصيّد، خطأ بشري). وجود التهديد لا يعني أن هجومًا قد وقع.</li><li><b>الثغرة (Vulnerability):</b> نقطة ضعف يمكن استغلالها (كلمة مرور ضعيفة، برامج غير محدّثة)</li><li><b>الهجوم (Attack):</b> محاولة لاستغلال نقطة ضعف لإلحاق الضرر</li><li><b>الخطر (Risk):</b> احتمال أن يستغل تهديدٌ ثغرةً فيحدث أثر غير مرغوب فيه</li></ul>","عندما يلتقي التهديد بالثغرة ينشأ خطر على الأصل."],
+["سلسلة الهجوم وضوابط الأمان","<p><b>ثغرة ← استغلال ← هجوم ← أثر</b><br>كلمة مرور ضعيفة ← اختراق الحساب ← وصول غير مصرّح به ← انكشاف البيانات</p><p><b>ضوابط الأمان</b> تمنع المشكلات أو تكشفها أو تقلل أثرها:</p><ul><li>كلمة مرور ضعيفة ← كلمة مرور قوية</li><li>غياب المصادقة متعددة العوامل ← تفعيلها</li><li>برامج قديمة ← تحديثات أمنية</li><li>بريد مشبوه ← وعي وتحقق</li><li>فقدان البيانات ← نسخ احتياطي</li></ul>","أربعة أسئلة: ما الذي نحميه؟ من قد يؤذيه؟ ماذا قد يحدث؟ كيف نقلل الخطر؟"],
+["ثالوث CIA","<ul><li><b>السرية (Confidentiality):</b> لا يطّلع على المعلومات الحساسة إلا المصرّح لهم (رسالة واتساب خاصة)</li><li><b>سلامة البيانات (Integrity):</b> البيانات دقيقة وكاملة ولم يعبث بها أحد (رصيدك البنكي)</li><li><b>التوافر (Availability):</b> الأنظمة متاحة للمستخدمين المصرّح لهم عند الحاجة (صراف آلي يعمل في الثانية فجرًا)</li></ul><p><em>في الخدمات المصرفية: لا يدخل الحساب إلا صاحبه، وتبقى الأرصدة صحيحة، ويعمل الحساب عند الحاجة.</em></p>","كل حادثة أمنية تضرّ بواحد على الأقل من: السرية أو السلامة أو التوافر."],
+["الأشخاص والعمليات والتقنية","<ul><li><b>الأشخاص:</b> خط الدفاع الأول، أو أضعف حلقة إذا لم يُدرَّبوا</li><li><b>العمليات:</b> القواعد والسياسات والإجراءات (قفل الشاشة كلما غادرت مكتبك)</li><li><b>التقنية:</b> مضادات الفيروسات وجدران الحماية والتشفير</li></ul>","الأمان الجيد يحتاج إلى الثلاثة معًا."]],
+qs:[
+["كلمة المرور الضعيفة تُعدّ:","هي نقطة ضعف يمكن استغلالها، وليست هي من يُحدث الضرر.","ثغرة."],
+["المصادقة متعددة العوامل (MFA) مثال على:","هي إجراء يُستخدم لتقليل الخطر.","ضابط أمان."],
+["قام شخص بتغيير رصيدك البنكي دون تصريح. أي عنصر من ثالوث CIA تأثّر؟","لم تعد البيانات دقيقة ولا موثوقة.","سلامة البيانات (Integrity)، لأن البيانات عُدّلت دون تصريح."],
+["السيناريو أ: تركت سارة حاسوبها مفتوحًا دون قفل، فحذف أخوها الأصغر نصف مشروعها الدراسي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","ما الذي تغيّر؟ ومن عبث به؟ وماذا نسيت سارة أن تفعل؟","الأصل: مشروع سارة الدراسي / الحاسوب. التهديد: وصول غير مصرّح به (تعديل الأخ للملف). الثغرة: ترك الحاسوب مفتوحًا دون رقابة. العنصر المتأثر: سلامة البيانات."],
+["السيناريو ب: أرسل مجرم إلكتروني رسالة نصية مزيفة منتحلًا صفة مزوّد خدمة الهاتف المحمول، وخدع مستخدمًا ليكشف كلمة مرور حسابه المصرفي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","سرّ وصل إلى شخص غير مخوّل.","الأصل: الحساب المصرفي وبيانات الدخول. التهديد: مهاجم يستخدم الهندسة الاجتماعية / التصيّد. الثغرة: الثقة البشرية وقلة الوعي برسائل التصيّد. العنصر المتأثر: السرية."],
+["السيناريو ج: تعطّل خادم الجامعة قبل الامتحانات النهائية لأن عددًا كبيرًا من الطلاب سجّلوا الدخول في وقت واحد دون توسعة مناسبة للخادم. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","لم يستطع الطلاب الوصول إلى النظام وقت حاجتهم إليه.","الأصل: بوابة تسليم الامتحانات / الخادم. التهديد: ازدحام مفاجئ في الدخول (حمل زائد). الثغرة: سعة غير كافية أو غياب موازنة الأحمال. العنصر المتأثر: التوافر."]]}},
+
+{icon:"🦠",qm:[null,null,null,null,["m",1],["m",3],["m",0],["m",2]],
+en:{title:"Cyber Threats & Attack Landscape",sub:"Who attacks, how they attack, and what the impact looks like",
+out:["Recognize common attacker categories (awareness level)","Differentiate malware types and attack categories","Explain the attack chain: Vulnerability → Exploit → Attack → Impact","Identify likely consequences of common incidents"],
+flow:["Recap + warm-up","Threat actors","Malware","Break","Common attack types","Attacks + vulnerability/exploit","Real-world case study","Debrief"],
+del:"Completed threat/impact matrix",ass:"Scenario-based matching exercise",nxt:"Session 3 — Social Engineering & Phishing",
+slides:[
+["Who are the attackers?","<p>A <b>threat actor</b> is a person or group that can turn a threat into harm. Understanding motives helps predict methods.</p><ul><li><b>Cybercriminals:</b> money and extortion (stealing card databases)</li><li><b>Hacktivists:</b> political or social statements (taking down a website in protest)</li><li><b>Insiders:</b> employees or authorized users who misuse access, accidentally or maliciously</li><li><b>Nation-state actors:</b> espionage or attacks on critical infrastructure</li></ul>","Different attackers, different motives."],
+["Malware","<ul><li><b>Virus:</b> attaches to a legitimate file and needs a human to run it (Party_Invitation.doc.exe)</li><li><b>Worm:</b> self-replicates across networks (SQL Slammer, 2003)</li><li><b>Trojan Horse:</b> disguised as helpful software, installs a backdoor</li><li><b>Ransomware:</b> encrypts files and demands payment (WannaCry)</li><li><b>Keyloggers & Spyware:</b> silently record keystrokes and activity</li></ul>","Malware is software built to cause harm."],
+["Common attack methods","<ul><li><b>Phishing:</b> a fake message with a fake link</li><li><b>Credential stuffing:</b> leaked passwords tried on other sites, because people reuse passwords</li><li><b>Man-in-the-Middle:</b> a fake public Wi-Fi like “Airport Free Wi-Fi” intercepts your data</li><li><b>Brute force:</b> software tries millions of password combinations</li></ul>","Common attack types."],
+["The attack chain","<p><b>Vulnerability → Exploit → Attack → Impact</b></p><p><em>Back door left open (vulnerability), fake key (exploit), thief enters (attack), TV and money stolen (impact).</em></p>","Break the chain early and the impact never happens."],
+["Case study: WannaCry 2017","<p>Infected <b>200,000+ computers in 150 countries</b> within hours and forced UK NHS hospitals to cancel surgeries.</p><ul><li><b>Vulnerability:</b> outdated Windows without security updates</li><li><b>Exploit:</b> a worm spread automatically with no user action</li><li><b>Impact:</b> shutdowns, lost data access, ransom demands</li></ul>","Always keep systems updated and keep regular backups."]],
+qs:[
+["Card 1: An external hacker exploits an unpatched server flaw and accesses a retailer's customer credit card database. Classify the threat type, target and impact.","Who attacks from outside, and what valuable data do they get?","Threat: external cybercriminal / server exploit. Target: customer database. Impact: financial and reputational loss."],
+["Card 2: A university employee gets an official-looking email saying their password expires in 2 hours and enters credentials on a fake Microsoft login page.","It tricks a person, not a system.","Threat: phishing / social engineering. Target: employee credentials. Impact: unauthorized network access."],
+["Card 3: A disgruntled former IT contractor deletes vital company database backups before leaving.","The attacker already had legitimate access.","Threat: insider threat. Target: database and backups. Impact: operational disruption."],
+["Card 4: A laptop infected with malicious code encrypts all local project files until a digital currency payment is sent.","Files locked, payment demanded.","Threat: ransomware. Target: local files. Impact: operational downtime and extortion."],
+["A program disguises itself as a useful game but installs hidden backdoors once opened.","Think of the wooden horse in the story.","Trojan Horse."],
+["An automated script tries thousands of common password combinations per second.","It relies on raw guessing power.","Brute Force Attack."],
+["Malicious software locks all files on a computer and demands digital currency for the decryption key.","The name hints at a ransom.","Ransomware."],
+["A deceptive email tricks a user into revealing their bank login details.","Attackers “fish” for your information.","Phishing."]]},
+ar:{title:"التهديدات السيبرانية وبيئة الهجمات",sub:"من يهاجم؟ وكيف يهاجم؟ وما حجم الأثر؟",
+out:["التعرّف على فئات المهاجمين الشائعة (على مستوى التوعية)","التمييز بين أنواع البرمجيات الخبيثة وفئات الهجمات","شرح سلسلة الهجوم: ثغرة ← استغلال ← هجوم ← أثر","تحديد النتائج المحتملة للحوادث الشائعة"],
+flow:["مراجعة وتهيئة","جهات التهديد","البرمجيات الخبيثة","استراحة","أنواع الهجمات الشائعة","الهجمات والثغرات والاستغلال","دراسة حالة واقعية","مراجعة ختامية"],
+del:"مصفوفة التهديد والأثر مكتملة",ass:"تمرين مطابقة قائم على السيناريوهات",nxt:"الجلسة 3 — الهندسة الاجتماعية والتصيّد الاحتيالي",
+slides:[
+["من هم المهاجمون؟","<p><b>جهة التهديد</b> هي فرد أو مجموعة قادرة على تحويل التهديد إلى ضرر. وفهم دوافعها يساعدنا على توقّع أساليبها.</p><ul><li><b>مجرمو الإنترنت:</b> دافعهم المال والابتزاز (سرقة قواعد بيانات البطاقات)</li><li><b>الناشطون السيبرانيون (Hacktivists):</b> دافعهم سياسي أو اجتماعي (إسقاط موقع حكومي احتجاجًا)</li><li><b>المطّلعون من الداخل (Insiders):</b> موظفون أو مستخدمون مخوّلون يسيئون استخدام صلاحياتهم عن قصد أو بالخطأ</li><li><b>جهات ترعاها دول:</b> تجسس أو استهداف للبنية التحتية الحيوية</li></ul>","مهاجمون مختلفون، ودوافع مختلفة."],
+["البرمجيات الخبيثة","<ul><li><b>الفيروس:</b> يلتصق بملف سليم ويحتاج إلى تشغيل بشري (Party_Invitation.doc.exe)</li><li><b>الدودة:</b> تنسخ نفسها وتنتشر عبر الشبكات تلقائيًا (SQL Slammer عام 2003)</li><li><b>حصان طروادة:</b> يتنكّر في صورة برنامج مفيد ويزرع باب خلفيًا</li><li><b>برمجيات الفدية:</b> تشفّر الملفات وتطلب مبلغًا للإفراج عنها (WannaCry)</li><li><b>برمجيات التجسس وتسجيل المفاتيح:</b> تسجّل ما تكتبه ونشاطك بصمت</li></ul>","البرمجية الخبيثة برنامج صُمّم لإلحاق الضرر."],
+["أساليب الهجوم الشائعة","<ul><li><b>التصيّد الاحتيالي:</b> رسالة مزيفة برابط مزيف</li><li><b>حشو بيانات الاعتماد:</b> تجربة كلمات مرور مسرّبة على مواقع أخرى لأن الناس يعيدون استخدام كلمات المرور</li><li><b>هجوم الرجل في المنتصف:</b> شبكة واي فاي عامة مزيفة مثل «Airport Free Wi-Fi» تعترض بياناتك</li><li><b>القوة الغاشمة:</b> برنامج يجرّب ملايين التركيبات لكلمة المرور</li></ul>","أنواع الهجمات الشائعة."],
+["سلسلة الهجوم","<p><b>ثغرة ← استغلال ← هجوم ← أثر</b></p><p><em>الباب الخلفي مفتوح (ثغرة)، ومفتاح مزيف (استغلال)، واللص يدخل (هجوم)، وسرقة التلفاز والمال (أثر).</em></p>","اقطع السلسلة مبكرًا ولن يقع الأثر."],
+["دراسة حالة: WannaCry عام 2017","<p>أصاب <b>أكثر من 200,000 حاسوب في 150 دولة</b> خلال ساعات، واضطرت مستشفيات هيئة الخدمات الصحية البريطانية (NHS) إلى إلغاء عمليات جراحية.</p><ul><li><b>الثغرة:</b> أنظمة ويندوز قديمة دون تحديثات أمنية</li><li><b>الاستغلال:</b> دودة انتشرت تلقائيًا دون تدخل المستخدم</li><li><b>الأثر:</b> توقف كامل للأعمال وفقدان الوصول إلى البيانات ومطالب فدية</li></ul>","حدّث أنظمتك دائمًا واحتفظ بنسخ احتياطية منتظمة."]],
+qs:[
+["البطاقة 1: يستغل مخترق خارجي ثغرة في خادم غير محدّث ويصل إلى قاعدة بيانات بطاقات العملاء في شركة تجزئة. حدّد نوع التهديد والهدف والأثر.","من يهاجم من الخارج؟ وما البيانات القيّمة التي يحصل عليها؟","التهديد: مجرم إلكتروني خارجي / استغلال ثغرة في الخادم. الهدف: قاعدة بيانات العملاء. الأثر: خسائر مالية وإضرار بالسمعة."],
+["البطاقة 2: يتلقى موظف في جامعة بريدًا يبدو رسميًا يفيد بأن كلمة مروره ستنتهي صلاحيتها خلال ساعتين، فيُدخل بياناته في صفحة دخول مزيفة تشبه صفحة مايكروسوفت.","الخدعة موجّهة إلى الشخص لا إلى النظام.","التهديد: تصيّد احتيالي / هندسة اجتماعية. الهدف: بيانات دخول الموظف. الأثر: وصول غير مصرّح به إلى الشبكة."],
+["البطاقة 3: يحذف مقاول سابق ساخط من قسم تقنية المعلومات النسخ الاحتياطية المهمة لقاعدة بيانات الشركة قبل مغادرته.","المهاجم كانت لديه صلاحيات مشروعة من قبل.","التهديد: تهديد من الداخل (Insider). الهدف: قاعدة البيانات والنسخ الاحتياطية. الأثر: تعطّل العمليات."],
+["البطاقة 4: حاسوب مصاب بشيفرة خبيثة يشفّر جميع ملفات المشروع المحلية حتى يُدفع مبلغ بعملة رقمية.","ملفات مقفلة ومبلغ مطلوب.","التهديد: برمجيات الفدية. الهدف: الملفات المحلية. الأثر: توقف العمل وابتزاز مالي."],
+["برنامج يتنكّر في صورة لعبة مفيدة، لكنه يزرع أبوابًا خلفية خفية بمجرد تشغيله.","تذكّر الحصان الخشبي في القصة.","حصان طروادة."],
+["سكربت آلي يجرّب آلاف التركيبات الشائعة لكلمات المرور في الثانية.","يعتمد على قوة التخمين الهائلة.","هجوم القوة الغاشمة."],
+["برنامج خبيث يقفل جميع ملفات الحاسوب ويطلب عملة رقمية مقابل مفتاح فك التشفير.","اسمه يشير إلى مبلغ يُطلب لإعادة الملفات.","برمجيات الفدية."],
+["بريد خادع يخدع المستخدم ليكشف بيانات دخول حسابه المصرفي.","المهاجمون «يصطادون» معلوماتك.","التصيّد الاحتيالي."]]}},
+
+{icon:"🎣",qm:[["l",2,0],["l",0,1],["l",2,2],["l",2,3],["l",0,4],["l",2,5],["l",2,6],["l",0,7],[null,null,8]],
+en:{title:"Social Engineering & Phishing",sub:"Spot the manipulation, investigate the message, choose the safe action",
+out:["Define social engineering and explain why humans are targeted as the “weakest link”","Identify the core psychological triggers with concrete examples","Distinguish between the different forms of phishing","Investigate suspicious messages with a repeatable verification checklist"],
+flow:["Recap + live poll","Social engineering","Core psychological triggers","Break","Phishing types","Warning signs","Investigation lab","Debrief"],
+del:"Phishing red-flag checklist + classified examples",ass:"Individual analysis of one unseen message",nxt:"Session 4 — Identity, Passwords & MFA",
+slides:[
+["What is social engineering?","<p>Manipulating people into giving up confidential information, performing unsafe actions or bypassing security controls through <b>psychological trickery</b>. It exploits trust, emotions and helpfulness.</p><ul><li>A fake “IT” caller asks for your password to fix an urgent error</li><li><b>Tailgating:</b> someone in a delivery uniform waits at a secure door and a kind employee holds it open without checking an ID badge</li></ul>","Attackers hack people before they hack systems."],
+["Psychological triggers","<ul><li><b>Urgency:</b> “Your account will be closed in 30 minutes!”</li><li><b>Authority & fear:</b> a fake tax authority threatens arrest unless you pay</li><li><b>Greed & curiosity:</b> “You won a smartphone! Click to claim.”</li><li><b>Helpfulness:</b> a “colleague” stranded abroad urgently needs money</li></ul>","Emotions are used to bypass rational thinking."],
+["Types of phishing","<ul><li><b>Phishing (email):</b> a fake “Netflix payment failed” email with a fake login page</li><li><b>Smishing (SMS):</b> a fake DHL text asking you to “update your address”</li><li><b>Vishing (voice):</b> an automated call: “press 1 to speak to a fraud specialist”</li><li><b>Whaling / CEO fraud:</b> targets executives, or pretends to be one, to approve wire transfers</li></ul>","Same trick, different channel."],
+["Warning signs","<ul><li><b>Generic greeting:</b> “Dear Customer”</li><li><b>Suspicious sender:</b> support@paypa1.com (number 1 instead of the letter l)</li><li><b>Unusual requests:</b> passwords, PINs or card details through a link</li><li>Urgency, threats, or a reward that is too good to be true</li></ul>","Always check the sender domain carefully."],
+["STOP → CHECK → VERIFY → REPORT","<ul><li><b>STOP:</b> do not click, open attachments or reply when you feel rushed</li><li><b>CHECK:</b> sender address, urgency, unusual requests</li><li><b>VERIFY:</b> confirm through an independent official channel (call the official number or type the website yourself)</li><li><b>REPORT:</b> tell your IT department or use the official “Report phishing” tool</li></ul>","Your repeatable verification checklist."]],
+qs:[
+["Classify this message as Legitimate, Suspicious or Phishing.","Look closely at the domain spelling and the greeting.","Phishing. Misspelled domain (netf1ix uses the number 1), generic greeting, urgency."],
+["Classify this message.","No link, no threat, no request for information.","Legitimate. Official short code, standard transaction notice, directs you to the official helpline 888."],
+["Classify this message.","Is the domain really the university's? What is the link asking for?","Phishing / Suspicious. Suspicious external domain, high urgency, asks for credentials through an external link."],
+["Classify this message.","Which trigger is used: fear or greed?","Phishing. Deceptive sender domain and fear of an unauthorized login to steal credentials."],
+["Classify this message.","Check the domain, the tone and whether there is any pressure.","Legitimate. Official .edu domain, normal reminder, no threats or strange links."],
+["Classify this message.","Would a real courier collect fees through a domain like this?","Phishing (smishing/email). Suspicious tracking domain, small fee requested through an unverified link."],
+["Classify this message.","Is that really Microsoft's domain?","Phishing. Fake Microsoft security domain trying to harvest corporate credentials."],
+["Classify this message.","Does it ask you to click or share anything?","Legitimate. Official notification, no links, no password requests, refers you to the number on your card."],
+["Final assessment: classify this unseen message, give your evidence and the recommended action.","Count the red flags: domain, reward, deadline and what it asks for.","Phishing. Evidence: sender domain is not Amazon's official domain, an unsolicited too-good-to-be-true reward, artificial urgency (2 hours), and a request for banking card details. Action: do not click, do not enter card details, delete and report the message."]]},
+ar:{title:"الهندسة الاجتماعية والتصيّد الاحتيالي",sub:"اكتشف التلاعب، وافحص الرسالة، واختر الإجراء الآمن",
+out:["تعريف الهندسة الاجتماعية وشرح سبب استهداف البشر بوصفهم «أضعف حلقة»","تحديد الدوافع النفسية الأساسية التي يستغلها المهاجمون مع أمثلة","التمييز بين أشكال التصيّد الاحتيالي المختلفة","فحص الرسائل المشبوهة بقائمة تحقق قابلة للتكرار"],
+flow:["مراجعة واستطلاع مباشر","الهندسة الاجتماعية","الدوافع النفسية الأساسية","استراحة","أنواع التصيّد","علامات التحذير","مختبر التحقيق في التصيّد","مراجعة ختامية"],
+del:"قائمة تحقق بعلامات التصيّد + أمثلة مصنّفة",ass:"تحليل فردي لرسالة لم يسبق عرضها",nxt:"الجلسة 4 — الهوية وكلمات المرور والمصادقة متعددة العوامل",
+slides:[
+["ما هي الهندسة الاجتماعية؟","<p>هي التلاعب بالأشخاص لدفعهم إلى كشف معلومات سرية أو القيام بتصرفات غير آمنة أو تجاوز ضوابط الأمان، عبر <b>الخداع النفسي</b>. وهي تستغل الثقة والعواطف والرغبة في المساعدة.</p><ul><li>متصل ينتحل صفة «قسم تقنية المعلومات» ويطلب كلمة مرورك لإصلاح «عطل عاجل»</li><li><b>التسلل خلف شخص مخوّل (Tailgating):</b> شخص يرتدي زي توصيل ينتظر عند باب مؤمَّن، فيمسك له موظف لطيف الباب دون التحقق من بطاقته</li></ul>","المهاجمون يخترقون الأشخاص قبل أن يخترقوا الأنظمة."],
+["الدوافع النفسية","<ul><li><b>الاستعجال:</b> «سيُغلق حسابك خلال 30 دقيقة!»</li><li><b>السلطة والخوف:</b> جهة ضرائب مزيفة تهدد بالاعتقال ما لم تدفع</li><li><b>الطمع والفضول:</b> «ربحت هاتفًا ذكيًا! اضغط لاستلامه»</li><li><b>الرغبة في المساعدة:</b> «زميل» عالق في الخارج يحتاج إلى مال بشكل عاجل</li></ul>","تُستخدم العواطف لتعطيل التفكير المنطقي."],
+["أنواع التصيّد الاحتيالي","<ul><li><b>التصيّد عبر البريد الإلكتروني:</b> بريد مزيف «فشل دفع اشتراك Netflix» برابط إلى صفحة دخول مزيفة</li><li><b>التصيّد عبر الرسائل النصية (Smishing):</b> رسالة مزيفة باسم DHL تطلب «تحديث العنوان»</li><li><b>التصيّد الصوتي عبر الهاتف (Vishing):</b> اتصال آلي: «اضغط 1 للتحدث مع أخصائي الاحتيال»</li><li><b>التصيّد الموجّه لكبار المسؤولين (Whaling) / احتيال المدير التنفيذي:</b> يستهدف المديرين أو ينتحل صفتهم لاعتماد تحويلات مالية</li></ul>","الخدعة نفسها، والقناة مختلفة."],
+["علامات التحذير","<ul><li><b>تحية عامة:</b> «عزيزي العميل»</li><li><b>مرسل مشبوه:</b> support@paypa1.com (الرقم 1 بدل الحرف l)</li><li><b>طلبات غير معتادة:</b> كلمات مرور أو أرقام سرية أو بيانات بطاقة عبر رابط</li><li>استعجال أو تهديد أو مكافأة تبدو أجمل من أن تكون حقيقية</li></ul>","دقّق دائمًا في نطاق المرسل (الدومين)."],
+["أوقف ← افحص ← تحقق ← أبلغ","<ul><li><b>أوقف:</b> لا تضغط على الروابط ولا تفتح المرفقات ولا ترد عندما تشعر بالاستعجال</li><li><b>افحص:</b> عنوان المرسل، والاستعجال، والطلبات غير المعتادة</li><li><b>تحقق:</b> تأكد عبر قناة رسمية مستقلة (اتصل بالرقم الرسمي أو اكتب عنوان الموقع بنفسك)</li><li><b>أبلغ:</b> أخبر قسم تقنية المعلومات أو استخدم أداة «الإبلاغ عن التصيّد» الرسمية</li></ul>","قائمة التحقق التي يمكنك تكرارها في كل مرة."]],
+qs:[
+["صنّف هذه الرسالة: سليمة أم مشبوهة أم تصيّد احتيالي؟","دقّق في كتابة النطاق (الدومين) وفي التحية.","تصيّد احتيالي: النطاق مكتوب بشكل خاطئ (netf1ix بالرقم 1)، وتحية عامة، واستعجال."],
+["صنّف هذه الرسالة.","لا يوجد رابط ولا تهديد ولا طلب معلومات.","سليمة: رقم مختصر رسمي، وإشعار عملية اعتيادي، ويحيلك إلى خط الدعم الرسمي 888."],
+["صنّف هذه الرسالة.","هل النطاق فعلًا يخص الجامعة؟ وماذا يطلب الرابط؟","تصيّد احتيالي / مشبوهة: نطاق خارجي مشبوه، واستعجال شديد، وطلب بيانات الدخول عبر رابط خارجي."],
+["صنّف هذه الرسالة.","أي دافع نفسي مستخدم: الخوف أم الطمع؟","تصيّد احتيالي: نطاق مرسل خادع، وإثارة الخوف من تسجيل دخول غير مصرّح به لسرقة بيانات الدخول."],
+["صنّف هذه الرسالة.","افحص النطاق والأسلوب وهل هناك أي ضغط.","سليمة: نطاق جامعي رسمي (.edu)، وتذكير اعتيادي، دون تهديدات أو روابط غريبة."],
+["صنّف هذه الرسالة.","هل تحصّل شركة شحن حقيقية رسومًا عبر نطاق كهذا؟","تصيّد احتيالي (رسائل نصية/بريد): نطاق تتبّع مشبوه، وطلب رسوم صغيرة عبر رابط غير موثوق."],
+["صنّف هذه الرسالة.","هل هذا فعلًا نطاق مايكروسوفت؟","تصيّد احتيالي: نطاق مزيف لتنبيهات مايكروسوفت يحاول سرقة بيانات الدخول المؤسسية."],
+["صنّف هذه الرسالة.","هل تطلب منك الضغط على شيء أو مشاركة معلومات؟","سليمة: إشعار مصرفي رسمي، بلا روابط ولا طلب لكلمات المرور، وتحيلك إلى الرقم المطبوع خلف البطاقة."],
+["التقييم النهائي: صنّف هذه الرسالة التي لم يسبق عرضها، واذكر الأدلة والإجراء الموصى به.","عدّ علامات التحذير: النطاق، والمكافأة، والمهلة، وما تطلبه الرسالة.","تصيّد احتيالي. الأدلة: نطاق المرسل ليس النطاق الرسمي لأمازون، ومكافأة غير متوقعة أجمل من أن تكون حقيقية، واستعجال مصطنع (ساعتان)، وطلب بيانات بطاقة مصرفية. الإجراء: لا تضغط على الرابط، ولا تُدخل بيانات البطاقة، واحذف الرسالة وأبلغ عنها."]]}}
+];
+
+const $=id=>document.getElementById(id);
+const st=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||"";localStorage.setItem(k,v)}catch(e){return""}};
+let L=st("lang")||"en",view="menu",li=0,tab="over",sl=0,done=JSON.parse(st("done")||"{}"),seen=JSON.parse(st("seen")||"{}");
+const T=()=>UI[L],D=()=>LESSONS[li][L],A='<span class="arr">→</span>';
+const pct=i=>{const l=LESSONS[i],n=l.en.slides.length+l.qm.length;let c=0;l.en.slides.forEach((_,k)=>seen[i+"-"+k]&&c++);l.qm.forEach((_,k)=>done[i+"-"+k]&&c++);return Math.round(c/n*100)};
+function lang(){L=L=="en"?"ar":"en";st("lang",L);render()}
+function home(){view="menu";render()}
+function open_(i){li=i;view="lesson";tab="over";sl=0;render()}
+function setTab(t){tab=t;render()}
+function render(){document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";const t=T();
+ $("hb").textContent=t.home;$("hb").style.display=view=="menu"?"none":"";$("lb").textContent=t.lang;$("nh").textContent="📝 "+t.myn;$("note").placeholder=t.ph;
+ $("app").innerHTML=view=="menu"?menu():lesson();if(view=="lesson"&&tab=="slides")seen[li+"-"+sl]=1,st("seen",JSON.stringify(seen));
+ if(view=="lesson"&&tab=="slides")loadNote();window.scrollTo(0,0)}
+function menu(){const t=T();return`<div class="hero"><h1><span class="g">${t.hero}</span></h1><p>${t.heroP}</p></div><div class="grid">${LESSONS.map((l,i)=>{const p=pct(i),d=l[L];return`<div class="card"><i>${l.icon}</i><small>${t.ses} ${i+1} · ${t.min}</small><h3>${d.title}</h3><small>${d.sub}</small><div><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div><button class="btn p" onclick="open_(${i})">${p==100?t.done:p?t.cont:t.start}</button></div>`}).join("")}</div>`}
+function lesson(){const t=T(),d=D(),p=pct(li);
+ return`<section><div class="top"><h2>${LESSONS[li].icon} ${d.title}</h2><span class="mu">${t.ses} ${li+1}</span></div><div style="margin-top:14px"><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div>
+ <div class="tabs">${[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+d.qs.length+")"]].map(([k,n])=>`<button class="tab ${tab==k?'on':''}" onclick="setTab('${k}')">${n}</button>`).join("")}</div>${tab=="over"?over():tab=="slides"?slides():qs()}</section>`}
+function over(){const t=T(),d=D();return`<div class="ov"><div><h4>🎯 ${t.out}</h4><ul>${d.out.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>🗓️ ${t.flow}</h4><ul>${d.flow.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>📄 ${t.del}</h4><p>${d.del}</p><h4 style="margin-top:10px">✅ ${t.ass}</h4><p>${d.ass}</p></div><div><h4>👩‍🏫 ${t.inst}</h4><p>Hadeel Elshaib</p><h4 style="margin-top:10px">⏭️ ${t.nxt}</h4><p>${d.nxt}</p></div></div><div class="nav"><span></span><button class="btn p" onclick="setTab('slides')">${t.slides} ${A}</button></div>`}
+function slides(){const t=T(),S=D().slides,n=S.length,[h,b,k]=S[sl];
+ return`<div class="bar" style="margin-bottom:16px"><div style="width:${(sl+1)/n*100}%"></div></div><div class="slide"><h2 class="g">${h}</h2>${b}<div class="key">💡 ${k}</div></div><div class="nav"><button class="btn" ${sl?"":"disabled"} onclick="go(-1)"><span class="arr">←</span> ${t.prev}</button><span class="mu">${t.sl} ${sl+1} / ${n}</span><button class="btn" onclick="toggleNotes()">📝 ${t.notes}</button>${sl<n-1?`<button class="btn p" onclick="go(1)">${t.next} ${A}</button>`:`<button class="btn p" onclick="setTab('qs')">${t.pr} ${A}</button>`}</div>`}
+function go(d){sl+=d;render()}
+function qs(){const t=T();return D().qs.map(([q,h,a],k)=>{const m=LESSONS[li].qm[k],o=m&&m[0]?OPT[m[0]][L]:null,mi=m&&m[2]!==undefined?MSG[m[2]]:null;
+ return`<div class="q"><h3><span>${k+1}.</span>${q}</h3>${mi?`<div class="msg"><b>${t.from}</b> ${mi[0]}<br>“${mi[1]}”</div>`:""}${o?`<div class="opts">${o.map((x,j)=>`<button class="btn opt" onclick="pick(${k},${j},this)">${x}</button>`).join("")}</div>`:""}
+ <div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}',${k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${h}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${a}</div></div>`}).join("")}
+function mark(k){done[li+"-"+k]=1;st("done",JSON.stringify(done))}
+function tg(id,k){$(id).classList.toggle("show");if(k!==undefined){mark(k);upd()}}
+function pick(k,j,b){const ok=LESSONS[li].qm[k][1]==j;b.classList.add(ok?"ok":"no");if(ok){$("a"+k).classList.add("show");mark(k);upd()}else $("h"+k).classList.add("show")}
+function upd(){document.querySelectorAll(".bar>div")[0].style.width=pct(li)+"%";document.querySelectorAll(".pl span")[1].textContent=pct(li)+"%"}
+function toggleNotes(){$("drawer").classList.toggle("open");loadNote()}
+const nk=()=>`note-${li}-${sl}`;
+function loadNote(){$("nt").textContent=`${D().title} · ${T().sl} ${sl+1}`;$("note").value=st(nk())}
+$("note").addEventListener("input",e=>st(nk(),e.target.value));
+render();
+</script>
+</body>
+</html>
