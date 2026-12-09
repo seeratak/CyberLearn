@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Seeratak">
+<meta name="theme-color" content="#0b1020">
 <title>CyberLearn – Introduction to Cybersecurity | مقدمة في الأمن السيبراني</title>
 <style>
 :root{--bg:#0b1020;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#e8ecf8;--mu:#9aa6c7;--ac:#6ee7b7;--ac2:#60a5fa;--bad:#f87171;--ok:#34d399;color-scheme:dark}
@@ -41,24 +43,33 @@ section{background:var(--card);border:1px solid var(--bd);border-radius:22px;pad
 #drawer{position:fixed;inset-inline-end:0;top:0;bottom:0;width:min(380px,100%);background:#0f1630f2;border-inline-start:1px solid var(--bd);padding:22px;transform:translateX(105%);transition:.3s;z-index:10;display:flex;flex-direction:column;gap:12px}
 [dir=rtl] #drawer{transform:translateX(-105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}
 textarea{flex:1;background:#00000033;color:var(--tx);border:1px solid var(--bd);border-radius:14px;padding:14px;font:inherit;resize:none}
+.ui{width:100%;min-height:90px;margin:8px 0;resize:vertical}.q h3 .rq{color:#fbbf24;font-size:12px;border:1px solid #fbbf2466;border-radius:8px;padding:1px 8px;margin-inline-start:6px;white-space:nowrap}
+.btn,.tab{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;text-align:center;-webkit-tap-highlight-color:transparent}
+body{overflow-x:hidden}textarea{font-size:16px}.q,.slide,.msg,.ov{overflow-wrap:anywhere}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:22px 16px calc(22px + env(safe-area-inset-bottom));border-top:1px solid var(--bd);margin-top:24px}footer b{color:var(--ac)}
+@media(max-width:600px){header{padding:10px 14px}.logo{font-size:17px}.hr .btn{padding:6px 12px;min-height:40px;font-size:13px}.wrap{padding:12px}section{padding:16px;border-radius:18px}.hero{padding:26px 4px 18px}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.card{padding:18px}.top h2{font-size:19px}.slide h2{font-size:21px}.slide{min-height:0}.ov{grid-template-columns:1fr}
+.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}.tab{flex:0 0 auto}.nav{flex-direction:column;align-items:stretch}.nav>*{width:100%}.nav .mu{text-align:center;order:-1}.acts .btn,.opts .btn{flex:1 1 auto}
+#drawer{width:100%;top:auto;height:70vh;inset-inline:0;border-radius:20px 20px 0 0;border-inline-start:0;border-top:1px solid var(--bd);transform:translateY(105%);padding-bottom:calc(22px + env(safe-area-inset-bottom))}[dir=rtl] #drawer{transform:translateY(105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}}
 [dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}
 </style>
 </head>
 <body>
-<header><div class="logo" onclick="home()">🛡️ Cyber<span>Learn</span></div><div class="hr"><button class="btn" id="hb" onclick="home()"></button><button class="btn p" onclick="lang()" id="lb"></button></div></header>
+<header><div class="logo" onclick="home()">🛡️ Cyber<span>Learn</span></div><div class="hr"><button class="btn" id="hb" onclick="home()"></button><button class="btn p" onclick="switchLang()" id="lb"></button></div></header>
 <div class="wrap" id="app"></div>
+<footer id="ft"></footer>
 <div id="drawer"><div class="top"><b id="nh"></b><button class="btn" onclick="toggleNotes()">✕</button></div><small class="mu" id="nt"></small><textarea id="note"></textarea></div>
 
 <script>
 /* HOW TO ADD A LESSON: copy one object in LESSONS. Write en{} and ar{} with the same structure.
    slides:[title,html,keyIdea]  qs:[question,hint,answer]  qm (shared): [optionSet|null, correctIndex, messageIndex?] */
 const UI={
-en:{lang:"العربية",home:"Main menu",hero:"Learn Cybersecurity",heroP:"Interactive lessons with slides, practice questions, hints and your own notes. Pick a session to begin.",ses:"Session",min:"3 hours",start:"Start lesson",cont:"Continue",done:"Completed ✓",over:"Overview",slides:"Slides",qs:"Questions",notes:"Notes",myn:"My notes",ph:"Write your notes for this slide… (saved in your browser)",prog:"Progress",prev:"Previous",next:"Next",pr:"Go to questions",out:"Learning outcomes",flow:"Session flow",del:"Student deliverable",ass:"Assessment",nxt:"Up next",inst:"Instructor",hint:"Hint",ans:"Show answer",a:"Answer:",sl:"Slide",from:"From:",ob:"Questions answered"},
-ar:{lang:"English",home:"القائمة الرئيسية",hero:"تعلّم الأمن السيبراني",heroP:"دروس تفاعلية تضم شرائح وأسئلة تدريبية وتلميحات وملاحظات خاصة بك. اختر جلسة لتبدأ.",ses:"الجلسة",min:"3 ساعات",start:"ابدأ الدرس",cont:"أكمل الدرس",done:"اكتمل ✓",over:"نظرة عامة",slides:"الشرائح",qs:"الأسئلة",notes:"ملاحظات",myn:"ملاحظاتي",ph:"اكتب ملاحظاتك عن هذه الشريحة… (تُحفظ في متصفحك)",prog:"التقدّم",prev:"السابق",next:"التالي",pr:"انتقل إلى الأسئلة",out:"مخرجات التعلّم",flow:"مسار الجلسة",del:"المطلوب من الطالب",ass:"التقييم",nxt:"الجلسة التالية",inst:"المحاضِرة",hint:"تلميح",ans:"إظهار الإجابة",a:"الإجابة:",sl:"الشريحة",from:"من:",ob:"أسئلة تمت الإجابة عنها"}};
+en:{lang:"العربية",home:"Main menu",hero:"Learn Cybersecurity",heroP:"Interactive lessons with slides, practice questions, hints and your own notes. Pick a session to begin.",ses:"Session",min:"3 hours",start:"Start lesson",cont:"Continue",done:"Completed ✓",over:"Overview",slides:"Slides",qs:"Questions",notes:"Notes",myn:"My notes",ph:"Write your notes for this slide… (saved in your browser)",prog:"Progress",prev:"Previous",next:"Next",pr:"Go to questions",out:"Learning outcomes",flow:"Session flow",del:"Student deliverable",ass:"Assessment",nxt:"Up next",inst:"Instructor",hint:"Hint",ans:"Show answer",a:"Answer:",sl:"Slide",from:"From:",ob:"Questions answered",req:"Required",rq:"Required questions (must be answered correctly to complete the lesson)",fin:"Lesson complete! You answered every required question correctly.",yours:"Type your answer here, then press “Show answer” to compare…",cr:"Course content &amp; PDFs by <b><bdi>Hadeel Elshaib</bdi></b><br>Website built by <b><bdi>Seeratak</bdi></b>"},
+ar:{lang:"English",home:"القائمة الرئيسية",hero:"تعلّم الأمن السيبراني",heroP:"دروس تفاعلية تضم شرائح وأسئلة تدريبية وتلميحات وملاحظات خاصة بك. اختر جلسة لتبدأ.",ses:"الجلسة",min:"3 ساعات",start:"ابدأ الدرس",cont:"أكمل الدرس",done:"اكتمل ✓",over:"نظرة عامة",slides:"الشرائح",qs:"الأسئلة",notes:"ملاحظات",myn:"ملاحظاتي",ph:"اكتب ملاحظاتك عن هذه الشريحة… (تُحفظ في متصفحك)",prog:"التقدّم",prev:"السابق",next:"التالي",pr:"انتقل إلى الأسئلة",out:"مخرجات التعلّم",flow:"مسار الجلسة",del:"المطلوب من الطالب",ass:"التقييم",nxt:"الجلسة التالية",inst:"المحاضِرة",hint:"تلميح",ans:"إظهار الإجابة",a:"الإجابة:",sl:"الشريحة",from:"من:",ob:"أسئلة تمت الإجابة عنها",req:"مطلوب",rq:"الأسئلة المطلوبة (يجب الإجابة عنها إجابة صحيحة لإكمال الدرس)",fin:"أكملت الدرس! أجبت عن جميع الأسئلة المطلوبة إجابة صحيحة.",yours:"اكتب إجابتك هنا ثم اضغط «إظهار الإجابة» للمقارنة…",cr:"المحتوى العلمي وملفات PDF من إعداد <b><bdi>Hadeel Elshaib</bdi></b><br>تصميم الموقع وبرمجته: <b><bdi>Seeratak</bdi></b>"}};
 const OPT={
 a:{en:["Threat","Vulnerability","Control","Attack"],ar:["تهديد","ثغرة","ضابط أمان","هجوم"]},
 c:{en:["Confidentiality","Integrity","Availability"],ar:["السرية","سلامة البيانات","التوافر"]},
 m:{en:["Ransomware","Trojan Horse","Phishing","Brute Force Attack"],ar:["برمجيات الفدية","حصان طروادة","التصيّد الاحتيالي","هجوم القوة الغاشمة"]},
+t:{en:["True","False"],ar:["صح","خطأ"]},
 l:{en:["Legitimate","Suspicious","Phishing"],ar:["سليمة","مشبوهة","تصيّد احتيالي"]}};
 const MSG=[
 ["security@netf1ix-support.com","Dear Customer, your account is suspended due to billing failure. Update your payment info immediately within 24 hours: [Click Here]."],
@@ -72,7 +83,7 @@ const MSG=[
 ["billing-department@amazon-eg-rewards.com","Dear Valued Customer, you have been selected to receive a 1,000 EGP shopping voucher as a loyalty reward! To claim your voucher, click the link below and enter your banking card details within the next 2 hours before the offer expires."]];
 
 const LESSONS=[
-{icon:"🔐",qm:[["a",1],["a",2],["c",1],null,null,null],
+{icon:"🔐",qm:[["a",1,null,1],["a",2,null,1],["c",1,null,1],null,null,null,["t",1,null,1],["t",1,null,1],["t",0]],
 en:{title:"Cybersecurity Foundations",sub:"Core concepts, the CIA Triad and why security matters",
 out:["Define cybersecurity in simple terms and name what needs protection","Understand the core concepts: Asset, Threat, Vulnerability and Risk","Explain confidentiality, integrity and availability (CIA)","Recognize that security means people, process and technology"],
 flow:["Welcome + diagnostic","Foundations","Terminology","Break","CIA + people/process/technology","Scenario activity","Debrief + quiz","Exit ticket"],
@@ -89,7 +100,7 @@ qs:[
 ["Someone changes your bank balance without authorization. Which CIA property is affected?","The data is no longer accurate or trustworthy.","Integrity (data was altered without authorization)."],
 ["Scenario A: Sarah leaves her laptop unlocked; her younger brother deletes half of her school project. Identify the asset, threat, vulnerability and CIA element.","What was changed, who touched it, and what did Sarah forget to do?","Asset: the school project / laptop. Threat: unauthorized access (brother altering the file). Vulnerability: laptop left unlocked and unattended. CIA: Integrity."],
 ["Scenario B: A criminal sends a fake text pretending to be the mobile provider and tricks a user into revealing their online banking password. Identify the asset, threat, vulnerability and CIA element.","A secret ended up in the wrong hands.","Asset: online banking account and credentials. Threat: social engineering / phishing attacker. Vulnerability: human trust, lack of phishing awareness. CIA: Confidentiality."],
-["Scenario C: A university server crashes before final exams because too many students log in at once, with no proper scaling. Identify the asset, threat, vulnerability and CIA element.","Students cannot reach the system when they need it.","Asset: exam submission portal / server. Threat: traffic surge / overload. Vulnerability: inadequate capacity, no load balancing. CIA: Availability."]]},
+["Scenario C: A university server crashes before final exams because too many students log in at once, with no proper scaling. Identify the asset, threat, vulnerability and CIA element.","Students cannot reach the system when they need it.","Asset: exam submission portal / server. Threat: traffic surge / overload. Vulnerability: inadequate capacity, no load balancing. CIA: Availability."],["True or False: A threat means an attack has already happened.","A threat is only the potential to cause harm.","False. A threat is anything that can cause harm; it does not mean an attack has already happened."],["True or False: Cybersecurity depends only on technology such as antivirus and firewalls.","Remember the three pillars.","False. Security needs people, process and technology together."],["True or False: An ATM that works at 2 AM when you need cash is an example of Availability.","Is the system accessible when needed?","True. Availability means systems are accessible to authorized users whenever they need them."]]},
 ar:{title:"أساسيات الأمن السيبراني",sub:"المفاهيم الأساسية وثالوث CIA وأهمية الأمان في حياتنا",
 out:["تعريف الأمن السيبراني بعبارات بسيطة وتحديد ما يحتاج إلى حماية","فهم المفاهيم الأساسية: الأصل والتهديد والثغرة والمخاطر","شرح السرية وسلامة البيانات والتوافر (ثالوث CIA)","إدراك أن الأمان يقوم على الأشخاص والعمليات والتقنية"],
 flow:["الترحيب والاختبار التشخيصي","الأساسيات","المصطلحات","استراحة","ثالوث CIA والأشخاص/العمليات/التقنية","نشاط السيناريوهات","مراجعة واختبار قصير","تذكرة الخروج"],
@@ -106,9 +117,9 @@ qs:[
 ["قام شخص بتغيير رصيدك البنكي دون تصريح. أي عنصر من ثالوث CIA تأثّر؟","لم تعد البيانات دقيقة ولا موثوقة.","سلامة البيانات (Integrity)، لأن البيانات عُدّلت دون تصريح."],
 ["السيناريو أ: تركت سارة حاسوبها مفتوحًا دون قفل، فحذف أخوها الأصغر نصف مشروعها الدراسي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","ما الذي تغيّر؟ ومن عبث به؟ وماذا نسيت سارة أن تفعل؟","الأصل: مشروع سارة الدراسي / الحاسوب. التهديد: وصول غير مصرّح به (تعديل الأخ للملف). الثغرة: ترك الحاسوب مفتوحًا دون رقابة. العنصر المتأثر: سلامة البيانات."],
 ["السيناريو ب: أرسل مجرم إلكتروني رسالة نصية مزيفة منتحلًا صفة مزوّد خدمة الهاتف المحمول، وخدع مستخدمًا ليكشف كلمة مرور حسابه المصرفي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","سرّ وصل إلى شخص غير مخوّل.","الأصل: الحساب المصرفي وبيانات الدخول. التهديد: مهاجم يستخدم الهندسة الاجتماعية / التصيّد. الثغرة: الثقة البشرية وقلة الوعي برسائل التصيّد. العنصر المتأثر: السرية."],
-["السيناريو ج: تعطّل خادم الجامعة قبل الامتحانات النهائية لأن عددًا كبيرًا من الطلاب سجّلوا الدخول في وقت واحد دون توسعة مناسبة للخادم. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","لم يستطع الطلاب الوصول إلى النظام وقت حاجتهم إليه.","الأصل: بوابة تسليم الامتحانات / الخادم. التهديد: ازدحام مفاجئ في الدخول (حمل زائد). الثغرة: سعة غير كافية أو غياب موازنة الأحمال. العنصر المتأثر: التوافر."]]}},
+["السيناريو ج: تعطّل خادم الجامعة قبل الامتحانات النهائية لأن عددًا كبيرًا من الطلاب سجّلوا الدخول في وقت واحد دون توسعة مناسبة للخادم. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.","لم يستطع الطلاب الوصول إلى النظام وقت حاجتهم إليه.","الأصل: بوابة تسليم الامتحانات / الخادم. التهديد: ازدحام مفاجئ في الدخول (حمل زائد). الثغرة: سعة غير كافية أو غياب موازنة الأحمال. العنصر المتأثر: التوافر."],["صح أم خطأ: التهديد يعني أن هجومًا قد وقع بالفعل.","التهديد مجرد احتمال لحدوث ضرر.","خطأ. التهديد هو أي شيء قد يسبب ضررًا، ولا يعني أن هجومًا قد وقع."],["صح أم خطأ: يعتمد الأمن السيبراني على التقنية وحدها، مثل مضادات الفيروسات وجدران الحماية.","تذكّر الأركان الثلاثة.","خطأ. يحتاج الأمان إلى الأشخاص والعمليات والتقنية معًا."],["صح أم خطأ: عمل الصراف الآلي في الثانية فجرًا عند حاجتك إلى النقود مثال على التوافر.","هل النظام متاح عند الحاجة؟","صح. التوافر يعني أن تكون الأنظمة متاحة للمستخدمين المصرّح لهم متى احتاجوا إليها."]]}},
 
-{icon:"🦠",qm:[null,null,null,null,["m",1],["m",3],["m",0],["m",2]],
+{icon:"🦠",qm:[null,null,null,null,["m",1,null,1],["m",3],["m",0,null,1],["m",2],["t",1,null,1],["t",0],["t",0,null,1]],
 en:{title:"Cyber Threats & Attack Landscape",sub:"Who attacks, how they attack, and what the impact looks like",
 out:["Recognize common attacker categories (awareness level)","Differentiate malware types and attack categories","Explain the attack chain: Vulnerability → Exploit → Attack → Impact","Identify likely consequences of common incidents"],
 flow:["Recap + warm-up","Threat actors","Malware","Break","Common attack types","Attacks + vulnerability/exploit","Real-world case study","Debrief"],
@@ -127,7 +138,7 @@ qs:[
 ["A program disguises itself as a useful game but installs hidden backdoors once opened.","Think of the wooden horse in the story.","Trojan Horse."],
 ["An automated script tries thousands of common password combinations per second.","It relies on raw guessing power.","Brute Force Attack."],
 ["Malicious software locks all files on a computer and demands digital currency for the decryption key.","The name hints at a ransom.","Ransomware."],
-["A deceptive email tricks a user into revealing their bank login details.","Attackers “fish” for your information.","Phishing."]]},
+["A deceptive email tricks a user into revealing their bank login details.","Attackers “fish” for your information.","Phishing."],["True or False: A worm needs a user to run an attached file in order to spread.","Which malware spreads by itself across networks?","False. A worm self-replicates across networks without user action; a virus needs a human to run it."],["True or False: Credential stuffing works because many people reuse the same password on different sites.","Think about leaked password lists.","True. Attackers test leaked passwords on other sites, hoping people reused them."],["True or False: WannaCry spread by exploiting systems that were missing security updates.","What was the vulnerability in the case study?","True. It exploited outdated Windows systems without security updates."]]},
 ar:{title:"التهديدات السيبرانية وبيئة الهجمات",sub:"من يهاجم؟ وكيف يهاجم؟ وما حجم الأثر؟",
 out:["التعرّف على فئات المهاجمين الشائعة (على مستوى التوعية)","التمييز بين أنواع البرمجيات الخبيثة وفئات الهجمات","شرح سلسلة الهجوم: ثغرة ← استغلال ← هجوم ← أثر","تحديد النتائج المحتملة للحوادث الشائعة"],
 flow:["مراجعة وتهيئة","جهات التهديد","البرمجيات الخبيثة","استراحة","أنواع الهجمات الشائعة","الهجمات والثغرات والاستغلال","دراسة حالة واقعية","مراجعة ختامية"],
@@ -146,9 +157,9 @@ qs:[
 ["برنامج يتنكّر في صورة لعبة مفيدة، لكنه يزرع أبوابًا خلفية خفية بمجرد تشغيله.","تذكّر الحصان الخشبي في القصة.","حصان طروادة."],
 ["سكربت آلي يجرّب آلاف التركيبات الشائعة لكلمات المرور في الثانية.","يعتمد على قوة التخمين الهائلة.","هجوم القوة الغاشمة."],
 ["برنامج خبيث يقفل جميع ملفات الحاسوب ويطلب عملة رقمية مقابل مفتاح فك التشفير.","اسمه يشير إلى مبلغ يُطلب لإعادة الملفات.","برمجيات الفدية."],
-["بريد خادع يخدع المستخدم ليكشف بيانات دخول حسابه المصرفي.","المهاجمون «يصطادون» معلوماتك.","التصيّد الاحتيالي."]]}},
+["بريد خادع يخدع المستخدم ليكشف بيانات دخول حسابه المصرفي.","المهاجمون «يصطادون» معلوماتك.","التصيّد الاحتيالي."],["صح أم خطأ: تحتاج الدودة إلى أن يشغّل المستخدم ملفًا مرفقًا حتى تنتشر.","أي برمجية خبيثة تنتشر وحدها عبر الشبكات؟","خطأ. الدودة تنسخ نفسها وتنتشر عبر الشبكات دون تدخل المستخدم، أما الفيروس فيحتاج إلى تشغيل بشري."],["صح أم خطأ: ينجح حشو بيانات الاعتماد لأن كثيرًا من الناس يعيدون استخدام كلمة المرور نفسها في مواقع مختلفة.","فكّر في قوائم كلمات المرور المسرّبة.","صح. يجرّب المهاجمون كلمات المرور المسرّبة على مواقع أخرى على أمل أن يكون أصحابها قد أعادوا استخدامها."],["صح أم خطأ: انتشر WannaCry باستغلال أنظمة تفتقر إلى التحديثات الأمنية.","ما الثغرة التي ظهرت في دراسة الحالة؟","صح. استغل أنظمة ويندوز قديمة دون تحديثات أمنية."]]}},
 
-{icon:"🎣",qm:[["l",2,0],["l",0,1],["l",2,2],["l",2,3],["l",0,4],["l",2,5],["l",2,6],["l",0,7],[null,null,8]],
+{icon:"🎣",qm:[["l",2,0,1],["l",0,1],["l",2,2],["l",2,3,1],["l",0,4],["l",2,5],["l",2,6],["l",0,7],[null,null,8],["t",1,null,1],["t",1,null,1],["t",0,null,1],["t",0]],
 en:{title:"Social Engineering & Phishing",sub:"Spot the manipulation, investigate the message, choose the safe action",
 out:["Define social engineering and explain why humans are targeted as the “weakest link”","Identify the core psychological triggers with concrete examples","Distinguish between the different forms of phishing","Investigate suspicious messages with a repeatable verification checklist"],
 flow:["Recap + live poll","Social engineering","Core psychological triggers","Break","Phishing types","Warning signs","Investigation lab","Debrief"],
@@ -168,7 +179,7 @@ qs:[
 ["Classify this message.","Would a real courier collect fees through a domain like this?","Phishing (smishing/email). Suspicious tracking domain, small fee requested through an unverified link."],
 ["Classify this message.","Is that really Microsoft's domain?","Phishing. Fake Microsoft security domain trying to harvest corporate credentials."],
 ["Classify this message.","Does it ask you to click or share anything?","Legitimate. Official notification, no links, no password requests, refers you to the number on your card."],
-["Final assessment: classify this unseen message, give your evidence and the recommended action.","Count the red flags: domain, reward, deadline and what it asks for.","Phishing. Evidence: sender domain is not Amazon's official domain, an unsolicited too-good-to-be-true reward, artificial urgency (2 hours), and a request for banking card details. Action: do not click, do not enter card details, delete and report the message."]]},
+["Final assessment: classify this unseen message, give your evidence and the recommended action.","Count the red flags: domain, reward, deadline and what it asks for.","Phishing. Evidence: sender domain is not Amazon's official domain, an unsolicited too-good-to-be-true reward, artificial urgency (2 hours), and a request for banking card details. Action: do not click, do not enter card details, delete and report the message."],["True or False: A message is safe if it contains the company's logo.","Logos are easy to copy.","False. Logos are easy to fake. Check the sender domain and verify through an official channel."],["True or False: If a message feels urgent, you should act fast before the offer expires.","Urgency is a psychological trigger.","False. Urgency is a warning sign. Stop, check and verify before doing anything."],["True or False: The safest way to verify a suspicious request is to call the official number or type the website address yourself.","Use a channel the attacker does not control.","True. Verify through an independent, official channel, never through the link in the message."],["True or False: Smishing is phishing carried out through SMS text messages.","The “S” stands for SMS.","True. Smishing is phishing via text messages."]]},
 ar:{title:"الهندسة الاجتماعية والتصيّد الاحتيالي",sub:"اكتشف التلاعب، وافحص الرسالة، واختر الإجراء الآمن",
 out:["تعريف الهندسة الاجتماعية وشرح سبب استهداف البشر بوصفهم «أضعف حلقة»","تحديد الدوافع النفسية الأساسية التي يستغلها المهاجمون مع أمثلة","التمييز بين أشكال التصيّد الاحتيالي المختلفة","فحص الرسائل المشبوهة بقائمة تحقق قابلة للتكرار"],
 flow:["مراجعة واستطلاع مباشر","الهندسة الاجتماعية","الدوافع النفسية الأساسية","استراحة","أنواع التصيّد","علامات التحذير","مختبر التحقيق في التصيّد","مراجعة ختامية"],
@@ -188,37 +199,39 @@ qs:[
 ["صنّف هذه الرسالة.","هل تحصّل شركة شحن حقيقية رسومًا عبر نطاق كهذا؟","تصيّد احتيالي (رسائل نصية/بريد): نطاق تتبّع مشبوه، وطلب رسوم صغيرة عبر رابط غير موثوق."],
 ["صنّف هذه الرسالة.","هل هذا فعلًا نطاق مايكروسوفت؟","تصيّد احتيالي: نطاق مزيف لتنبيهات مايكروسوفت يحاول سرقة بيانات الدخول المؤسسية."],
 ["صنّف هذه الرسالة.","هل تطلب منك الضغط على شيء أو مشاركة معلومات؟","سليمة: إشعار مصرفي رسمي، بلا روابط ولا طلب لكلمات المرور، وتحيلك إلى الرقم المطبوع خلف البطاقة."],
-["التقييم النهائي: صنّف هذه الرسالة التي لم يسبق عرضها، واذكر الأدلة والإجراء الموصى به.","عدّ علامات التحذير: النطاق، والمكافأة، والمهلة، وما تطلبه الرسالة.","تصيّد احتيالي. الأدلة: نطاق المرسل ليس النطاق الرسمي لأمازون، ومكافأة غير متوقعة أجمل من أن تكون حقيقية، واستعجال مصطنع (ساعتان)، وطلب بيانات بطاقة مصرفية. الإجراء: لا تضغط على الرابط، ولا تُدخل بيانات البطاقة، واحذف الرسالة وأبلغ عنها."]]}}
+["التقييم النهائي: صنّف هذه الرسالة التي لم يسبق عرضها، واذكر الأدلة والإجراء الموصى به.","عدّ علامات التحذير: النطاق، والمكافأة، والمهلة، وما تطلبه الرسالة.","تصيّد احتيالي. الأدلة: نطاق المرسل ليس النطاق الرسمي لأمازون، ومكافأة غير متوقعة أجمل من أن تكون حقيقية، واستعجال مصطنع (ساعتان)، وطلب بيانات بطاقة مصرفية. الإجراء: لا تضغط على الرابط، ولا تُدخل بيانات البطاقة، واحذف الرسالة وأبلغ عنها."],["صح أم خطأ: تكون الرسالة آمنة إذا كانت تحتوي على شعار الشركة.","الشعارات سهلة النسخ.","خطأ. يسهل تزييف الشعارات. دقّق في نطاق المرسل وتحقق عبر قناة رسمية."],["صح أم خطأ: إذا بدت الرسالة عاجلة فعليك التصرف بسرعة قبل انتهاء العرض.","الاستعجال أحد الدوافع النفسية.","خطأ. الاستعجال علامة تحذير. أوقف الإجراء وافحص الرسالة وتحقق قبل أي خطوة."],["صح أم خطأ: أأمن طريقة للتحقق من طلب مشبوه هي الاتصال بالرقم الرسمي أو كتابة عنوان الموقع بنفسك.","استخدم قناة لا يتحكم فيها المهاجم.","صح. تحقق عبر قناة رسمية مستقلة، وليس عبر الرابط الموجود في الرسالة."],["صح أم خطأ: التصيّد عبر الرسائل النصية (Smishing) هو تصيّد يتم عبر الرسائل النصية القصيرة.","الحرف S يرمز إلى SMS.","صح. Smishing هو تصيّد احتيالي يتم عبر الرسائل النصية."]]}}
 ];
 
 const $=id=>document.getElementById(id);
 const st=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||"";localStorage.setItem(k,v)}catch(e){return""}};
 let L=st("lang")||"en",view="menu",li=0,tab="over",sl=0,done=JSON.parse(st("done")||"{}"),seen=JSON.parse(st("seen")||"{}");
 const T=()=>UI[L],D=()=>LESSONS[li][L],A='<span class="arr">→</span>';
-const pct=i=>{const l=LESSONS[i],n=l.en.slides.length+l.qm.length;let c=0;l.en.slides.forEach((_,k)=>seen[i+"-"+k]&&c++);l.qm.forEach((_,k)=>done[i+"-"+k]&&c++);return Math.round(c/n*100)};
-function lang(){L=L=="en"?"ar":"en";st("lang",L);render()}
+const reqL=i=>LESSONS[i].qm.map((m,k)=>m&&m[3]?k:-1).filter(k=>k>=0);
+const pct=i=>{const l=LESSONS[i],ns=l.en.slides.length,n=ns+l.qm.length;let c=0,sv=0;l.en.slides.forEach((_,k)=>seen[i+"-"+k]&&(c++,sv++));l.qm.forEach((_,k)=>done[i+"-"+k]&&c++);return sv==ns&&reqL(i).every(k=>done[i+"-"+k])?100:Math.min(99,Math.round(c/n*100))};
+const reqHtml=()=>{const R=reqL(li),d=R.filter(k=>done[li+"-"+k]).length;return`<div class="pl" style="margin-top:10px"><span>⭐ ${T().rq}</span><span id="rc">${d}/${R.length}</span></div><div class="key" id="cb" style="display:${pct(li)==100?"block":"none"}">🎉 ${T().fin}</div>`};
+function switchLang(){L=L=="en"?"ar":"en";st("lang",L);render()}
 function home(){view="menu";render()}
 function open_(i){li=i;view="lesson";tab="over";sl=0;render()}
 function setTab(t){tab=t;render()}
 function render(){document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";const t=T();
- $("hb").textContent=t.home;$("hb").style.display=view=="menu"?"none":"";$("lb").textContent=t.lang;$("nh").textContent="📝 "+t.myn;$("note").placeholder=t.ph;
+ $("ft").innerHTML=t.cr;$("hb").textContent=t.home;$("hb").style.display=view=="menu"?"none":"";$("lb").textContent=t.lang;$("nh").textContent="📝 "+t.myn;$("note").placeholder=t.ph;
  $("app").innerHTML=view=="menu"?menu():lesson();if(view=="lesson"&&tab=="slides")seen[li+"-"+sl]=1,st("seen",JSON.stringify(seen));
  if(view=="lesson"&&tab=="slides")loadNote();window.scrollTo(0,0)}
 function menu(){const t=T();return`<div class="hero"><h1><span class="g">${t.hero}</span></h1><p>${t.heroP}</p></div><div class="grid">${LESSONS.map((l,i)=>{const p=pct(i),d=l[L];return`<div class="card"><i>${l.icon}</i><small>${t.ses} ${i+1} · ${t.min}</small><h3>${d.title}</h3><small>${d.sub}</small><div><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div><button class="btn p" onclick="open_(${i})">${p==100?t.done:p?t.cont:t.start}</button></div>`}).join("")}</div>`}
 function lesson(){const t=T(),d=D(),p=pct(li);
  return`<section><div class="top"><h2>${LESSONS[li].icon} ${d.title}</h2><span class="mu">${t.ses} ${li+1}</span></div><div style="margin-top:14px"><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div>
- <div class="tabs">${[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+d.qs.length+")"]].map(([k,n])=>`<button class="tab ${tab==k?'on':''}" onclick="setTab('${k}')">${n}</button>`).join("")}</div>${tab=="over"?over():tab=="slides"?slides():qs()}</section>`}
+ ${reqHtml()}<div class="tabs">${[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+d.qs.length+")"]].map(([k,n])=>`<button class="tab ${tab==k?'on':''}" onclick="setTab('${k}')">${n}</button>`).join("")}</div>${tab=="over"?over():tab=="slides"?slides():qs()}</section>`}
 function over(){const t=T(),d=D();return`<div class="ov"><div><h4>🎯 ${t.out}</h4><ul>${d.out.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>🗓️ ${t.flow}</h4><ul>${d.flow.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>📄 ${t.del}</h4><p>${d.del}</p><h4 style="margin-top:10px">✅ ${t.ass}</h4><p>${d.ass}</p></div><div><h4>👩‍🏫 ${t.inst}</h4><p>Hadeel Elshaib</p><h4 style="margin-top:10px">⏭️ ${t.nxt}</h4><p>${d.nxt}</p></div></div><div class="nav"><span></span><button class="btn p" onclick="setTab('slides')">${t.slides} ${A}</button></div>`}
 function slides(){const t=T(),S=D().slides,n=S.length,[h,b,k]=S[sl];
  return`<div class="bar" style="margin-bottom:16px"><div style="width:${(sl+1)/n*100}%"></div></div><div class="slide"><h2 class="g">${h}</h2>${b}<div class="key">💡 ${k}</div></div><div class="nav"><button class="btn" ${sl?"":"disabled"} onclick="go(-1)"><span class="arr">←</span> ${t.prev}</button><span class="mu">${t.sl} ${sl+1} / ${n}</span><button class="btn" onclick="toggleNotes()">📝 ${t.notes}</button>${sl<n-1?`<button class="btn p" onclick="go(1)">${t.next} ${A}</button>`:`<button class="btn p" onclick="setTab('qs')">${t.pr} ${A}</button>`}</div>`}
 function go(d){sl+=d;render()}
-function qs(){const t=T();return D().qs.map(([q,h,a],k)=>{const m=LESSONS[li].qm[k],o=m&&m[0]?OPT[m[0]][L]:null,mi=m&&m[2]!==undefined?MSG[m[2]]:null;
- return`<div class="q"><h3><span>${k+1}.</span>${q}</h3>${mi?`<div class="msg"><b>${t.from}</b> ${mi[0]}<br>“${mi[1]}”</div>`:""}${o?`<div class="opts">${o.map((x,j)=>`<button class="btn opt" onclick="pick(${k},${j},this)">${x}</button>`).join("")}</div>`:""}
- <div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}',${k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${h}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${a}</div></div>`}).join("")}
+function qs(){const t=T();return D().qs.map(([q,h,a],k)=>{const m=LESSONS[li].qm[k],o=m&&m[0]?OPT[m[0]][L]:null,mi=m&&m[2]!=null?MSG[m[2]]:null,rq=m&&m[3];
+ return`<div class="q"><h3><span>${k+1}.</span>${q}${rq?` <span class="rq">⭐ ${t.req}</span>`:""}</h3>${mi?`<div class="msg"><b>${t.from}</b> ${mi[0]}<br>“${mi[1]}”</div>`:""}${o?`<div class="opts">${o.map((x,j)=>`<button class="btn opt" onclick="pick(${k},${j},this)">${x}</button>`).join("")}</div>`:""}
+ ${o?"":`<textarea class="ui" oninput="st('ua-${li}-${k}',this.value)" placeholder="${t.yours}">${st("ua-"+li+"-"+k).replace(/</g,"&lt;")}</textarea>`}<div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}'${rq?"":","+k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${h}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${a}</div></div>`}).join("")}
 function mark(k){done[li+"-"+k]=1;st("done",JSON.stringify(done))}
 function tg(id,k){$(id).classList.toggle("show");if(k!==undefined){mark(k);upd()}}
 function pick(k,j,b){const ok=LESSONS[li].qm[k][1]==j;b.classList.add(ok?"ok":"no");if(ok){$("a"+k).classList.add("show");mark(k);upd()}else $("h"+k).classList.add("show")}
-function upd(){document.querySelectorAll(".bar>div")[0].style.width=pct(li)+"%";document.querySelectorAll(".pl span")[1].textContent=pct(li)+"%"}
+function upd(){document.querySelectorAll(".bar>div")[0].style.width=pct(li)+"%";document.querySelectorAll(".pl span")[1].textContent=pct(li)+"%";const R=reqL(li);$("rc").textContent=R.filter(k=>done[li+"-"+k]).length+"/"+R.length;$("cb").style.display=pct(li)==100?"block":"none"}
 function toggleNotes(){$("drawer").classList.toggle("open");loadNote()}
 const nk=()=>`note-${li}-${sl}`;
 function loadNote(){$("nt").textContent=`${D().title} · ${T().sl} ${sl+1}`;$("note").value=st(nk())}
