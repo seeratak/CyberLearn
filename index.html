@@ -10,7 +10,7 @@
 :root{--bg:#0b1020;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#e8ecf8;--mu:#9aa6c7;--ac:#6ee7b7;--ac2:#60a5fa;--bad:#f87171;--ok:#34d399;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;background:radial-gradient(900px 500px at 10% -10%,#1d2b6b55,transparent),radial-gradient(800px 500px at 100% 0,#0d6b5a44,transparent),var(--bg);color:var(--tx);min-height:100vh;line-height:1.65}
-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 24px;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5;background:#0b1020e6;backdrop-filter:blur(10px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 24px;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5;background:#0b1020}
 .logo{font-weight:800;font-size:20px;cursor:pointer}.logo span,.g{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hr{display:flex;gap:8px;align-items:center}
 .btn{all:unset;cursor:pointer;padding:9px 16px;border-radius:12px;border:1px solid var(--bd);font-size:14px;font-weight:600;transition:.2s;background:#ffffff0a}
@@ -44,12 +44,13 @@ section{background:var(--card);border:1px solid var(--bd);border-radius:22px;pad
 [dir=rtl] #drawer{transform:translateX(-105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}
 textarea{flex:1;background:#00000033;color:var(--tx);border:1px solid var(--bd);border-radius:14px;padding:14px;font:inherit;resize:none}
 .ui{width:100%;min-height:90px;margin:8px 0;resize:vertical}.q h3 .rq{color:#fbbf24;font-size:12px;border:1px solid #fbbf2466;border-radius:8px;padding:1px 8px;margin-inline-start:6px;white-space:nowrap}
-.btn,.tab{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;text-align:center;-webkit-tap-highlight-color:transparent}
-body{overflow-x:hidden}textarea{font-size:16px}.q,.slide,.msg,.ov{overflow-wrap:anywhere}
+.btn,.tab{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;text-align:center;box-sizing:border-box;max-width:100%;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden;max-width:100%}html{-webkit-text-size-adjust:100%}textarea{font-size:16px}.q,.slide,.msg,.ov,.card{overflow-wrap:break-word;min-width:0}section,.wrap,.grid>*,.ov>*{min-width:0}
 footer{text-align:center;color:var(--mu);font-size:13px;padding:22px 16px calc(22px + env(safe-area-inset-bottom));border-top:1px solid var(--bd);margin-top:24px}footer b{color:var(--ac)}
-@media(max-width:600px){header{padding:10px 14px}.logo{font-size:17px}.hr .btn{padding:6px 12px;min-height:40px;font-size:13px}.wrap{padding:12px}section{padding:16px;border-radius:18px}.hero{padding:26px 4px 18px}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.card{padding:18px}.top h2{font-size:19px}.slide h2{font-size:21px}.slide{min-height:0}.ov{grid-template-columns:1fr}
+@media(max-width:600px){body{background:var(--bg)}.card,.btn,.tab,.bar div{transition:none}.slide{animation:none}header{padding:10px 14px}.logo{font-size:17px}.hr .btn{padding:6px 12px;min-height:40px;font-size:13px}.wrap{padding:12px}section{padding:16px;border-radius:18px}.hero{padding:26px 4px 18px}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.card{padding:18px}.top h2{font-size:19px}.slide h2{font-size:21px}.slide{min-height:0}.ov{grid-template-columns:1fr}
 .tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}.tab{flex:0 0 auto}.nav{flex-direction:column;align-items:stretch}.nav>*{width:100%}.nav .mu{text-align:center;order:-1}.acts .btn,.opts .btn{flex:1 1 auto}
 #drawer{width:100%;top:auto;height:70vh;inset-inline:0;border-radius:20px 20px 0 0;border-inline-start:0;border-top:1px solid var(--bd);transform:translateY(105%);padding-bottom:calc(22px + env(safe-area-inset-bottom))}[dir=rtl] #drawer{transform:translateY(105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}}
+@media(hover:none){.card:hover{transform:none}}
 [dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}
 </style>
 </head>
@@ -227,7 +228,7 @@ function slides(){const t=T(),S=D().slides,n=S.length,[h,b,k]=S[sl];
 function go(d){sl+=d;render()}
 function qs(){const t=T();return D().qs.map(([q,h,a],k)=>{const m=LESSONS[li].qm[k],o=m&&m[0]?OPT[m[0]][L]:null,mi=m&&m[2]!=null?MSG[m[2]]:null,rq=m&&m[3];
  return`<div class="q"><h3><span>${k+1}.</span>${q}${rq?` <span class="rq">⭐ ${t.req}</span>`:""}</h3>${mi?`<div class="msg"><b>${t.from}</b> ${mi[0]}<br>“${mi[1]}”</div>`:""}${o?`<div class="opts">${o.map((x,j)=>`<button class="btn opt" onclick="pick(${k},${j},this)">${x}</button>`).join("")}</div>`:""}
- ${o?"":`<textarea class="ui" oninput="st('ua-${li}-${k}',this.value)" placeholder="${t.yours}">${st("ua-"+li+"-"+k).replace(/</g,"&lt;")}</textarea>`}<div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}'${rq?"":","+k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${h}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${a}</div></div>`}).join("")}
+ ${o?"":`<textarea class="ui" oninput="sv('ua-${li}-${k}',this.value)" placeholder="${t.yours}">${st("ua-"+li+"-"+k).replace(/</g,"&lt;")}</textarea>`}<div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}'${rq?"":","+k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${h}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${a}</div></div>`}).join("")}
 function mark(k){done[li+"-"+k]=1;st("done",JSON.stringify(done))}
 function tg(id,k){$(id).classList.toggle("show");if(k!==undefined){mark(k);upd()}}
 function pick(k,j,b){const ok=LESSONS[li].qm[k][1]==j;b.classList.add(ok?"ok":"no");if(ok){$("a"+k).classList.add("show");mark(k);upd()}else $("h"+k).classList.add("show")}
@@ -235,7 +236,8 @@ function upd(){document.querySelectorAll(".bar>div")[0].style.width=pct(li)+"%";
 function toggleNotes(){$("drawer").classList.toggle("open");loadNote()}
 const nk=()=>`note-${li}-${sl}`;
 function loadNote(){$("nt").textContent=`${D().title} · ${T().sl} ${sl+1}`;$("note").value=st(nk())}
-$("note").addEventListener("input",e=>st(nk(),e.target.value));
+const tm={};function sv(k,v){clearTimeout(tm[k]);tm[k]=setTimeout(()=>st(k,v),300)}
+$("note").addEventListener("input",e=>sv(nk(),e.target.value));
 render();
 </script>
 </body>
