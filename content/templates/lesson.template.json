@@ -1,0 +1,36 @@
+{
+  "id": "session-5",
+  "icon": "📘",
+  "en": {
+    "title": "Lesson title",
+    "sub": "One-line description of the lesson",
+    "outcomes": ["First learning outcome", "Second learning outcome"],
+    "flow": ["Recap", "Main topic", "Activity", "Debrief"],
+    "deliverable": "What the student hands in",
+    "assessment": "How the lesson is assessed",
+    "next": "Session 6 — Next topic",
+    "slides": [
+      {
+        "title": "Slide title",
+        "body": "<p>Write the slide text here. Use <b>bold</b> and lists:</p><ul><li>Point one</li><li>Point two</li></ul>",
+        "key": "The one key idea of this slide"
+      }
+    ]
+  },
+  "ar": {
+    "title": "عنوان الدرس",
+    "sub": "وصف الدرس في سطر واحد",
+    "outcomes": ["مخرج التعلّم الأول", "مخرج التعلّم الثاني"],
+    "flow": ["مراجعة", "الموضوع الرئيسي", "النشاط", "مراجعة ختامية"],
+    "deliverable": "ما يسلّمه الطالب",
+    "assessment": "طريقة تقييم الدرس",
+    "next": "الجلسة 6 — الموضوع التالي",
+    "slides": [
+      {
+        "title": "عنوان الشريحة",
+        "body": "<p>اكتب نص الشريحة هنا. يمكنك استخدام <b>الخط العريض</b> والقوائم:</p><ul><li>النقطة الأولى</li><li>النقطة الثانية</li></ul>",
+        "key": "الفكرة الأساسية لهذه الشريحة"
+      }
+    ]
+  }
+}

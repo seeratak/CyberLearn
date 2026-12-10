@@ -1,0 +1,40 @@
+{
+  "lesson": "session-5",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "required": true,
+      "en": { "q": "True or False: write a statement here.", "hint": "A small clue that does not give the answer away.", "answer": "True. Explain why." },
+      "ar": { "q": "صح أم خطأ: اكتب عبارة هنا.", "hint": "تلميح بسيط لا يكشف الإجابة.", "answer": "صح. اشرح السبب." }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "options": {
+        "en": ["First choice", "Second choice", "Third choice"],
+        "ar": ["الخيار الأول", "الخيار الثاني", "الخيار الثالث"]
+      },
+      "correct": 1,
+      "en": { "q": "Multiple choice with your own options. Here the right choice is the second one.", "hint": "Hint.", "answer": "Second choice, because..." },
+      "ar": { "q": "سؤال اختيار من متعدد بخيارات خاصة بك. الإجابة الصحيحة هنا هي الخيار الثاني.", "hint": "تلميح.", "answer": "الخيار الثاني، لأن..." }
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "message": { "from": "support@example-bank.test", "text": "Text of the message the student must analyse." },
+      "en": { "q": "Classify this message.", "hint": "Look at the sender.", "answer": "Phishing. Because..." },
+      "ar": { "q": "صنّف هذه الرسالة.", "hint": "انظر إلى المرسل.", "answer": "تصيّد احتيالي. لأن..." }
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "en": { "q": "Open question. The student types an answer and compares it with yours.", "hint": "Hint.", "answer": "Model answer." },
+      "ar": { "q": "سؤال مفتوح. يكتب الطالب إجابته ثم يقارنها بإجابتك.", "hint": "تلميح.", "answer": "الإجابة النموذجية." }
+    }
+  ]
+}

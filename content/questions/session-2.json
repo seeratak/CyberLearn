@@ -1,0 +1,177 @@
+{
+  "lesson": "session-2",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "open",
+      "en": {
+        "q": "Card 1: An external hacker exploits an unpatched server flaw and accesses a retailer's customer credit card database. Classify the threat type, target and impact.",
+        "hint": "Who attacks from outside, and what valuable data do they get?",
+        "answer": "Threat: external cybercriminal / server exploit. Target: customer database. Impact: financial and reputational loss."
+      },
+      "ar": {
+        "q": "البطاقة 1: يستغل مخترق خارجي ثغرة في خادم غير محدّث ويصل إلى قاعدة بيانات بطاقات العملاء في شركة تجزئة. حدّد نوع التهديد والهدف والأثر.",
+        "hint": "من يهاجم من الخارج؟ وما البيانات القيّمة التي يحصل عليها؟",
+        "answer": "التهديد: مجرم إلكتروني خارجي / استغلال ثغرة في الخادم. الهدف: قاعدة بيانات العملاء. الأثر: خسائر مالية وإضرار بالسمعة."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "open",
+      "en": {
+        "q": "Card 2: A university employee gets an official-looking email saying their password expires in 2 hours and enters credentials on a fake Microsoft login page.",
+        "hint": "It tricks a person, not a system.",
+        "answer": "Threat: phishing / social engineering. Target: employee credentials. Impact: unauthorized network access."
+      },
+      "ar": {
+        "q": "البطاقة 2: يتلقى موظف في جامعة بريدًا يبدو رسميًا يفيد بأن كلمة مروره ستنتهي صلاحيتها خلال ساعتين، فيُدخل بياناته في صفحة دخول مزيفة تشبه صفحة مايكروسوفت.",
+        "hint": "الخدعة موجّهة إلى الشخص لا إلى النظام.",
+        "answer": "التهديد: تصيّد احتيالي / هندسة اجتماعية. الهدف: بيانات دخول الموظف. الأثر: وصول غير مصرّح به إلى الشبكة."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "open",
+      "en": {
+        "q": "Card 3: A disgruntled former IT contractor deletes vital company database backups before leaving.",
+        "hint": "The attacker already had legitimate access.",
+        "answer": "Threat: insider threat. Target: database and backups. Impact: operational disruption."
+      },
+      "ar": {
+        "q": "البطاقة 3: يحذف مقاول سابق ساخط من قسم تقنية المعلومات النسخ الاحتياطية المهمة لقاعدة بيانات الشركة قبل مغادرته.",
+        "hint": "المهاجم كانت لديه صلاحيات مشروعة من قبل.",
+        "answer": "التهديد: تهديد من الداخل (Insider). الهدف: قاعدة البيانات والنسخ الاحتياطية. الأثر: تعطّل العمليات."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "en": {
+        "q": "Card 4: A laptop infected with malicious code encrypts all local project files until a digital currency payment is sent.",
+        "hint": "Files locked, payment demanded.",
+        "answer": "Threat: ransomware. Target: local files. Impact: operational downtime and extortion."
+      },
+      "ar": {
+        "q": "البطاقة 4: حاسوب مصاب بشيفرة خبيثة يشفّر جميع ملفات المشروع المحلية حتى يُدفع مبلغ بعملة رقمية.",
+        "hint": "ملفات مقفلة ومبلغ مطلوب.",
+        "answer": "التهديد: برمجيات الفدية. الهدف: الملفات المحلية. الأثر: توقف العمل وابتزاز مالي."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "options": "malware",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "A program disguises itself as a useful game but installs hidden backdoors once opened.",
+        "hint": "Think of the wooden horse in the story.",
+        "answer": "Trojan Horse."
+      },
+      "ar": {
+        "q": "برنامج يتنكّر في صورة لعبة مفيدة، لكنه يزرع أبوابًا خلفية خفية بمجرد تشغيله.",
+        "hint": "تذكّر الحصان الخشبي في القصة.",
+        "answer": "حصان طروادة."
+      }
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "options": "malware",
+      "correct": 3,
+      "en": {
+        "q": "An automated script tries thousands of common password combinations per second.",
+        "hint": "It relies on raw guessing power.",
+        "answer": "Brute Force Attack."
+      },
+      "ar": {
+        "q": "سكربت آلي يجرّب آلاف التركيبات الشائعة لكلمات المرور في الثانية.",
+        "hint": "يعتمد على قوة التخمين الهائلة.",
+        "answer": "هجوم القوة الغاشمة."
+      }
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "options": "malware",
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Malicious software locks all files on a computer and demands digital currency for the decryption key.",
+        "hint": "The name hints at a ransom.",
+        "answer": "Ransomware."
+      },
+      "ar": {
+        "q": "برنامج خبيث يقفل جميع ملفات الحاسوب ويطلب عملة رقمية مقابل مفتاح فك التشفير.",
+        "hint": "اسمه يشير إلى مبلغ يُطلب لإعادة الملفات.",
+        "answer": "برمجيات الفدية."
+      }
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "options": "malware",
+      "correct": 2,
+      "en": {
+        "q": "A deceptive email tricks a user into revealing their bank login details.",
+        "hint": "Attackers “fish” for your information.",
+        "answer": "Phishing."
+      },
+      "ar": {
+        "q": "بريد خادع يخدع المستخدم ليكشف بيانات دخول حسابه المصرفي.",
+        "hint": "المهاجمون «يصطادون» معلوماتك.",
+        "answer": "التصيّد الاحتيالي."
+      }
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: A worm needs a user to run an attached file in order to spread.",
+        "hint": "Which malware spreads by itself across networks?",
+        "answer": "False. A worm self-replicates across networks without user action; a virus needs a human to run it."
+      },
+      "ar": {
+        "q": "صح أم خطأ: تحتاج الدودة إلى أن يشغّل المستخدم ملفًا مرفقًا حتى تنتشر.",
+        "hint": "أي برمجية خبيثة تنتشر وحدها عبر الشبكات؟",
+        "answer": "خطأ. الدودة تنسخ نفسها وتنتشر عبر الشبكات دون تدخل المستخدم، أما الفيروس فيحتاج إلى تشغيل بشري."
+      }
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: Credential stuffing works because many people reuse the same password on different sites.",
+        "hint": "Think about leaked password lists.",
+        "answer": "True. Attackers test leaked passwords on other sites, hoping people reused them."
+      },
+      "ar": {
+        "q": "صح أم خطأ: ينجح حشو بيانات الاعتماد لأن كثيرًا من الناس يعيدون استخدام كلمة المرور نفسها في مواقع مختلفة.",
+        "hint": "فكّر في قوائم كلمات المرور المسرّبة.",
+        "answer": "صح. يجرّب المهاجمون كلمات المرور المسرّبة على مواقع أخرى على أمل أن يكون أصحابها قد أعادوا استخدامها."
+      }
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "True or False: WannaCry spread by exploiting systems that were missing security updates.",
+        "hint": "What was the vulnerability in the case study?",
+        "answer": "True. It exploited outdated Windows systems without security updates."
+      },
+      "ar": {
+        "q": "صح أم خطأ: انتشر WannaCry باستغلال أنظمة تفتقر إلى التحديثات الأمنية.",
+        "hint": "ما الثغرة التي ظهرت في دراسة الحالة؟",
+        "answer": "صح. استغل أنظمة ويندوز قديمة دون تحديثات أمنية."
+      }
+    }
+  ]
+}

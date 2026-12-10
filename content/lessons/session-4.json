@@ -1,0 +1,114 @@
+{
+  "id": "session-4",
+  "icon": "🔑",
+  "en": {
+    "title": "Identity, Passwords & MFA",
+    "sub": "Protect accounts with stronger authentication and recovery habits",
+    "outcomes": [
+      "Explain digital identity, authentication and authorization",
+      "Identify unsafe password habits",
+      "Explain how MFA adds another factor",
+      "Create an account-security plan without exposing real credentials"
+    ],
+    "flow": [
+      "Recap",
+      "Digital identity & authentication",
+      "Password security & managers",
+      "Break",
+      "MFA + recovery",
+      "Audit activity",
+      "Debrief",
+      "Exit ticket"
+    ],
+    "deliverable": "Account Security Audit with 3 prioritized improvements",
+    "assessment": "Complete a 10-point account-security checklist",
+    "next": "Session 5 — Data Protection & Privacy",
+    "slides": [
+      {
+        "title": "Identity, authentication & authorization",
+        "body": "<ul><li><b>Digital identity:</b> the unique representation of a person, organization or device in online transactions (e.g. your university email address)</li><li><b>Authentication:</b> verifying who you are: “Are you really Hadeel?” (a password or fingerprint to unlock your phone)</li><li><b>Authorization:</b> what you are allowed to access after authenticating (a student can view grades; only an administrator can edit financial records)</li></ul>",
+        "key": "Authentication asks who. Authorization asks what."
+      },
+      {
+        "title": "Password security pitfalls",
+        "body": "<p>Weak or reused passwords are the main entry point for attackers targeting personal accounts.</p><ul><li><b>Predictable personal information:</b> birthdates, pet names or phone numbers (Ahmed1995, Cairo2026!) are easy to guess from social media</li><li><b>Password reuse:</b> if a low-security site is hacked, attackers test the same email and password on your bank (credential stuffing)</li><li><b>Short & simple strings:</b> password123 or 12345678 are guessed by software in under a second</li></ul>",
+        "key": "One account, one unique password."
+      },
+      {
+        "title": "Password managers",
+        "body": "<p>Secure software that stores, generates and manages complex, unique passwords behind a single strong <b>master password</b>.</p><ul><li>Tools: Bitwarden, 1Password, or built-in managers (Google Password Manager, Apple Keychain)</li><li>Example: automatically generating a 16-character random password for an online account</li></ul>",
+        "key": "One account, one unique password."
+      },
+      {
+        "title": "Multi-factor authentication (MFA)",
+        "body": "<p>The user provides <b>two or more different factors</b>. Even if a hacker steals your password, they cannot get in without your second factor.</p><ul><li><b>Something you know:</b> password, PIN, security questions</li><li><b>Something you have:</b> authenticator app code (OTP) or a YubiKey</li><li><b>Something you are:</b> Face ID or fingerprint</li></ul>",
+        "key": "A password alone is not enough."
+      },
+      {
+        "title": "Recovery, backup codes & alerts",
+        "body": "<ul><li><b>Backup codes:</b> printable 8-digit emergency codes given when you set up MFA; store them safely offline</li><li><b>Recovery email/phone:</b> alternate channels to verify your identity during resets</li><li><b>Security alerts:</b> automatic notices such as “New login detected from an unrecognized device”</li></ul>",
+        "key": "Plan how to regain access before you lose it."
+      },
+      {
+        "title": "Personal account security audit",
+        "body": "<p>Privately score yourself on the 10-point checklist (no real passwords shared):</p><ul><li>1. Unique password for every important account</li><li>2. Passwords of 12+ mixed characters</li><li>3. MFA on primary email</li><li>4. MFA on financial and banking accounts</li><li>5. A password manager is used</li><li>6. Recovery phone and backup email up to date</li><li>7. Checked for passwords in public data breaches</li><li>8. Review active sessions and log out unknown devices</li><li>9. Security alerts turned on</li><li>10. No personal details that match password hints</li></ul>",
+        "key": "Then pick your top 3 prioritized improvements."
+      }
+    ]
+  },
+  "ar": {
+    "title": "الهوية وكلمات المرور والمصادقة متعددة العوامل",
+    "sub": "احمِ حساباتك بمصادقة أقوى وعادات استرداد سليمة",
+    "outcomes": [
+      "شرح الهوية الرقمية والمصادقة والتفويض",
+      "تحديد عادات كلمات المرور غير الآمنة",
+      "شرح كيف تضيف المصادقة متعددة العوامل عاملًا آخر",
+      "وضع خطة لأمان الحسابات دون كشف بيانات دخول حقيقية"
+    ],
+    "flow": [
+      "مراجعة",
+      "الهوية الرقمية والمصادقة",
+      "أمان كلمات المرور ومديرو كلمات المرور",
+      "استراحة",
+      "المصادقة متعددة العوامل والاسترداد",
+      "نشاط التدقيق",
+      "مراجعة ختامية",
+      "تذكرة الخروج"
+    ],
+    "deliverable": "تدقيق أمان الحسابات مع 3 تحسينات مرتّبة حسب الأولوية",
+    "assessment": "إكمال قائمة تحقق من 10 نقاط لأمان الحسابات",
+    "next": "الجلسة 5 — حماية البيانات والخصوصية",
+    "slides": [
+      {
+        "title": "الهوية والمصادقة والتفويض",
+        "body": "<ul><li><b>الهوية الرقمية:</b> التمثيل الفريد لشخص أو مؤسسة أو جهاز في المعاملات والاتصالات عبر الإنترنت (مثل بريدك الجامعي)</li><li><b>المصادقة (Authentication):</b> التحقق من هويتك: «هل أنت فعلًا هديل؟» (كلمة مرور أو بصمة لفتح هاتفك)</li><li><b>التفويض (Authorization):</b> ما يُسمح لك بالوصول إليه بعد نجاح المصادقة (يستطيع الطالب عرض الدرجات، لكن المسؤول وحده يعدّل السجلات المالية)</li></ul>",
+        "key": "المصادقة تسأل: من أنت؟ والتفويض يسأل: ماذا يُسمح لك؟"
+      },
+      {
+        "title": "أخطاء شائعة في كلمات المرور",
+        "body": "<p>كلمات المرور الضعيفة أو المعاد استخدامها هي المدخل الرئيسي للمهاجمين إلى الحسابات الشخصية.</p><ul><li><b>معلومات شخصية متوقعة:</b> تواريخ الميلاد وأسماء الحيوانات الأليفة وأرقام الهواتف (Ahmed1995، Cairo2026!) يسهل تخمينها من وسائل التواصل</li><li><b>إعادة استخدام كلمة المرور:</b> إذا اختُرق موقع ضعيف الحماية، يجرّب المهاجمون البريد وكلمة المرور نفسيهما على حسابك المصرفي (حشو بيانات الاعتماد)</li><li><b>سلاسل قصيرة وبسيطة:</b> مثل password123 أو 12345678، يخمّنها البرنامج في أقل من ثانية</li></ul>",
+        "key": "لكل حساب كلمة مرور فريدة."
+      },
+      {
+        "title": "مديرو كلمات المرور",
+        "body": "<p>برامج آمنة تخزّن كلمات المرور المعقدة والفريدة وتولّدها وتديرها خلف <b>كلمة مرور رئيسية</b> واحدة قوية.</p><ul><li>أمثلة: Bitwarden وَ 1Password، أو المدير المدمج في المتصفح (Google Password Manager وَ Apple Keychain)</li><li>مثال: توليد كلمة مرور عشوائية من 16 حرفًا تلقائيًا لحساب على الإنترنت</li></ul>",
+        "key": "لكل حساب كلمة مرور فريدة."
+      },
+      {
+        "title": "المصادقة متعددة العوامل (MFA)",
+        "body": "<p>يقدّم المستخدم <b>عاملين مختلفين أو أكثر</b> للتحقق من هويته. حتى لو سرق المخترق كلمة مرورك فلن يدخل حسابك دون العامل الثاني.</p><ul><li><b>شيء تعرفه:</b> كلمة المرور أو الرقم السري أو أسئلة الأمان</li><li><b>شيء تملكه:</b> رمز من تطبيق المصادقة (OTP) أو مفتاح YubiKey</li><li><b>شيء أنت عليه:</b> Face ID أو بصمة الإصبع</li></ul>",
+        "key": "كلمة المرور وحدها لا تكفي."
+      },
+      {
+        "title": "الاسترداد ورموز النسخ الاحتياطي والتنبيهات",
+        "body": "<ul><li><b>رموز النسخ الاحتياطي:</b> رموز طوارئ مكوّنة من 8 أرقام قابلة للطباعة تُعطى عند إعداد المصادقة متعددة العوامل؛ احتفظ بها في مكان آمن خارج الإنترنت</li><li><b>بريد أو هاتف الاسترداد:</b> وسائل اتصال بديلة للتحقق من هويتك عند إعادة التعيين</li><li><b>تنبيهات الأمان:</b> إشعارات تلقائية مثل «تم اكتشاف تسجيل دخول جديد من جهاز غير معروف»</li></ul>",
+        "key": "خطّط لاستعادة الوصول قبل أن تفقده."
+      },
+      {
+        "title": "تدقيق أمان حساباتك الشخصية",
+        "body": "<p>قيّم نفسك سرًّا بقائمة التحقق من 10 نقاط (دون مشاركة أي كلمة مرور حقيقية):</p><ul><li>1. كلمة مرور فريدة لكل حساب مهم</li><li>2. كلمات مرور من 12 حرفًا فأكثر بحروف متنوعة</li><li>3. المصادقة متعددة العوامل على البريد الأساسي</li><li>4. المصادقة متعددة العوامل على الحسابات المالية والمصرفية</li><li>5. استخدام مدير كلمات مرور</li><li>6. تحديث هاتف الاسترداد والبريد الاحتياطي</li><li>7. فحص ظهور كلمات مرورك في تسريبات البيانات العامة</li><li>8. مراجعة الجلسات النشطة وتسجيل الخروج من الأجهزة غير المعروفة</li><li>9. تفعيل تنبيهات الأمان</li><li>10. عدم استخدام تفاصيل شخصية تطابق تلميحات كلمات المرور</li></ul>",
+        "key": "ثم اختر أهم 3 تحسينات مرتّبة حسب الأولوية."
+      }
+    ]
+  }
+}

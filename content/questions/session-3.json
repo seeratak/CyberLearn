@@ -1,0 +1,252 @@
+{
+  "lesson": "session-3",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "required": true,
+      "message": {
+        "from": "security@netf1ix-support.com",
+        "text": "Dear Customer, your account is suspended due to billing failure. Update your payment info immediately within 24 hours: [Click Here]."
+      },
+      "en": {
+        "q": "Classify this message as Legitimate, Suspicious or Phishing.",
+        "hint": "Look closely at the domain spelling and the greeting.",
+        "answer": "Phishing. Misspelled domain (netf1ix uses the number 1), generic greeting, urgency."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة: سليمة أم مشبوهة أم تصيّد احتيالي؟",
+        "hint": "دقّق في كتابة النطاق (الدومين) وفي التحية.",
+        "answer": "تصيّد احتيالي: النطاق مكتوب بشكل خاطئ (netf1ix بالرقم 1)، وتحية عامة، واستعجال."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 0,
+      "message": {
+        "from": "Vodafone Egypt (Official Short code)",
+        "text": "Your Vodafone Cash transfer of 200 EGP was successful. Current balance is 1,450 EGP. For support, call 888."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "No link, no threat, no request for information.",
+        "answer": "Legitimate. Official short code, standard transaction notice, directs you to the official helpline 888."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "لا يوجد رابط ولا تهديد ولا طلب معلومات.",
+        "answer": "سليمة: رقم مختصر رسمي، وإشعار عملية اعتيادي، ويحيلك إلى خط الدعم الرسمي 888."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "message": {
+        "from": "hr-department@auc-edu-portal-example.com",
+        "text": "Urgent update required from all staff. Please log in using your university credentials to verify your annual tax forms on our external link."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Is the domain really the university's? What is the link asking for?",
+        "answer": "Phishing / Suspicious. Suspicious external domain, high urgency, asks for credentials through an external link."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "هل النطاق فعلًا يخص الجامعة؟ وماذا يطلب الرابط؟",
+        "answer": "تصيّد احتيالي / مشبوهة: نطاق خارجي مشبوه، واستعجال شديد، وطلب بيانات الدخول عبر رابط خارجي."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "required": true,
+      "message": {
+        "from": "support@apple-id-verify-secure.com",
+        "text": "Your Apple ID was used to sign in from a new device in Russia. If this wasn't you, click here immediately to secure your account."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Which trigger is used: fear or greed?",
+        "answer": "Phishing. Deceptive sender domain and fear of an unauthorized login to steal credentials."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "أي دافع نفسي مستخدم: الخوف أم الطمع؟",
+        "answer": "تصيّد احتيالي: نطاق مرسل خادع، وإثارة الخوف من تسجيل دخول غير مصرّح به لسرقة بيانات الدخول."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 0,
+      "message": {
+        "from": "Local University Library (library@university.edu)",
+        "text": "Dear Student, your borrowed book 'Introduction to Cybersecurity' is due in 3 days. You can renew it online through your student portal."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Check the domain, the tone and whether there is any pressure.",
+        "answer": "Legitimate. Official .edu domain, normal reminder, no threats or strange links."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "افحص النطاق والأسلوب وهل هناك أي ضغط.",
+        "answer": "سليمة: نطاق جامعي رسمي (.edu)، وتذكير اعتيادي، دون تهديدات أو روابط غريبة."
+      }
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "message": {
+        "from": "delivery-update@fedex-express-track.net",
+        "text": "Package delivery failed due to missing street number. Pay 15 EGP customs fee via this link to reschedule delivery."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Would a real courier collect fees through a domain like this?",
+        "answer": "Phishing (smishing/email). Suspicious tracking domain, small fee requested through an unverified link."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "هل تحصّل شركة شحن حقيقية رسومًا عبر نطاق كهذا؟",
+        "answer": "تصيّد احتيالي (رسائل نصية/بريد): نطاق تتبّع مشبوه، وطلب رسوم صغيرة عبر رابط غير موثوق."
+      }
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 2,
+      "message": {
+        "from": "admin@microsoft-security-alert-center.com",
+        "text": "Critical security alert: Your enterprise password will expire today. Click here to keep your current password."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Is that really Microsoft's domain?",
+        "answer": "Phishing. Fake Microsoft security domain trying to harvest corporate credentials."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "هل هذا فعلًا نطاق مايكروسوفت؟",
+        "answer": "تصيّد احتيالي: نطاق مزيف لتنبيهات مايكروسوفت يحاول سرقة بيانات الدخول المؤسسية."
+      }
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "options": "message-class",
+      "correct": 0,
+      "message": {
+        "from": "Bank Customer Care (Official SMS)",
+        "text": "Dear Customer, your purchase of 500 EGP at Carrefour was authorized successfully. For inquiries, call the number on the back of your card."
+      },
+      "en": {
+        "q": "Classify this message.",
+        "hint": "Does it ask you to click or share anything?",
+        "answer": "Legitimate. Official notification, no links, no password requests, refers you to the number on your card."
+      },
+      "ar": {
+        "q": "صنّف هذه الرسالة.",
+        "hint": "هل تطلب منك الضغط على شيء أو مشاركة معلومات؟",
+        "answer": "سليمة: إشعار مصرفي رسمي، بلا روابط ولا طلب لكلمات المرور، وتحيلك إلى الرقم المطبوع خلف البطاقة."
+      }
+    },
+    {
+      "id": "q9",
+      "type": "open",
+      "message": {
+        "from": "billing-department@amazon-eg-rewards.com",
+        "text": "Dear Valued Customer, you have been selected to receive a 1,000 EGP shopping voucher as a loyalty reward! To claim your voucher, click the link below and enter your banking card details within the next 2 hours before the offer expires."
+      },
+      "en": {
+        "q": "Final assessment: classify this unseen message, give your evidence and the recommended action.",
+        "hint": "Count the red flags: domain, reward, deadline and what it asks for.",
+        "answer": "Phishing. Evidence: sender domain is not Amazon's official domain, an unsolicited too-good-to-be-true reward, artificial urgency (2 hours), and a request for banking card details. Action: do not click, do not enter card details, delete and report the message."
+      },
+      "ar": {
+        "q": "التقييم النهائي: صنّف هذه الرسالة التي لم يسبق عرضها، واذكر الأدلة والإجراء الموصى به.",
+        "hint": "عدّ علامات التحذير: النطاق، والمكافأة، والمهلة، وما تطلبه الرسالة.",
+        "answer": "تصيّد احتيالي. الأدلة: نطاق المرسل ليس النطاق الرسمي لأمازون، ومكافأة غير متوقعة أجمل من أن تكون حقيقية، واستعجال مصطنع (ساعتان)، وطلب بيانات بطاقة مصرفية. الإجراء: لا تضغط على الرابط، ولا تُدخل بيانات البطاقة، واحذف الرسالة وأبلغ عنها."
+      }
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: A message is safe if it contains the company's logo.",
+        "hint": "Logos are easy to copy.",
+        "answer": "False. Logos are easy to fake. Check the sender domain and verify through an official channel."
+      },
+      "ar": {
+        "q": "صح أم خطأ: تكون الرسالة آمنة إذا كانت تحتوي على شعار الشركة.",
+        "hint": "الشعارات سهلة النسخ.",
+        "answer": "خطأ. يسهل تزييف الشعارات. دقّق في نطاق المرسل وتحقق عبر قناة رسمية."
+      }
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: If a message feels urgent, you should act fast before the offer expires.",
+        "hint": "Urgency is a psychological trigger.",
+        "answer": "False. Urgency is a warning sign. Stop, check and verify before doing anything."
+      },
+      "ar": {
+        "q": "صح أم خطأ: إذا بدت الرسالة عاجلة فعليك التصرف بسرعة قبل انتهاء العرض.",
+        "hint": "الاستعجال أحد الدوافع النفسية.",
+        "answer": "خطأ. الاستعجال علامة تحذير. أوقف الإجراء وافحص الرسالة وتحقق قبل أي خطوة."
+      }
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "True or False: The safest way to verify a suspicious request is to call the official number or type the website address yourself.",
+        "hint": "Use a channel the attacker does not control.",
+        "answer": "True. Verify through an independent, official channel, never through the link in the message."
+      },
+      "ar": {
+        "q": "صح أم خطأ: أأمن طريقة للتحقق من طلب مشبوه هي الاتصال بالرقم الرسمي أو كتابة عنوان الموقع بنفسك.",
+        "hint": "استخدم قناة لا يتحكم فيها المهاجم.",
+        "answer": "صح. تحقق عبر قناة رسمية مستقلة، وليس عبر الرابط الموجود في الرسالة."
+      }
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: Smishing is phishing carried out through SMS text messages.",
+        "hint": "The “S” stands for SMS.",
+        "answer": "True. Smishing is phishing via text messages."
+      },
+      "ar": {
+        "q": "صح أم خطأ: التصيّد عبر الرسائل النصية (Smishing) هو تصيّد يتم عبر الرسائل النصية القصيرة.",
+        "hint": "الحرف S يرمز إلى SMS.",
+        "answer": "صح. Smishing هو تصيّد احتيالي يتم عبر الرسائل النصية."
+      }
+    }
+  ]
+}

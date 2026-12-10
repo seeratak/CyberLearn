@@ -1,0 +1,176 @@
+{
+  "ui": {
+    "en": {
+      "lang": "العربية",
+      "home": "Main menu",
+      "hero": "Learn Cybersecurity",
+      "heroP": "Interactive lessons with slides, practice questions, hints and your own notes. Pick a session to begin.",
+      "ses": "Session",
+      "min": "3 hours",
+      "start": "Start lesson",
+      "cont": "Continue",
+      "done": "Completed ✓",
+      "over": "Overview",
+      "slides": "Slides",
+      "qs": "Questions",
+      "notes": "Notes",
+      "myn": "My notes",
+      "ph": "Write your notes for this slide… (saved in your browser)",
+      "prog": "Progress",
+      "prev": "Previous",
+      "next": "Next",
+      "pr": "Go to questions",
+      "out": "Learning outcomes",
+      "flow": "Session flow",
+      "del": "Student deliverable",
+      "ass": "Assessment",
+      "nxt": "Up next",
+      "inst": "Instructor",
+      "hint": "Hint",
+      "ans": "Show answer",
+      "a": "Answer:",
+      "sl": "Slide",
+      "from": "From:",
+      "ob": "Questions answered",
+      "req": "Required",
+      "rq": "Required questions (must be answered correctly to complete the lesson)",
+      "fin": "Lesson complete! You answered every required question correctly.",
+      "yours": "Type your answer here, then press “Show answer” to compare…",
+      "cr": "Course content &amp; PDFs by <b><bdi>Hadeel Elshaib</bdi></b><br>Website built by <b><bdi>Seeratak</bdi></b>",
+      "pdf": "Download lesson slides (PDF)",
+      "empty": "No lessons are available yet.",
+      "errTitle": "Content could not be loaded",
+      "errHelp": "The content files could not be loaded. Open the site from its GitHub Pages link (not as a file on your computer) and reload the page.",
+      "noq": "No questions for this lesson yet."
+    },
+    "ar": {
+      "lang": "English",
+      "home": "القائمة الرئيسية",
+      "hero": "تعلّم الأمن السيبراني",
+      "heroP": "دروس تفاعلية تضم شرائح وأسئلة تدريبية وتلميحات وملاحظات خاصة بك. اختر جلسة لتبدأ.",
+      "ses": "الجلسة",
+      "min": "3 ساعات",
+      "start": "ابدأ الدرس",
+      "cont": "أكمل الدرس",
+      "done": "اكتمل ✓",
+      "over": "نظرة عامة",
+      "slides": "الشرائح",
+      "qs": "الأسئلة",
+      "notes": "ملاحظات",
+      "myn": "ملاحظاتي",
+      "ph": "اكتب ملاحظاتك عن هذه الشريحة… (تُحفظ في متصفحك)",
+      "prog": "التقدّم",
+      "prev": "السابق",
+      "next": "التالي",
+      "pr": "انتقل إلى الأسئلة",
+      "out": "مخرجات التعلّم",
+      "flow": "مسار الجلسة",
+      "del": "المطلوب من الطالب",
+      "ass": "التقييم",
+      "nxt": "الجلسة التالية",
+      "inst": "المحاضِرة",
+      "hint": "تلميح",
+      "ans": "إظهار الإجابة",
+      "a": "الإجابة:",
+      "sl": "الشريحة",
+      "from": "من:",
+      "ob": "أسئلة تمت الإجابة عنها",
+      "req": "مطلوب",
+      "rq": "الأسئلة المطلوبة (يجب الإجابة عنها إجابة صحيحة لإكمال الدرس)",
+      "fin": "أكملت الدرس! أجبت عن جميع الأسئلة المطلوبة إجابة صحيحة.",
+      "yours": "اكتب إجابتك هنا ثم اضغط «إظهار الإجابة» للمقارنة…",
+      "cr": "المحتوى العلمي وملفات PDF من إعداد <b><bdi>Hadeel Elshaib</bdi></b><br>تصميم الموقع وبرمجته: <b><bdi>Seeratak</bdi></b>",
+      "pdf": "تنزيل شرائح الدرس (PDF)",
+      "empty": "لا توجد دروس متاحة بعد.",
+      "errTitle": "تعذّر تحميل المحتوى",
+      "errHelp": "تعذّر تحميل ملفات المحتوى. افتح الموقع من رابط GitHub Pages وليس من ملف على جهازك، ثم أعد تحميل الصفحة.",
+      "noq": "لا توجد أسئلة لهذا الدرس بعد."
+    }
+  },
+  "optionSets": {
+    "security-terms": {
+      "en": [
+        "Threat",
+        "Vulnerability",
+        "Control",
+        "Attack"
+      ],
+      "ar": [
+        "تهديد",
+        "ثغرة",
+        "ضابط أمان",
+        "هجوم"
+      ]
+    },
+    "cia": {
+      "en": [
+        "Confidentiality",
+        "Integrity",
+        "Availability"
+      ],
+      "ar": [
+        "السرية",
+        "سلامة البيانات",
+        "التوافر"
+      ]
+    },
+    "malware": {
+      "en": [
+        "Ransomware",
+        "Trojan Horse",
+        "Phishing",
+        "Brute Force Attack"
+      ],
+      "ar": [
+        "برمجيات الفدية",
+        "حصان طروادة",
+        "التصيّد الاحتيالي",
+        "هجوم القوة الغاشمة"
+      ]
+    },
+    "message-class": {
+      "en": [
+        "Legitimate",
+        "Suspicious",
+        "Phishing"
+      ],
+      "ar": [
+        "سليمة",
+        "مشبوهة",
+        "تصيّد احتيالي"
+      ]
+    },
+    "true-false": {
+      "en": [
+        "True",
+        "False"
+      ],
+      "ar": [
+        "صح",
+        "خطأ"
+      ]
+    },
+    "authn-authz": {
+      "en": [
+        "Who are you?",
+        "What are you allowed to access?"
+      ],
+      "ar": [
+        "من أنت؟",
+        "ما الذي يُسمح لك بالوصول إليه؟"
+      ]
+    },
+    "mfa-factors": {
+      "en": [
+        "Something you know",
+        "Something you have",
+        "Something you are"
+      ],
+      "ar": [
+        "شيء تعرفه",
+        "شيء تملكه",
+        "شيء أنت عليه (خاصية حيوية)"
+      ]
+    }
+  }
+}

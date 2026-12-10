@@ -1,0 +1,104 @@
+{
+  "id": "session-2",
+  "icon": "🦠",
+  "en": {
+    "title": "Cyber Threats & Attack Landscape",
+    "sub": "Who attacks, how they attack, and what the impact looks like",
+    "outcomes": [
+      "Recognize common attacker categories (awareness level)",
+      "Differentiate malware types and attack categories",
+      "Explain the attack chain: Vulnerability → Exploit → Attack → Impact",
+      "Identify likely consequences of common incidents"
+    ],
+    "flow": [
+      "Recap + warm-up",
+      "Threat actors",
+      "Malware",
+      "Break",
+      "Common attack types",
+      "Attacks + vulnerability/exploit",
+      "Real-world case study",
+      "Debrief"
+    ],
+    "deliverable": "Completed threat/impact matrix",
+    "assessment": "Scenario-based matching exercise",
+    "next": "Session 3 — Social Engineering & Phishing",
+    "slides": [
+      {
+        "title": "Who are the attackers?",
+        "body": "<p>A <b>threat actor</b> is a person or group that can turn a threat into harm. Understanding motives helps predict methods.</p><ul><li><b>Cybercriminals:</b> money and extortion (stealing card databases)</li><li><b>Hacktivists:</b> political or social statements (taking down a website in protest)</li><li><b>Insiders:</b> employees or authorized users who misuse access, accidentally or maliciously</li><li><b>Nation-state actors:</b> espionage or attacks on critical infrastructure</li></ul>",
+        "key": "Different attackers, different motives."
+      },
+      {
+        "title": "Malware",
+        "body": "<ul><li><b>Virus:</b> attaches to a legitimate file and needs a human to run it (Party_Invitation.doc.exe)</li><li><b>Worm:</b> self-replicates across networks (SQL Slammer, 2003)</li><li><b>Trojan Horse:</b> disguised as helpful software, installs a backdoor</li><li><b>Ransomware:</b> encrypts files and demands payment (WannaCry)</li><li><b>Keyloggers & Spyware:</b> silently record keystrokes and activity</li></ul>",
+        "key": "Malware is software built to cause harm."
+      },
+      {
+        "title": "Common attack methods",
+        "body": "<ul><li><b>Phishing:</b> a fake message with a fake link</li><li><b>Credential stuffing:</b> leaked passwords tried on other sites, because people reuse passwords</li><li><b>Man-in-the-Middle:</b> a fake public Wi-Fi like “Airport Free Wi-Fi” intercepts your data</li><li><b>Brute force:</b> software tries millions of password combinations</li></ul>",
+        "key": "Common attack types."
+      },
+      {
+        "title": "The attack chain",
+        "body": "<p><b>Vulnerability → Exploit → Attack → Impact</b></p><p><em>Back door left open (vulnerability), fake key (exploit), thief enters (attack), TV and money stolen (impact).</em></p>",
+        "key": "Break the chain early and the impact never happens."
+      },
+      {
+        "title": "Case study: WannaCry 2017",
+        "body": "<p>Infected <b>200,000+ computers in 150 countries</b> within hours and forced UK NHS hospitals to cancel surgeries.</p><ul><li><b>Vulnerability:</b> outdated Windows without security updates</li><li><b>Exploit:</b> a worm spread automatically with no user action</li><li><b>Impact:</b> shutdowns, lost data access, ransom demands</li></ul>",
+        "key": "Always keep systems updated and keep regular backups."
+      }
+    ]
+  },
+  "ar": {
+    "title": "التهديدات السيبرانية وبيئة الهجمات",
+    "sub": "من يهاجم؟ وكيف يهاجم؟ وما حجم الأثر؟",
+    "outcomes": [
+      "التعرّف على فئات المهاجمين الشائعة (على مستوى التوعية)",
+      "التمييز بين أنواع البرمجيات الخبيثة وفئات الهجمات",
+      "شرح سلسلة الهجوم: ثغرة ← استغلال ← هجوم ← أثر",
+      "تحديد النتائج المحتملة للحوادث الشائعة"
+    ],
+    "flow": [
+      "مراجعة وتهيئة",
+      "جهات التهديد",
+      "البرمجيات الخبيثة",
+      "استراحة",
+      "أنواع الهجمات الشائعة",
+      "الهجمات والثغرات والاستغلال",
+      "دراسة حالة واقعية",
+      "مراجعة ختامية"
+    ],
+    "deliverable": "مصفوفة التهديد والأثر مكتملة",
+    "assessment": "تمرين مطابقة قائم على السيناريوهات",
+    "next": "الجلسة 3 — الهندسة الاجتماعية والتصيّد الاحتيالي",
+    "slides": [
+      {
+        "title": "من هم المهاجمون؟",
+        "body": "<p><b>جهة التهديد</b> هي فرد أو مجموعة قادرة على تحويل التهديد إلى ضرر. وفهم دوافعها يساعدنا على توقّع أساليبها.</p><ul><li><b>مجرمو الإنترنت:</b> دافعهم المال والابتزاز (سرقة قواعد بيانات البطاقات)</li><li><b>الناشطون السيبرانيون (Hacktivists):</b> دافعهم سياسي أو اجتماعي (إسقاط موقع حكومي احتجاجًا)</li><li><b>المطّلعون من الداخل (Insiders):</b> موظفون أو مستخدمون مخوّلون يسيئون استخدام صلاحياتهم عن قصد أو بالخطأ</li><li><b>جهات ترعاها دول:</b> تجسس أو استهداف للبنية التحتية الحيوية</li></ul>",
+        "key": "مهاجمون مختلفون، ودوافع مختلفة."
+      },
+      {
+        "title": "البرمجيات الخبيثة",
+        "body": "<ul><li><b>الفيروس:</b> يلتصق بملف سليم ويحتاج إلى تشغيل بشري (Party_Invitation.doc.exe)</li><li><b>الدودة:</b> تنسخ نفسها وتنتشر عبر الشبكات تلقائيًا (SQL Slammer عام 2003)</li><li><b>حصان طروادة:</b> يتنكّر في صورة برنامج مفيد ويزرع باب خلفيًا</li><li><b>برمجيات الفدية:</b> تشفّر الملفات وتطلب مبلغًا للإفراج عنها (WannaCry)</li><li><b>برمجيات التجسس وتسجيل المفاتيح:</b> تسجّل ما تكتبه ونشاطك بصمت</li></ul>",
+        "key": "البرمجية الخبيثة برنامج صُمّم لإلحاق الضرر."
+      },
+      {
+        "title": "أساليب الهجوم الشائعة",
+        "body": "<ul><li><b>التصيّد الاحتيالي:</b> رسالة مزيفة برابط مزيف</li><li><b>حشو بيانات الاعتماد:</b> تجربة كلمات مرور مسرّبة على مواقع أخرى لأن الناس يعيدون استخدام كلمات المرور</li><li><b>هجوم الرجل في المنتصف:</b> شبكة واي فاي عامة مزيفة مثل «Airport Free Wi-Fi» تعترض بياناتك</li><li><b>القوة الغاشمة:</b> برنامج يجرّب ملايين التركيبات لكلمة المرور</li></ul>",
+        "key": "أنواع الهجمات الشائعة."
+      },
+      {
+        "title": "سلسلة الهجوم",
+        "body": "<p><b>ثغرة ← استغلال ← هجوم ← أثر</b></p><p><em>الباب الخلفي مفتوح (ثغرة)، ومفتاح مزيف (استغلال)، واللص يدخل (هجوم)، وسرقة التلفاز والمال (أثر).</em></p>",
+        "key": "اقطع السلسلة مبكرًا ولن يقع الأثر."
+      },
+      {
+        "title": "دراسة حالة: WannaCry عام 2017",
+        "body": "<p>أصاب <b>أكثر من 200,000 حاسوب في 150 دولة</b> خلال ساعات، واضطرت مستشفيات هيئة الخدمات الصحية البريطانية (NHS) إلى إلغاء عمليات جراحية.</p><ul><li><b>الثغرة:</b> أنظمة ويندوز قديمة دون تحديثات أمنية</li><li><b>الاستغلال:</b> دودة انتشرت تلقائيًا دون تدخل المستخدم</li><li><b>الأثر:</b> توقف كامل للأعمال وفقدان الوصول إلى البيانات ومطالب فدية</li></ul>",
+        "key": "حدّث أنظمتك دائمًا واحتفظ بنسخ احتياطية منتظمة."
+      }
+    ]
+  }
+}

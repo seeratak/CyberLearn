@@ -1,0 +1,104 @@
+{
+  "id": "session-3",
+  "icon": "🎣",
+  "en": {
+    "title": "Social Engineering & Phishing",
+    "sub": "Spot the manipulation, investigate the message, choose the safe action",
+    "outcomes": [
+      "Define social engineering and explain why humans are targeted as the “weakest link”",
+      "Identify the core psychological triggers with concrete examples",
+      "Distinguish between the different forms of phishing",
+      "Investigate suspicious messages with a repeatable verification checklist"
+    ],
+    "flow": [
+      "Recap + live poll",
+      "Social engineering",
+      "Core psychological triggers",
+      "Break",
+      "Phishing types",
+      "Warning signs",
+      "Investigation lab",
+      "Debrief"
+    ],
+    "deliverable": "Phishing red-flag checklist + classified examples",
+    "assessment": "Individual analysis of one unseen message",
+    "next": "Session 4 — Identity, Passwords & MFA",
+    "slides": [
+      {
+        "title": "What is social engineering?",
+        "body": "<p>Manipulating people into giving up confidential information, performing unsafe actions or bypassing security controls through <b>psychological trickery</b>. It exploits trust, emotions and helpfulness.</p><ul><li>A fake “IT” caller asks for your password to fix an urgent error</li><li><b>Tailgating:</b> someone in a delivery uniform waits at a secure door and a kind employee holds it open without checking an ID badge</li></ul>",
+        "key": "Attackers hack people before they hack systems."
+      },
+      {
+        "title": "Psychological triggers",
+        "body": "<ul><li><b>Urgency:</b> “Your account will be closed in 30 minutes!”</li><li><b>Authority & fear:</b> a fake tax authority threatens arrest unless you pay</li><li><b>Greed & curiosity:</b> “You won a smartphone! Click to claim.”</li><li><b>Helpfulness:</b> a “colleague” stranded abroad urgently needs money</li></ul>",
+        "key": "Emotions are used to bypass rational thinking."
+      },
+      {
+        "title": "Types of phishing",
+        "body": "<ul><li><b>Phishing (email):</b> a fake “Netflix payment failed” email with a fake login page</li><li><b>Smishing (SMS):</b> a fake DHL text asking you to “update your address”</li><li><b>Vishing (voice):</b> an automated call: “press 1 to speak to a fraud specialist”</li><li><b>Whaling / CEO fraud:</b> targets executives, or pretends to be one, to approve wire transfers</li></ul>",
+        "key": "Same trick, different channel."
+      },
+      {
+        "title": "Warning signs",
+        "body": "<ul><li><b>Generic greeting:</b> “Dear Customer”</li><li><b>Suspicious sender:</b> support@paypa1.com (number 1 instead of the letter l)</li><li><b>Unusual requests:</b> passwords, PINs or card details through a link</li><li>Urgency, threats, or a reward that is too good to be true</li></ul>",
+        "key": "Always check the sender domain carefully."
+      },
+      {
+        "title": "STOP → CHECK → VERIFY → REPORT",
+        "body": "<ul><li><b>STOP:</b> do not click, open attachments or reply when you feel rushed</li><li><b>CHECK:</b> sender address, urgency, unusual requests</li><li><b>VERIFY:</b> confirm through an independent official channel (call the official number or type the website yourself)</li><li><b>REPORT:</b> tell your IT department or use the official “Report phishing” tool</li></ul>",
+        "key": "Your repeatable verification checklist."
+      }
+    ]
+  },
+  "ar": {
+    "title": "الهندسة الاجتماعية والتصيّد الاحتيالي",
+    "sub": "اكتشف التلاعب، وافحص الرسالة، واختر الإجراء الآمن",
+    "outcomes": [
+      "تعريف الهندسة الاجتماعية وشرح سبب استهداف البشر بوصفهم «أضعف حلقة»",
+      "تحديد الدوافع النفسية الأساسية التي يستغلها المهاجمون مع أمثلة",
+      "التمييز بين أشكال التصيّد الاحتيالي المختلفة",
+      "فحص الرسائل المشبوهة بقائمة تحقق قابلة للتكرار"
+    ],
+    "flow": [
+      "مراجعة واستطلاع مباشر",
+      "الهندسة الاجتماعية",
+      "الدوافع النفسية الأساسية",
+      "استراحة",
+      "أنواع التصيّد",
+      "علامات التحذير",
+      "مختبر التحقيق في التصيّد",
+      "مراجعة ختامية"
+    ],
+    "deliverable": "قائمة تحقق بعلامات التصيّد + أمثلة مصنّفة",
+    "assessment": "تحليل فردي لرسالة لم يسبق عرضها",
+    "next": "الجلسة 4 — الهوية وكلمات المرور والمصادقة متعددة العوامل",
+    "slides": [
+      {
+        "title": "ما هي الهندسة الاجتماعية؟",
+        "body": "<p>هي التلاعب بالأشخاص لدفعهم إلى كشف معلومات سرية أو القيام بتصرفات غير آمنة أو تجاوز ضوابط الأمان، عبر <b>الخداع النفسي</b>. وهي تستغل الثقة والعواطف والرغبة في المساعدة.</p><ul><li>متصل ينتحل صفة «قسم تقنية المعلومات» ويطلب كلمة مرورك لإصلاح «عطل عاجل»</li><li><b>التسلل خلف شخص مخوّل (Tailgating):</b> شخص يرتدي زي توصيل ينتظر عند باب مؤمَّن، فيمسك له موظف لطيف الباب دون التحقق من بطاقته</li></ul>",
+        "key": "المهاجمون يخترقون الأشخاص قبل أن يخترقوا الأنظمة."
+      },
+      {
+        "title": "الدوافع النفسية",
+        "body": "<ul><li><b>الاستعجال:</b> «سيُغلق حسابك خلال 30 دقيقة!»</li><li><b>السلطة والخوف:</b> جهة ضرائب مزيفة تهدد بالاعتقال ما لم تدفع</li><li><b>الطمع والفضول:</b> «ربحت هاتفًا ذكيًا! اضغط لاستلامه»</li><li><b>الرغبة في المساعدة:</b> «زميل» عالق في الخارج يحتاج إلى مال بشكل عاجل</li></ul>",
+        "key": "تُستخدم العواطف لتعطيل التفكير المنطقي."
+      },
+      {
+        "title": "أنواع التصيّد الاحتيالي",
+        "body": "<ul><li><b>التصيّد عبر البريد الإلكتروني:</b> بريد مزيف «فشل دفع اشتراك Netflix» برابط إلى صفحة دخول مزيفة</li><li><b>التصيّد عبر الرسائل النصية (Smishing):</b> رسالة مزيفة باسم DHL تطلب «تحديث العنوان»</li><li><b>التصيّد الصوتي عبر الهاتف (Vishing):</b> اتصال آلي: «اضغط 1 للتحدث مع أخصائي الاحتيال»</li><li><b>التصيّد الموجّه لكبار المسؤولين (Whaling) / احتيال المدير التنفيذي:</b> يستهدف المديرين أو ينتحل صفتهم لاعتماد تحويلات مالية</li></ul>",
+        "key": "الخدعة نفسها، والقناة مختلفة."
+      },
+      {
+        "title": "علامات التحذير",
+        "body": "<ul><li><b>تحية عامة:</b> «عزيزي العميل»</li><li><b>مرسل مشبوه:</b> support@paypa1.com (الرقم 1 بدل الحرف l)</li><li><b>طلبات غير معتادة:</b> كلمات مرور أو أرقام سرية أو بيانات بطاقة عبر رابط</li><li>استعجال أو تهديد أو مكافأة تبدو أجمل من أن تكون حقيقية</li></ul>",
+        "key": "دقّق دائمًا في نطاق المرسل (الدومين)."
+      },
+      {
+        "title": "أوقف ← افحص ← تحقق ← أبلغ",
+        "body": "<ul><li><b>أوقف:</b> لا تضغط على الروابط ولا تفتح المرفقات ولا ترد عندما تشعر بالاستعجال</li><li><b>افحص:</b> عنوان المرسل، والاستعجال، والطلبات غير المعتادة</li><li><b>تحقق:</b> تأكد عبر قناة رسمية مستقلة (اتصل بالرقم الرسمي أو اكتب عنوان الموقع بنفسك)</li><li><b>أبلغ:</b> أخبر قسم تقنية المعلومات أو استخدم أداة «الإبلاغ عن التصيّد» الرسمية</li></ul>",
+        "key": "قائمة التحقق التي يمكنك تكرارها في كل مرة."
+      }
+    ]
+  }
+}

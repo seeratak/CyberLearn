@@ -1,0 +1,104 @@
+{
+  "id": "session-1",
+  "icon": "🔐",
+  "en": {
+    "title": "Cybersecurity Foundations",
+    "sub": "Core concepts, the CIA Triad and why security matters",
+    "outcomes": [
+      "Define cybersecurity in simple terms and name what needs protection",
+      "Understand the core concepts: Asset, Threat, Vulnerability and Risk",
+      "Explain confidentiality, integrity and availability (CIA)",
+      "Recognize that security means people, process and technology"
+    ],
+    "flow": [
+      "Welcome + diagnostic",
+      "Foundations",
+      "Terminology",
+      "Break",
+      "CIA + people/process/technology",
+      "Scenario activity",
+      "Debrief + quiz",
+      "Exit ticket"
+    ],
+    "deliverable": "Completed scenario worksheet",
+    "assessment": "3-question exit quiz + a one-minute explanation of the CIA Triad",
+    "next": "Session 2 — Cyber Threats & Attack Landscape",
+    "slides": [
+      {
+        "title": "What is cybersecurity?",
+        "body": "<p>The practice of protecting <b>systems, networks, programs, devices and data</b> from digital attacks, unauthorized access, damage or theft.</p><p><em>Analogy: you lock your front door and install cameras; cybersecurity is your digital lock.</em></p><ul><li><b>Personal data:</b> passwords, photos, ID numbers, messages</li><li><b>Accounts:</b> email, social media, banking apps</li><li><b>Devices:</b> smartphones, laptops, home routers</li></ul>",
+        "key": "Cybersecurity protects what matters in the digital world."
+      },
+      {
+        "title": "Security vocabulary",
+        "body": "<ul><li><b>Asset:</b> something of value that needs protection</li><li><b>Threat:</b> anything that can cause harm (hacker, malware, phishing, human error). A threat does not mean an attack has already happened.</li><li><b>Vulnerability:</b> a weakness that can be exploited (weak password, unpatched software)</li><li><b>Attack:</b> an attempt to exploit a weakness to cause harm</li><li><b>Risk:</b> the possibility that a threat exploits a vulnerability and causes impact</li></ul>",
+        "key": "A threat meets a vulnerability: risk to an asset."
+      },
+      {
+        "title": "Attack chain & controls",
+        "body": "<p><b>Vulnerability → Exploitation → Attack → Impact</b><br>Weak password → account compromise → unauthorized access → data exposure</p><p><b>Controls</b> prevent, detect or reduce impact:</p><ul><li>Weak password → strong password</li><li>No MFA → enable MFA</li><li>Outdated software → security updates</li><li>Suspicious email → awareness + verification</li><li>Data loss → backups</li></ul>",
+        "key": "Four questions: What are we protecting? Who could harm it? What could happen? How do we reduce the risk?"
+      },
+      {
+        "title": "The CIA Triad",
+        "body": "<ul><li><b>Confidentiality:</b> only authorized people access sensitive information (a private WhatsApp message)</li><li><b>Integrity:</b> data is accurate and not tampered with (your bank balance)</li><li><b>Availability:</b> systems are accessible when needed (an ATM at 2 AM)</li></ul><p><em>Online banking: only you access the account, balances stay accurate, the account works when needed.</em></p>",
+        "key": "Every incident harms at least one of C, I or A."
+      },
+      {
+        "title": "People, Process, Technology",
+        "body": "<ul><li><b>People:</b> the first line of defense, or the weakest link if untrained</li><li><b>Process:</b> rules and procedures (lock your screen when you leave your desk)</li><li><b>Technology:</b> antivirus, firewalls, encryption</li></ul>",
+        "key": "Good security needs all three."
+      }
+    ]
+  },
+  "ar": {
+    "title": "أساسيات الأمن السيبراني",
+    "sub": "المفاهيم الأساسية وثالوث CIA وأهمية الأمان في حياتنا",
+    "outcomes": [
+      "تعريف الأمن السيبراني بعبارات بسيطة وتحديد ما يحتاج إلى حماية",
+      "فهم المفاهيم الأساسية: الأصل والتهديد والثغرة والمخاطر",
+      "شرح السرية وسلامة البيانات والتوافر (ثالوث CIA)",
+      "إدراك أن الأمان يقوم على الأشخاص والعمليات والتقنية"
+    ],
+    "flow": [
+      "الترحيب والاختبار التشخيصي",
+      "الأساسيات",
+      "المصطلحات",
+      "استراحة",
+      "ثالوث CIA والأشخاص/العمليات/التقنية",
+      "نشاط السيناريوهات",
+      "مراجعة واختبار قصير",
+      "تذكرة الخروج"
+    ],
+    "deliverable": "ورقة عمل السيناريوهات مكتملة",
+    "assessment": "اختبار خروج من 3 أسئلة + شرح ثالوث CIA في دقيقة واحدة",
+    "next": "الجلسة 2 — التهديدات السيبرانية وبيئة الهجمات",
+    "slides": [
+      {
+        "title": "ما هو الأمن السيبراني؟",
+        "body": "<p>هو ممارسة حماية <b>الأنظمة والشبكات والبرامج والأجهزة والبيانات</b> من الهجمات الرقمية والوصول غير المصرّح به والتلف أو السرقة.</p><p><em>تشبيه: كما تقفل باب بيتك وتركّب كاميرات مراقبة، فالأمن السيبراني هو قفلك الرقمي.</em></p><ul><li><b>البيانات الشخصية:</b> كلمات المرور والصور وأرقام الهوية والرسائل</li><li><b>الحسابات:</b> البريد الإلكتروني ووسائل التواصل وتطبيقات البنوك</li><li><b>الأجهزة:</b> الهواتف الذكية والحواسيب وأجهزة الراوتر المنزلية</li></ul>",
+        "key": "الأمن السيبراني يحمي كل ما له قيمة في العالم الرقمي."
+      },
+      {
+        "title": "مصطلحات الأمان",
+        "body": "<ul><li><b>الأصل (Asset):</b> كل ما له قيمة ويحتاج إلى حماية</li><li><b>التهديد (Threat):</b> أي شيء قد يسبب ضررًا (مخترق، برمجية خبيثة، تصيّد، خطأ بشري). وجود التهديد لا يعني أن هجومًا قد وقع.</li><li><b>الثغرة (Vulnerability):</b> نقطة ضعف يمكن استغلالها (كلمة مرور ضعيفة، برامج غير محدّثة)</li><li><b>الهجوم (Attack):</b> محاولة لاستغلال نقطة ضعف لإلحاق الضرر</li><li><b>الخطر (Risk):</b> احتمال أن يستغل تهديدٌ ثغرةً فيحدث أثر غير مرغوب فيه</li></ul>",
+        "key": "عندما يلتقي التهديد بالثغرة ينشأ خطر على الأصل."
+      },
+      {
+        "title": "سلسلة الهجوم وضوابط الأمان",
+        "body": "<p><b>ثغرة ← استغلال ← هجوم ← أثر</b><br>كلمة مرور ضعيفة ← اختراق الحساب ← وصول غير مصرّح به ← انكشاف البيانات</p><p><b>ضوابط الأمان</b> تمنع المشكلات أو تكشفها أو تقلل أثرها:</p><ul><li>كلمة مرور ضعيفة ← كلمة مرور قوية</li><li>غياب المصادقة متعددة العوامل ← تفعيلها</li><li>برامج قديمة ← تحديثات أمنية</li><li>بريد مشبوه ← وعي وتحقق</li><li>فقدان البيانات ← نسخ احتياطي</li></ul>",
+        "key": "أربعة أسئلة: ما الذي نحميه؟ من قد يؤذيه؟ ماذا قد يحدث؟ كيف نقلل الخطر؟"
+      },
+      {
+        "title": "ثالوث CIA",
+        "body": "<ul><li><b>السرية (Confidentiality):</b> لا يطّلع على المعلومات الحساسة إلا المصرّح لهم (رسالة واتساب خاصة)</li><li><b>سلامة البيانات (Integrity):</b> البيانات دقيقة وكاملة ولم يعبث بها أحد (رصيدك البنكي)</li><li><b>التوافر (Availability):</b> الأنظمة متاحة للمستخدمين المصرّح لهم عند الحاجة (صراف آلي يعمل في الثانية فجرًا)</li></ul><p><em>في الخدمات المصرفية: لا يدخل الحساب إلا صاحبه، وتبقى الأرصدة صحيحة، ويعمل الحساب عند الحاجة.</em></p>",
+        "key": "كل حادثة أمنية تضرّ بواحد على الأقل من: السرية أو السلامة أو التوافر."
+      },
+      {
+        "title": "الأشخاص والعمليات والتقنية",
+        "body": "<ul><li><b>الأشخاص:</b> خط الدفاع الأول، أو أضعف حلقة إذا لم يُدرَّبوا</li><li><b>العمليات:</b> القواعد والسياسات والإجراءات (قفل الشاشة كلما غادرت مكتبك)</li><li><b>التقنية:</b> مضادات الفيروسات وجدران الحماية والتشفير</li></ul>",
+        "key": "الأمان الجيد يحتاج إلى الثلاثة معًا."
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "lesson": "session-1",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "options": "security-terms",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "A weak password is a:",
+        "hint": "It is a weakness that can be exploited, not the one doing the harm.",
+        "answer": "Vulnerability."
+      },
+      "ar": {
+        "q": "كلمة المرور الضعيفة تُعدّ:",
+        "hint": "هي نقطة ضعف يمكن استغلالها، وليست هي من يُحدث الضرر.",
+        "answer": "ثغرة."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "options": "security-terms",
+      "correct": 2,
+      "required": true,
+      "en": {
+        "q": "Multi-factor authentication (MFA) is an example of a:",
+        "hint": "It is a measure used to reduce risk.",
+        "answer": "Control."
+      },
+      "ar": {
+        "q": "المصادقة متعددة العوامل (MFA) مثال على:",
+        "hint": "هي إجراء يُستخدم لتقليل الخطر.",
+        "answer": "ضابط أمان."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "options": "cia",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Someone changes your bank balance without authorization. Which CIA property is affected?",
+        "hint": "The data is no longer accurate or trustworthy.",
+        "answer": "Integrity (data was altered without authorization)."
+      },
+      "ar": {
+        "q": "قام شخص بتغيير رصيدك البنكي دون تصريح. أي عنصر من ثالوث CIA تأثّر؟",
+        "hint": "لم تعد البيانات دقيقة ولا موثوقة.",
+        "answer": "سلامة البيانات (Integrity)، لأن البيانات عُدّلت دون تصريح."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "open",
+      "en": {
+        "q": "Scenario A: Sarah leaves her laptop unlocked; her younger brother deletes half of her school project. Identify the asset, threat, vulnerability and CIA element.",
+        "hint": "What was changed, who touched it, and what did Sarah forget to do?",
+        "answer": "Asset: the school project / laptop. Threat: unauthorized access (brother altering the file). Vulnerability: laptop left unlocked and unattended. CIA: Integrity."
+      },
+      "ar": {
+        "q": "السيناريو أ: تركت سارة حاسوبها مفتوحًا دون قفل، فحذف أخوها الأصغر نصف مشروعها الدراسي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.",
+        "hint": "ما الذي تغيّر؟ ومن عبث به؟ وماذا نسيت سارة أن تفعل؟",
+        "answer": "الأصل: مشروع سارة الدراسي / الحاسوب. التهديد: وصول غير مصرّح به (تعديل الأخ للملف). الثغرة: ترك الحاسوب مفتوحًا دون رقابة. العنصر المتأثر: سلامة البيانات."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "open",
+      "en": {
+        "q": "Scenario B: A criminal sends a fake text pretending to be the mobile provider and tricks a user into revealing their online banking password. Identify the asset, threat, vulnerability and CIA element.",
+        "hint": "A secret ended up in the wrong hands.",
+        "answer": "Asset: online banking account and credentials. Threat: social engineering / phishing attacker. Vulnerability: human trust, lack of phishing awareness. CIA: Confidentiality."
+      },
+      "ar": {
+        "q": "السيناريو ب: أرسل مجرم إلكتروني رسالة نصية مزيفة منتحلًا صفة مزوّد خدمة الهاتف المحمول، وخدع مستخدمًا ليكشف كلمة مرور حسابه المصرفي. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.",
+        "hint": "سرّ وصل إلى شخص غير مخوّل.",
+        "answer": "الأصل: الحساب المصرفي وبيانات الدخول. التهديد: مهاجم يستخدم الهندسة الاجتماعية / التصيّد. الثغرة: الثقة البشرية وقلة الوعي برسائل التصيّد. العنصر المتأثر: السرية."
+      }
+    },
+    {
+      "id": "q6",
+      "type": "open",
+      "en": {
+        "q": "Scenario C: A university server crashes before final exams because too many students log in at once, with no proper scaling. Identify the asset, threat, vulnerability and CIA element.",
+        "hint": "Students cannot reach the system when they need it.",
+        "answer": "Asset: exam submission portal / server. Threat: traffic surge / overload. Vulnerability: inadequate capacity, no load balancing. CIA: Availability."
+      },
+      "ar": {
+        "q": "السيناريو ج: تعطّل خادم الجامعة قبل الامتحانات النهائية لأن عددًا كبيرًا من الطلاب سجّلوا الدخول في وقت واحد دون توسعة مناسبة للخادم. حدّد الأصل والتهديد والثغرة وعنصر CIA المتأثر.",
+        "hint": "لم يستطع الطلاب الوصول إلى النظام وقت حاجتهم إليه.",
+        "answer": "الأصل: بوابة تسليم الامتحانات / الخادم. التهديد: ازدحام مفاجئ في الدخول (حمل زائد). الثغرة: سعة غير كافية أو غياب موازنة الأحمال. العنصر المتأثر: التوافر."
+      }
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: A threat means an attack has already happened.",
+        "hint": "A threat is only the potential to cause harm.",
+        "answer": "False. A threat is anything that can cause harm; it does not mean an attack has already happened."
+      },
+      "ar": {
+        "q": "صح أم خطأ: التهديد يعني أن هجومًا قد وقع بالفعل.",
+        "hint": "التهديد مجرد احتمال لحدوث ضرر.",
+        "answer": "خطأ. التهديد هو أي شيء قد يسبب ضررًا، ولا يعني أن هجومًا قد وقع."
+      }
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: Cybersecurity depends only on technology such as antivirus and firewalls.",
+        "hint": "Remember the three pillars.",
+        "answer": "False. Security needs people, process and technology together."
+      },
+      "ar": {
+        "q": "صح أم خطأ: يعتمد الأمن السيبراني على التقنية وحدها، مثل مضادات الفيروسات وجدران الحماية.",
+        "hint": "تذكّر الأركان الثلاثة.",
+        "answer": "خطأ. يحتاج الأمان إلى الأشخاص والعمليات والتقنية معًا."
+      }
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: An ATM that works at 2 AM when you need cash is an example of Availability.",
+        "hint": "Is the system accessible when needed?",
+        "answer": "True. Availability means systems are accessible to authorized users whenever they need them."
+      },
+      "ar": {
+        "q": "صح أم خطأ: عمل الصراف الآلي في الثانية فجرًا عند حاجتك إلى النقود مثال على التوافر.",
+        "hint": "هل النظام متاح عند الحاجة؟",
+        "answer": "صح. التوافر يعني أن تكون الأنظمة متاحة للمستخدمين المصرّح لهم متى احتاجوا إليها."
+      }
+    }
+  ]
+}

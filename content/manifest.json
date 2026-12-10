@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "courses": [
+    {
+      "id": "intro-cybersecurity",
+      "title": {
+        "en": "Introduction to Cybersecurity",
+        "ar": "مقدمة في الأمن السيبراني"
+      },
+      "instructor": "Hadeel Elshaib",
+      "lessons": [
+        {
+          "id": "session-1",
+          "order": 1,
+          "lesson": "content/lessons/session-1.json",
+          "questions": "content/questions/session-1.json",
+          "pdf": "assets/pdfs/session-1.pdf"
+        },
+        {
+          "id": "session-2",
+          "order": 2,
+          "lesson": "content/lessons/session-2.json",
+          "questions": "content/questions/session-2.json",
+          "pdf": "assets/pdfs/session-2.pdf"
+        },
+        {
+          "id": "session-3",
+          "order": 3,
+          "lesson": "content/lessons/session-3.json",
+          "questions": "content/questions/session-3.json",
+          "pdf": "assets/pdfs/session-3.pdf"
+        },
+        {
+          "id": "session-4",
+          "order": 4,
+          "lesson": "content/lessons/session-4.json",
+          "questions": "content/questions/session-4.json",
+          "pdf": "assets/pdfs/session-4.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "lesson": "session-4",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "options": "authn-authz",
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Entering your password or using your fingerprint to unlock your phone answers which question?",
+        "hint": "Think about proving that you are really you.",
+        "answer": "“Who are you?” This is authentication."
+      },
+      "ar": {
+        "q": "إدخال كلمة المرور أو استخدام بصمتك لفتح هاتفك يجيب عن أي سؤال؟",
+        "hint": "فكّر في إثبات أنك أنت فعلًا.",
+        "answer": "«من أنت؟» وهذه هي المصادقة."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "options": "authn-authz",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "After logging in to a portal, a student can view grades but only an administrator can edit financial records. Which question does this answer?",
+        "hint": "This happens after you have already logged in.",
+        "answer": "“What are you allowed to access?” This is authorization."
+      },
+      "ar": {
+        "q": "بعد تسجيل الدخول إلى البوابة يستطيع الطالب عرض الدرجات، لكن المسؤول وحده يعدّل السجلات المالية. أي سؤال يجيب عنه هذا؟",
+        "hint": "يحدث هذا بعد أن سجّلت الدخول بالفعل.",
+        "answer": "«ما الذي يُسمح لك بالوصول إليه؟» وهذا هو التفويض."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "options": "mfa-factors",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "An authenticator app code (OTP) or a YubiKey is which factor?",
+        "hint": "It is a device or app you control.",
+        "answer": "Something you have."
+      },
+      "ar": {
+        "q": "رمز تطبيق المصادقة (OTP) أو مفتاح YubiKey يُعدّ أي عامل؟",
+        "hint": "هو جهاز أو تطبيق تتحكم فيه أنت.",
+        "answer": "شيء تملكه."
+      }
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "options": "mfa-factors",
+      "correct": 2,
+      "en": {
+        "q": "Face ID or a fingerprint scan is which factor?",
+        "hint": "It is biometric verification.",
+        "answer": "Something you are."
+      },
+      "ar": {
+        "q": "Face ID أو بصمة الإصبع تُعدّ أي عامل؟",
+        "hint": "هي تحقق بالخصائص الحيوية.",
+        "answer": "شيء أنت عليه."
+      }
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: A strong password alone is enough to fully protect an account.",
+        "hint": "Remember the key idea of MFA.",
+        "answer": "False. A password alone is not enough; MFA adds another factor."
+      },
+      "ar": {
+        "q": "صح أم خطأ: كلمة المرور القوية وحدها تكفي لحماية الحساب بالكامل.",
+        "hint": "تذكّر الفكرة الأساسية للمصادقة متعددة العوامل.",
+        "answer": "خطأ. كلمة المرور وحدها لا تكفي؛ فالمصادقة متعددة العوامل تضيف عاملًا آخر."
+      }
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "True or False: Reusing the same password on email, social media and banking is acceptable.",
+        "hint": "What is credential stuffing?",
+        "answer": "False. If one site is hacked, attackers test that password on your other accounts. Use one unique password per account."
+      },
+      "ar": {
+        "q": "صح أم خطأ: لا بأس بإعادة استخدام كلمة المرور نفسها للبريد ووسائل التواصل والحساب المصرفي.",
+        "hint": "ما حشو بيانات الاعتماد؟",
+        "answer": "خطأ. إذا اختُرق موقع واحد فسيجرّب المهاجمون كلمة المرور نفسها على حساباتك الأخرى. استخدم كلمة مرور فريدة لكل حساب."
+      }
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: A password manager stores and generates unique passwords behind one strong master password.",
+        "hint": "Think of Bitwarden or Apple Keychain.",
+        "answer": "True."
+      },
+      "ar": {
+        "q": "صح أم خطأ: يخزّن مدير كلمات المرور كلمات مرور فريدة ويولّدها خلف كلمة مرور رئيسية واحدة قوية.",
+        "hint": "فكّر في Bitwarden أو Apple Keychain.",
+        "answer": "صح."
+      }
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: MFA backup codes should be stored safely offline.",
+        "hint": "They are for emergencies when your device is lost.",
+        "answer": "True."
+      },
+      "ar": {
+        "q": "صح أم خطأ: يجب حفظ رموز النسخ الاحتياطي للمصادقة متعددة العوامل في مكان آمن خارج الإنترنت.",
+        "hint": "هي للطوارئ عند فقدان جهازك.",
+        "answer": "صح."
+      }
+    },
+    {
+      "id": "q9",
+      "type": "open",
+      "en": {
+        "q": "Audit: complete the 10-point checklist privately, then write your top 3 specific, actionable improvements. Do not write real passwords.",
+        "hint": "Start with the gaps that protect your most important accounts, such as email and banking.",
+        "answer": "This answer is personal. A good improvement is specific and actionable, for example “Turn on MFA for my primary email this week.” Never write real passwords."
+      },
+      "ar": {
+        "q": "التدقيق: أكمل قائمة التحقق من 10 نقاط سرًّا، ثم اكتب أهم 3 تحسينات محددة وقابلة للتنفيذ. لا تكتب كلمات مرور حقيقية.",
+        "hint": "ابدأ بالثغرات التي تحمي أهم حساباتك، مثل البريد والحساب المصرفي.",
+        "answer": "الإجابة شخصية. التحسين الجيد محدد وقابل للتنفيذ، مثل «تفعيل المصادقة متعددة العوامل على بريدي الأساسي هذا الأسبوع». لا تكتب كلمات مرور حقيقية أبدًا."
+      }
+    }
+  ]
+}
