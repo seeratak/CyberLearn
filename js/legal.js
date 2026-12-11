@@ -15,6 +15,7 @@
   const getLang = () => { try { return localStorage.getItem("lang") === "ar" ? "ar" : "en"; } catch (e) { return "en"; } };
   const setLang = l => { try { localStorage.setItem("lang", l); } catch (e) {} };
   const notice = l => (C.defaultNotice[l] || C.defaultNotice.en).replace("{year}", C.copyrightYear).replace("{owner}", esc(C.ownerLabel));
+  const plain = l => (C.defaultNotice[l] || C.defaultNotice.en).replace("{year}", C.copyrightYear).replace("{owner}", C.ownerLabel);
   const safeUrl = u => /^https:\/\//i.test(u || "") ? u : "";
 
   async function load() {
@@ -96,6 +97,6 @@
     document.getElementById("lb").onclick = () => { l = l === "ar" ? "en" : "ar"; setLang(l); apply(); };
     apply();
   }
-  g.CLLegal = { load, footerHtml, pdfNote, notice };
+  g.CLLegal = { load, footerHtml, pdfNote, notice, plain };
   if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded", () => { if (document.body && document.body.dataset.legal) page(); });
 })(typeof self !== "undefined" ? self : this);

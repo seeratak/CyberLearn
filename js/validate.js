@@ -102,6 +102,7 @@
                 else return bad('"options" must be a preset name or {"en":[...],"ar":[...]} with the same number (2 or more) of choices');
                 if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct >= opts.en.length) return bad('"correct" must be the position of the right choice, counting from 0');
               } else if (q.required) return bad("open questions cannot be required (they are not auto-graded)");
+              if (q.homework !== undefined && typeof q.homework !== "boolean") return bad('"homework" must be true or false');
               if (q.message !== undefined && !(isO(q.message) && isS(q.message.from) && isS(q.message.text))) return bad('"message" needs "from" and "text"');
               const tr = {};
               for (const l of LANGS) {
@@ -112,7 +113,7 @@
                 }
               }
               ids.add(q.id);
-              les.qs.push({ id: q.id, type: q.type, required: !!q.required, opts, correct: q.correct, message: q.message || null, en: tr.en, ar: tr.ar });
+              les.qs.push({ id: q.id, type: q.type, required: !!q.required, homework: q.homework === true, opts, correct: q.correct, message: q.message || null, en: tr.en, ar: tr.ar });
             });
             if (!les.qs.length) W(`${tag}: no valid questions.`);
           }
