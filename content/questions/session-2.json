@@ -19,12 +19,12 @@
       "id": "q2",
       "type": "open",
       "en": {
-        "q": "Card 2: A university employee gets an official-looking email saying their password expires in 2 hours and enters credentials on a fake Microsoft login page.",
+        "q": "Card 2: A university employee gets an official-looking email saying their password expires in 2 hours and enters credentials on a fake Microsoft login page. Classify the threat type, target and impact.",
         "hint": "It tricks a person, not a system.",
         "answer": "Threat: phishing / social engineering. Target: employee credentials. Impact: unauthorized network access."
       },
       "ar": {
-        "q": "البطاقة 2: يتلقى موظف في جامعة بريدًا يبدو رسميًا يفيد بأن كلمة مروره ستنتهي صلاحيتها خلال ساعتين، فيُدخل بياناته في صفحة دخول مزيفة تشبه صفحة مايكروسوفت.",
+        "q": "البطاقة 2: يتلقى موظف في جامعة بريدًا يبدو رسميًا يفيد بأن كلمة مروره ستنتهي صلاحيتها خلال ساعتين، فيُدخل بياناته في صفحة دخول مزيفة تشبه صفحة مايكروسوفت. حدّد نوع التهديد والهدف والأثر.",
         "hint": "الخدعة موجّهة إلى الشخص لا إلى النظام.",
         "answer": "التهديد: تصيّد احتيالي / هندسة اجتماعية. الهدف: بيانات دخول الموظف. الأثر: وصول غير مصرّح به إلى الشبكة."
       }
@@ -33,12 +33,12 @@
       "id": "q3",
       "type": "open",
       "en": {
-        "q": "Card 3: A disgruntled former IT contractor deletes vital company database backups before leaving.",
+        "q": "Card 3: A disgruntled former IT contractor deletes vital company database backups before leaving. Classify the threat type, target and impact.",
         "hint": "The attacker already had legitimate access.",
         "answer": "Threat: insider threat. Target: database and backups. Impact: operational disruption."
       },
       "ar": {
-        "q": "البطاقة 3: يحذف مقاول سابق ساخط من قسم تقنية المعلومات النسخ الاحتياطية المهمة لقاعدة بيانات الشركة قبل مغادرته.",
+        "q": "البطاقة 3: يحذف مقاول سابق ساخط من قسم تقنية المعلومات النسخ الاحتياطية المهمة لقاعدة بيانات الشركة قبل مغادرته. حدّد نوع التهديد والهدف والأثر.",
         "hint": "المهاجم كانت لديه صلاحيات مشروعة من قبل.",
         "answer": "التهديد: تهديد من الداخل (Insider). الهدف: قاعدة البيانات والنسخ الاحتياطية. الأثر: تعطّل العمليات."
       }
@@ -47,12 +47,12 @@
       "id": "q4",
       "type": "open",
       "en": {
-        "q": "Card 4: A laptop infected with malicious code encrypts all local project files until a digital currency payment is sent.",
+        "q": "Card 4: A laptop infected with malicious code encrypts all local project files until a digital currency payment is sent. Classify the threat type, target and impact.",
         "hint": "Files locked, payment demanded.",
         "answer": "Threat: ransomware. Target: local files. Impact: operational downtime and extortion."
       },
       "ar": {
-        "q": "البطاقة 4: حاسوب مصاب بشيفرة خبيثة يشفّر جميع ملفات المشروع المحلية حتى يُدفع مبلغ بعملة رقمية.",
+        "q": "البطاقة 4: حاسوب مصاب بشيفرة خبيثة يشفّر جميع ملفات المشروع المحلية حتى يُدفع مبلغ بعملة رقمية. حدّد نوع التهديد والهدف والأثر.",
         "hint": "ملفات مقفلة ومبلغ مطلوب.",
         "answer": "التهديد: برمجيات الفدية. الهدف: الملفات المحلية. الأثر: توقف العمل وابتزاز مالي."
       }
