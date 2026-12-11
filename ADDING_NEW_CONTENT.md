@@ -37,7 +37,7 @@ Copy `content/templates/questions.template.json` to `content/questions/session-5
 | `options` | Choice questions only. A preset name (below) **or** your own `{ "en": [...], "ar": [...] }` |
 | `correct` | Choice questions only. Position of the right choice, **counting from 0** (first = 0, second = 1) |
 | `required` | Optional. `true` = must be answered correctly to complete the lesson (choice questions only) |
-| `homework` | Optional. `true` = the question also appears in the lesson's **Homework** tab (answered with no checking, downloaded as a PDF). Default is `false`. A lesson with no homework question has no Homework tab |
+| `homework` | Optional. `true` = the question appears **only** in the lesson's **Homework** tab (answered with no checking, downloaded as a PDF). Default `false` = it appears only in the **Questions** (practice) tab. Write different questions for the two tabs. A lesson with no homework question has no Homework tab. `required` only works on practice questions |
 | `message` | Optional. `{ "from": "...", "text": "..." }` shows an email/SMS to analyse (not translated) |
 | `en` / `ar` | `{ "q": question, "hint": hint, "answer": answer }` |
 

@@ -21,7 +21,9 @@
   function count() { const e = $("hwc"); if (e) e.textContent = `${ctx.t.hwCount}: ${items().filter(has).length} / ${items().length}`; }
 
   function render(l, L, t) {
-    flush(); ctx = { l, L, t }; ans = rd(K + l.id); prof = Object.assign({ name: "", cls: "" }, rd(K + "profile"));
+    flush(); ctx = { l, L, t }; ans = rd(K + l.id);
+    /* open answers typed earlier in the old practice boxes are brought over once */
+    l.qs.filter(q => q.homework && q.type === "open").forEach(q => { let v = ""; try { v = localStorage.getItem("ua-" + l.id + "-" + q.id) || ""; } catch (e) {} if (v && ans[q.id] == null) ans[q.id] = v; }); prof = Object.assign({ name: "", cls: "" }, rd(K + "profile"));
     const canShare = !!(navigator.canShare && navigator.canShare({ files: [new File(["x"], "a.pdf", { type: "application/pdf" })] }));
     return `<div class="key" style="margin-top:0">${t.hwIntro}</div>
     <div class="hwp"><label>${t.hwName}<input class="hwi" id="hwn" autocomplete="name" value="${esc(prof.name)}" oninput="CLHW.prof('name',this.value)"></label>

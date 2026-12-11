@@ -112,10 +112,12 @@
                   if (isS(v)) tr[l][f] = v; else if (isS(ov)) { W(`${qt}: ${l}.${f} is missing (using ${other(l)} text).`); tr[l][f] = ov; } else return bad(`"${f}" is missing in both languages`);
                 }
               }
+              if (q.homework === true && q.required) W(`${qt}: "required" has no effect on homework questions (they are never checked).`);
               ids.add(q.id);
               les.qs.push({ id: q.id, type: q.type, required: !!q.required, homework: q.homework === true, opts, correct: q.correct, message: q.message || null, en: tr.en, ar: tr.ar });
             });
             if (!les.qs.length) W(`${tag}: no valid questions.`);
+            else if (!les.qs.some(q => !q.homework)) W(`${tag}: every question is homework, so the Questions tab is empty (leave "homework" off on practice questions).`);
           }
         }
       }

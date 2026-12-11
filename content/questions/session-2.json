@@ -66,7 +66,6 @@
       "type": "choice",
       "options": "malware",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "A program disguises itself as a useful game but installs hidden backdoors once opened.",
         "hint": "Think of the wooden horse in the story.",
@@ -101,7 +100,6 @@
       "type": "choice",
       "options": "malware",
       "correct": 0,
-      "required": true,
       "en": {
         "q": "Malicious software locks all files on a computer and demands digital currency for the decryption key.",
         "hint": "The name hints at a ransom.",
@@ -136,7 +134,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: A worm needs a user to run an attached file in order to spread.",
         "hint": "Which malware spreads by itself across networks?",
@@ -171,7 +168,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 0,
-      "required": true,
       "en": {
         "q": "True or False: WannaCry spread by exploiting systems that were missing security updates.",
         "hint": "What was the vulnerability in the case study?",
@@ -183,6 +179,198 @@
         "answer": "صح. استغل أنظمة ويندوز قديمة دون تحديثات أمنية."
       },
       "homework": true
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Cybercriminal",
+          "Hacktivist",
+          "Insider",
+          "Nation-state actor"
+        ],
+        "ar": [
+          "مجرم إنترنت",
+          "ناشط سيبراني (Hacktivist)",
+          "مطّلع من الداخل (Insider)",
+          "جهة ترعاها دولة"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which attacker is motivated mainly by money and extortion?",
+        "hint": "Think about stealing card databases to sell.",
+        "answer": "Cybercriminals."
+      },
+      "ar": {
+        "q": "أي مهاجم يدفعه المال والابتزاز بالدرجة الأولى؟",
+        "hint": "فكّر في سرقة قواعد بيانات البطاقات لبيعها.",
+        "answer": "مجرمو الإنترنت."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Cybercriminal",
+          "Hacktivist",
+          "Insider",
+          "Nation-state actor"
+        ],
+        "ar": [
+          "مجرم إنترنت",
+          "ناشط سيبراني (Hacktivist)",
+          "مطّلع من الداخل (Insider)",
+          "جهة ترعاها دولة"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "A group takes down a government website to protest new laws. Which threat actor is this?",
+        "hint": "The motive is political or social.",
+        "answer": "A hacktivist."
+      },
+      "ar": {
+        "q": "تسقط مجموعة موقعًا حكوميًا احتجاجًا على قوانين جديدة. أي جهة تهديد هذه؟",
+        "hint": "الدافع سياسي أو اجتماعي.",
+        "answer": "ناشط سيبراني (Hacktivist)."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Virus",
+          "Worm",
+          "Ransomware",
+          "Spyware"
+        ],
+        "ar": [
+          "فيروس",
+          "دودة",
+          "برمجيات الفدية",
+          "برمجيات التجسس"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Opening an attachment named Party_Invitation.doc.exe runs hidden code that deletes photos. Which malware is this?",
+        "hint": "It attached itself to a file and needed a human to run it.",
+        "answer": "A virus: it attaches to a legitimate-looking file and needs human action to run."
+      },
+      "ar": {
+        "q": "فتح مرفق باسم Party_Invitation.doc.exe يشغّل شيفرة خفية تحذف الصور. أي برمجية خبيثة هذه؟",
+        "hint": "التصقت بملف وكانت تحتاج إلى من يشغّلها.",
+        "answer": "فيروس: يلتصق بملف يبدو سليمًا ويحتاج إلى تشغيل بشري."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Brute force",
+          "Credential stuffing",
+          "Man-in-the-Middle",
+          "Phishing"
+        ],
+        "ar": [
+          "القوة الغاشمة",
+          "حشو بيانات الاعتماد",
+          "هجوم الرجل في المنتصف",
+          "التصيّد الاحتيالي"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Attackers test a password list leaked from a gaming website on email and banking sites. Which attack is this?",
+        "hint": "It works because people reuse passwords.",
+        "answer": "Credential stuffing."
+      },
+      "ar": {
+        "q": "يجرّب مهاجمون قائمة كلمات مرور مسرّبة من موقع ألعاب على مواقع البريد والبنوك. أي هجوم هذا؟",
+        "hint": "ينجح لأن الناس يعيدون استخدام كلمات المرور.",
+        "answer": "حشو بيانات الاعتماد (Credential stuffing)."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Brute force",
+          "Credential stuffing",
+          "Man-in-the-Middle",
+          "Phishing"
+        ],
+        "ar": [
+          "القوة الغاشمة",
+          "حشو بيانات الاعتماد",
+          "هجوم الرجل في المنتصف",
+          "التصيّد الاحتيالي"
+        ]
+      },
+      "correct": 2,
+      "en": {
+        "q": "A fake hotspot named “Airport Free Wi-Fi” intercepts travelers' passwords and chats. Which attack is this?",
+        "hint": "The attacker sits between you and the network.",
+        "answer": "Man-in-the-Middle."
+      },
+      "ar": {
+        "q": "شبكة واي فاي مزيفة باسم «Airport Free Wi-Fi» تعترض كلمات مرور المسافرين ومحادثاتهم. أي هجوم هذا؟",
+        "hint": "المهاجم يقف بينك وبين الشبكة.",
+        "answer": "هجوم الرجل في المنتصف (Man-in-the-Middle)."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Vulnerability → Exploit → Attack → Impact",
+          "Attack → Vulnerability → Exploit → Impact",
+          "Exploit → Impact → Attack → Vulnerability",
+          "Impact → Attack → Exploit → Vulnerability"
+        ],
+        "ar": [
+          "ثغرة ← استغلال ← هجوم ← أثر",
+          "هجوم ← ثغرة ← استغلال ← أثر",
+          "استغلال ← أثر ← هجوم ← ثغرة",
+          "أثر ← هجوم ← استغلال ← ثغرة"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which list shows the attack chain in the correct order?",
+        "hint": "It starts with a weakness and ends with the damage.",
+        "answer": "Vulnerability → Exploit → Attack → Impact."
+      },
+      "ar": {
+        "q": "أي قائمة تُظهر سلسلة الهجوم بالترتيب الصحيح؟",
+        "hint": "تبدأ بنقطة ضعف وتنتهي بالضرر.",
+        "answer": "ثغرة ← استغلال ← هجوم ← أثر."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "open",
+      "en": {
+        "q": "Case study: WannaCry (2017). Name the vulnerability, the exploit and the impact, and state the lesson.",
+        "hint": "Remember outdated Windows and a worm that spread by itself.",
+        "answer": "Vulnerability: outdated Windows systems without security updates. Exploit: a worm that spread automatically across networks without user action. Impact: operational shutdown (including UK NHS hospitals), loss of data access and ransom demands. Lesson: keep systems updated and keep regular backups."
+      },
+      "ar": {
+        "q": "دراسة حالة: WannaCry (2017). اذكر الثغرة والاستغلال والأثر، ثم الدرس المستفاد.",
+        "hint": "تذكّر أنظمة ويندوز القديمة ودودة تنتشر وحدها.",
+        "answer": "الثغرة: أنظمة ويندوز قديمة دون تحديثات أمنية. الاستغلال: دودة انتشرت تلقائيًا عبر الشبكات دون تدخل المستخدم. الأثر: توقف الأعمال (ومنها مستشفيات NHS البريطانية) وفقدان الوصول إلى البيانات ومطالب فدية. الدرس: حدّث أنظمتك واحتفظ بنسخ احتياطية منتظمة."
+      }
     }
   ]
 }

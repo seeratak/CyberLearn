@@ -6,7 +6,6 @@
       "type": "choice",
       "options": "security-terms",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "A weak password is a:",
         "hint": "It is a weakness that can be exploited, not the one doing the harm.",
@@ -24,7 +23,6 @@
       "type": "choice",
       "options": "security-terms",
       "correct": 2,
-      "required": true,
       "en": {
         "q": "Multi-factor authentication (MFA) is an example of a:",
         "hint": "It is a measure used to reduce risk.",
@@ -42,7 +40,6 @@
       "type": "choice",
       "options": "cia",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "Someone changes your bank balance without authorization. Which CIA property is affected?",
         "hint": "The data is no longer accurate or trustworthy.",
@@ -105,7 +102,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: A threat means an attack has already happened.",
         "hint": "A threat is only the potential to cause harm.",
@@ -123,7 +119,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: Cybersecurity depends only on technology such as antivirus and firewalls.",
         "hint": "Remember the three pillars.",
@@ -152,6 +147,157 @@
         "answer": "صح. التوافر يعني أن تكون الأنظمة متاحة للمستخدمين المصرّح لهم متى احتاجوا إليها."
       },
       "homework": true
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Your smartphone and the photos on it",
+          "A hacker",
+          "A weak password",
+          "A phishing text message"
+        ],
+        "ar": [
+          "هاتفك الذكي وما عليه من صور",
+          "مخترق",
+          "كلمة مرور ضعيفة",
+          "رسالة تصيّد نصية"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which of these is an example of an asset?",
+        "hint": "An asset is something of value that needs protection.",
+        "answer": "Your smartphone and the photos and messages on it. A hacker is a threat and a weak password is a vulnerability."
+      },
+      "ar": {
+        "q": "أي مما يلي مثال على الأصل (Asset)؟",
+        "hint": "الأصل هو شيء ذو قيمة يحتاج إلى حماية.",
+        "answer": "هاتفك الذكي وما عليه من صور ورسائل. أما المخترق فتهديد، وكلمة المرور الضعيفة ثغرة."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": "security-terms",
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Leaving software unpatched is an example of a:",
+        "hint": "It is a weakness that an attacker could exploit.",
+        "answer": "Vulnerability. It is a weakness, not the attacker and not the attack."
+      },
+      "ar": {
+        "q": "ترك البرامج دون تحديث أمني مثال على:",
+        "hint": "هو نقطة ضعف يمكن للمهاجم استغلالها.",
+        "answer": "ثغرة. فهو نقطة ضعف، وليس المهاجم ولا الهجوم."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": "cia",
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "A private WhatsApp message should be read only by the person it was sent to. Which CIA property is this?",
+        "hint": "Think about who is allowed to see the information.",
+        "answer": "Confidentiality: sensitive information is accessed only by authorized people."
+      },
+      "ar": {
+        "q": "يجب ألا يقرأ رسالة واتساب خاصة إلا الشخص المرسَلة إليه. أي عنصر من ثالوث CIA هذا؟",
+        "hint": "فكّر فيمن يُسمح له برؤية المعلومات.",
+        "answer": "السرية: لا يطّلع على المعلومات الحساسة إلا المصرّح لهم."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Only authorized people can read the data",
+          "Data is accurate and has not been tampered with",
+          "The system is accessible whenever it is needed"
+        ],
+        "ar": [
+          "لا يقرأ البيانات إلا المصرّحون",
+          "البيانات دقيقة ولم يُعبث بها",
+          "النظام متاح كلما احتيج إليه"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Which statement best describes Integrity?",
+        "hint": "Integrity is about data being correct and untouched.",
+        "answer": "Data is accurate and complete and has not been tampered with."
+      },
+      "ar": {
+        "q": "أي عبارة تصف سلامة البيانات (Integrity) على أفضل وجه؟",
+        "hint": "تتعلق السلامة بأن تكون البيانات صحيحة ولم يُعبث بها.",
+        "answer": "البيانات دقيقة وكاملة ولم يتم العبث بها."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Awareness and verification",
+          "Regular backups",
+          "Security updates",
+          "A longer password"
+        ],
+        "ar": [
+          "الوعي والتحقق",
+          "النسخ الاحتياطي المنتظم",
+          "التحديثات الأمنية",
+          "كلمة مرور أطول"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which control helps reduce the risk from a suspicious email?",
+        "hint": "The lesson pairs a suspicious email with two habits.",
+        "answer": "Awareness and verification: stop, check the message and confirm it through an official channel."
+      },
+      "ar": {
+        "q": "أي ضابط أمان يقلل خطر رسالة بريد مشبوهة؟",
+        "hint": "يربط الدرس البريد المشبوه بعادتين.",
+        "answer": "الوعي والتحقق: توقّف وافحص الرسالة وتأكد منها عبر قناة رسمية."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 1,
+      "en": {
+        "q": "True or False: a threat and a vulnerability mean the same thing.",
+        "hint": "One can cause harm; the other is a weakness.",
+        "answer": "False. A threat is anything that can cause harm; a vulnerability is a weakness that can be exploited."
+      },
+      "ar": {
+        "q": "صح أم خطأ: التهديد والثغرة يعنيان الشيء نفسه.",
+        "hint": "أحدهما قد يسبب الضرر، والآخر نقطة ضعف.",
+        "answer": "خطأ. التهديد هو أي شيء قد يسبب ضررًا، أما الثغرة فنقطة ضعف يمكن استغلالها."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "open",
+      "en": {
+        "q": "In your own words, explain how an asset, a threat and a vulnerability combine to create a risk. Give one example.",
+        "hint": "Use the example of an email account with a weak password and no MFA.",
+        "answer": "A risk exists when a threat can exploit a vulnerability and harm an asset. Example: an email account (asset) with a weak password and no MFA (vulnerability) can be targeted by an attacker using phishing (threat), which could lead to data exposure."
+      },
+      "ar": {
+        "q": "اشرح بأسلوبك كيف يجتمع الأصل والتهديد والثغرة لينتج الخطر. اذكر مثالًا واحدًا.",
+        "hint": "استخدم مثال حساب بريد بكلمة مرور ضعيفة ودون مصادقة متعددة العوامل.",
+        "answer": "ينشأ الخطر عندما يستطيع تهديدٌ استغلال ثغرة وإلحاق الضرر بأصل. مثال: حساب بريد (أصل) بكلمة مرور ضعيفة ودون مصادقة متعددة العوامل (ثغرة) قد يستهدفه مهاجم عبر التصيّد (تهديد) فتنكشف البيانات."
+      }
     }
   ]
 }

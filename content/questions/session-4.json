@@ -6,7 +6,6 @@
       "type": "choice",
       "options": "authn-authz",
       "correct": 0,
-      "required": true,
       "en": {
         "q": "Entering your password or using your fingerprint to unlock your phone answers which question?",
         "hint": "Think about proving that you are really you.",
@@ -24,7 +23,6 @@
       "type": "choice",
       "options": "authn-authz",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "After logging in to a portal, a student can view grades but only an administrator can edit financial records. Which question does this answer?",
         "hint": "This happens after you have already logged in.",
@@ -42,7 +40,6 @@
       "type": "choice",
       "options": "mfa-factors",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "An authenticator app code (OTP) or a YubiKey is which factor?",
         "hint": "It is a device or app you control.",
@@ -77,7 +74,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: A strong password alone is enough to fully protect an account.",
         "hint": "Remember the key idea of MFA.",
@@ -95,7 +91,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: Reusing the same password on email, social media and banking is acceptable.",
         "hint": "What is credential stuffing?",
@@ -156,6 +151,223 @@
         "answer": "الإجابة شخصية. التحسين الجيد محدد وقابل للتنفيذ، مثل «تفعيل المصادقة متعددة العوامل على بريدي الأساسي هذا الأسبوع». لا تكتب كلمات مرور حقيقية أبدًا."
       },
       "homework": true
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Your university email address",
+          "A password",
+          "A fingerprint scan",
+          "A backup code"
+        ],
+        "ar": [
+          "بريدك الجامعي",
+          "كلمة مرور",
+          "بصمة الإصبع",
+          "رمز نسخ احتياطي"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which of these is a digital identity?",
+        "hint": "It represents you across online portals.",
+        "answer": "Your university email address used as your unique identity across portals. A password and a fingerprint are ways to prove it."
+      },
+      "ar": {
+        "q": "أي مما يلي هوية رقمية؟",
+        "hint": "تمثّلك عبر البوابات الإلكترونية.",
+        "answer": "بريدك الجامعي بوصفه هويتك الفريدة عبر البوابات. أما كلمة المرور والبصمة فوسيلتان لإثباتها."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Ahmed1995",
+          "k9#vL$8mP!2qX*zQ",
+          "A random 16-character password from a manager"
+        ],
+        "ar": [
+          "Ahmed1995",
+          "k9#vL$8mP!2qX*zQ",
+          "كلمة مرور عشوائية من 16 حرفًا من مدير كلمات مرور"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which password uses predictable personal information that attackers can guess?",
+        "hint": "Think of a name plus a birth year.",
+        "answer": "Ahmed1995: a name and a birth year are easy to guess from social media."
+      },
+      "ar": {
+        "q": "أي كلمة مرور تستخدم معلومات شخصية متوقعة يمكن للمهاجمين تخمينها؟",
+        "hint": "فكّر في اسم مع سنة ميلاد.",
+        "answer": "Ahmed1995: اسم وسنة ميلاد يسهل تخمينهما من وسائل التواصل."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": {
+        "en": [
+          "password123",
+          "k9#vL$8mP!2qX*zQ",
+          "A random 16-character password from a manager"
+        ],
+        "ar": [
+          "password123",
+          "k9#vL$8mP!2qX*zQ",
+          "كلمة مرور عشوائية من 16 حرفًا من مدير كلمات مرور"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which password can automated software guess in less than a second?",
+        "hint": "It is short and simple.",
+        "answer": "password123 (or 12345678): short, simple strings are guessed almost instantly."
+      },
+      "ar": {
+        "q": "أي كلمة مرور يستطيع برنامج آلي تخمينها في أقل من ثانية؟",
+        "hint": "هي قصيرة وبسيطة.",
+        "answer": "password123 (أو 12345678): السلاسل القصيرة والبسيطة تُخمَّن بسرعة كبيرة."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Something you know + something you have",
+          "Something you are only",
+          "Something you know only",
+          "Something you have + something you are"
+        ],
+        "ar": [
+          "شيء تعرفه + شيء تملكه",
+          "شيء أنت عليه فقط",
+          "شيء تعرفه فقط",
+          "شيء تملكه + شيء أنت عليه"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "You log in with your password and then type a code from an authenticator app. Which factors are you using?",
+        "hint": "The password is one factor and the app is another.",
+        "answer": "Something you know (password) and something you have (the authenticator app)."
+      },
+      "ar": {
+        "q": "تسجّل الدخول بكلمة المرور ثم تكتب رمزًا من تطبيق المصادقة. ما العاملان المستخدمان؟",
+        "hint": "كلمة المرور عامل، والتطبيق عامل آخر.",
+        "answer": "شيء تعرفه (كلمة المرور) وشيء تملكه (تطبيق المصادقة)."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "A password manager",
+          "A one-time code (OTP)",
+          "A backup code",
+          "A security alert"
+        ],
+        "ar": [
+          "مدير كلمات مرور",
+          "رمز لمرة واحدة (OTP)",
+          "رمز نسخ احتياطي",
+          "تنبيه أمان"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which tool stores and generates unique passwords behind one strong master password?",
+        "hint": "Bitwarden and 1Password are examples.",
+        "answer": "A password manager."
+      },
+      "ar": {
+        "q": "أي أداة تخزّن كلمات مرور فريدة وتولّدها خلف كلمة مرور رئيسية واحدة قوية؟",
+        "hint": "Bitwarden وَ 1Password مثالان عليها.",
+        "answer": "مدير كلمات المرور."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": {
+        "en": [
+          "To regain access if your main device is lost",
+          "To make your password longer",
+          "To block all logins",
+          "To share with friends"
+        ],
+        "ar": [
+          "لاستعادة الوصول إذا فُقد جهازك الأساسي",
+          "لجعل كلمة المرور أطول",
+          "لحظر جميع عمليات الدخول",
+          "لمشاركتها مع الأصدقاء"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "What are backup codes used for?",
+        "hint": "They are given when you set up MFA.",
+        "answer": "To regain access to your account if your main device is lost. Store them safely offline."
+      },
+      "ar": {
+        "q": "ما فائدة رموز النسخ الاحتياطي؟",
+        "hint": "تُعطى لك عند إعداد المصادقة متعددة العوامل.",
+        "answer": "لاستعادة الوصول إلى حسابك إذا فقدتَ جهازك الأساسي. احتفظ بها في مكان آمن خارج الإنترنت."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "choice",
+      "options": {
+        "en": [
+          "A security alert",
+          "A backup code",
+          "A recovery email",
+          "A master password"
+        ],
+        "ar": [
+          "تنبيه أمان",
+          "رمز نسخ احتياطي",
+          "بريد استرداد",
+          "كلمة مرور رئيسية"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "You get a notice: “New login detected from an unrecognized device.” What is it?",
+        "hint": "It warns you automatically.",
+        "answer": "A security alert."
+      },
+      "ar": {
+        "q": "وصلك إشعار: «تم اكتشاف تسجيل دخول جديد من جهاز غير معروف». ما هذا؟",
+        "hint": "ينبّهك تلقائيًا.",
+        "answer": "تنبيه أمان."
+      }
+    },
+    {
+      "id": "p8",
+      "type": "open",
+      "en": {
+        "q": "In your own words, explain why a password alone is not enough and how MFA helps.",
+        "hint": "Think about what happens if the password is stolen.",
+        "answer": "If a password is stolen or guessed, an attacker can use it. With MFA the attacker also needs a second factor, such as an authenticator code (something you have) or a fingerprint (something you are), so the stolen password alone does not open the account."
+      },
+      "ar": {
+        "q": "اشرح بأسلوبك لماذا لا تكفي كلمة المرور وحدها وكيف تساعد المصادقة متعددة العوامل.",
+        "hint": "فكّر فيما يحدث إذا سُرقت كلمة المرور.",
+        "answer": "إذا سُرقت كلمة المرور أو خُمِّنت فيمكن للمهاجم استخدامها. ومع المصادقة متعددة العوامل يحتاج المهاجم أيضًا إلى عامل ثانٍ، مثل رمز من تطبيق المصادقة (شيء تملكه) أو بصمة (شيء أنت عليه)، فلا تفتح كلمة المرور المسروقة الحساب وحدها."
+      }
     }
   ]
 }

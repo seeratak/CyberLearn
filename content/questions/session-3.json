@@ -6,7 +6,6 @@
       "type": "choice",
       "options": "message-class",
       "correct": 2,
-      "required": true,
       "message": {
         "from": "security@netf1ix-support.com",
         "text": "Dear Customer, your account is suspended due to billing failure. Update your payment info immediately within 24 hours: [Click Here]."
@@ -70,7 +69,6 @@
       "type": "choice",
       "options": "message-class",
       "correct": 2,
-      "required": true,
       "message": {
         "from": "support@apple-id-verify-secure.com",
         "text": "Your Apple ID was used to sign in from a new device in Russia. If this wasn't you, click here immediately to secure your account."
@@ -195,7 +193,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: A message is safe if it contains the company's logo.",
         "hint": "Logos are easy to copy.",
@@ -213,7 +210,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 1,
-      "required": true,
       "en": {
         "q": "True or False: If a message feels urgent, you should act fast before the offer expires.",
         "hint": "Urgency is a psychological trigger.",
@@ -231,7 +227,6 @@
       "type": "choice",
       "options": "true-false",
       "correct": 0,
-      "required": true,
       "en": {
         "q": "True or False: The safest way to verify a suspicious request is to call the official number or type the website address yourself.",
         "hint": "Use a channel the attacker does not control.",
@@ -260,6 +255,214 @@
         "answer": "صح. Smishing هو تصيّد احتيالي يتم عبر الرسائل النصية."
       },
       "homework": true
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Urgency",
+          "Authority and fear",
+          "Greed and curiosity",
+          "Helpfulness"
+        ],
+        "ar": [
+          "الاستعجال",
+          "السلطة والخوف",
+          "الطمع والفضول",
+          "الرغبة في المساعدة"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "An email claims to be from the tax authority and says you will be arrested unless you pay now. Which psychological trigger is this?",
+        "hint": "Someone in power threatens bad consequences.",
+        "answer": "Authority and fear."
+      },
+      "ar": {
+        "q": "يدّعي بريد أنه من مصلحة الضرائب ويقول إنك ستُعتقل ما لم تدفع الآن. أي دافع نفسي هذا؟",
+        "hint": "شخص ذو سلطة يهدد بعواقب سيئة.",
+        "answer": "السلطة والخوف."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Urgency",
+          "Authority and fear",
+          "Greed and curiosity",
+          "Helpfulness"
+        ],
+        "ar": [
+          "الاستعجال",
+          "السلطة والخوف",
+          "الطمع والفضول",
+          "الرغبة في المساعدة"
+        ]
+      },
+      "correct": 2,
+      "required": true,
+      "en": {
+        "q": "“Congratulations! You won a brand-new smartphone. Click here to claim your prize.” Which trigger is this?",
+        "hint": "It promises an unrealistic reward.",
+        "answer": "Greed and curiosity."
+      },
+      "ar": {
+        "q": "«تهانينا! ربحت هاتفًا ذكيًا جديدًا. اضغط هنا لاستلام جائزتك.» أي دافع نفسي هذا؟",
+        "hint": "يعد بمكافأة غير واقعية.",
+        "answer": "الطمع والفضول."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Phishing (email)",
+          "Smishing",
+          "Vishing",
+          "Whaling"
+        ],
+        "ar": [
+          "التصيّد عبر البريد",
+          "التصيّد عبر الرسائل النصية (Smishing)",
+          "التصيّد الصوتي (Vishing)",
+          "التصيّد الموجّه لكبار المسؤولين (Whaling)"
+        ]
+      },
+      "correct": 2,
+      "required": true,
+      "en": {
+        "q": "An automated call says your bank account is compromised and asks you to press 1 to speak with a “fraud specialist”. Which type of phishing is this?",
+        "hint": "The channel is the telephone.",
+        "answer": "Vishing (voice phishing)."
+      },
+      "ar": {
+        "q": "يقول اتصال آلي إن حسابك المصرفي تعرّض للاختراق ويطلب منك الضغط على 1 للتحدث مع «أخصائي احتيال». أي نوع من التصيّد هذا؟",
+        "hint": "القناة هي الهاتف.",
+        "answer": "التصيّد الصوتي عبر الهاتف (Vishing)."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Phishing (email)",
+          "Smishing",
+          "Vishing",
+          "Whaling"
+        ],
+        "ar": [
+          "التصيّد عبر البريد",
+          "التصيّد عبر الرسائل النصية (Smishing)",
+          "التصيّد الصوتي (Vishing)",
+          "التصيّد الموجّه لكبار المسؤولين (Whaling)"
+        ]
+      },
+      "correct": 3,
+      "required": true,
+      "en": {
+        "q": "An email that seems to come from the CEO tells the accountant to urgently wire $10,000 to a vendor. Which type is this?",
+        "hint": "It targets high-profile people to move money.",
+        "answer": "Whaling / CEO fraud."
+      },
+      "ar": {
+        "q": "يبدو أن بريدًا من المدير التنفيذي يطلب من المحاسب تحويل 10,000 دولار إلى مورّد بصورة عاجلة. أي نوع هذا؟",
+        "hint": "يستهدف شخصيات مهمة لتحويل الأموال.",
+        "answer": "التصيّد الموجّه لكبار المسؤولين / احتيال المدير التنفيذي (Whaling)."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "support@paypal.com",
+          "support@paypa1.com",
+          "help@university.edu",
+          "care@vodafone.com.eg"
+        ],
+        "ar": [
+          "support@paypal.com",
+          "support@paypa1.com",
+          "help@university.edu",
+          "care@vodafone.com.eg"
+        ]
+      },
+      "correct": 1,
+      "en": {
+        "q": "Which sender address shows a warning sign?",
+        "hint": "Compare each domain letter by letter.",
+        "answer": "support@paypa1.com: it uses the number 1 instead of the letter l."
+      },
+      "ar": {
+        "q": "أي عنوان مرسِل يحمل علامة تحذير؟",
+        "hint": "قارن كل نطاق حرفًا بحرف.",
+        "answer": "support@paypa1.com: يستخدم الرقم 1 بدل الحرف l."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": {
+        "en": [
+          "STOP: do not click or reply",
+          "REPORT it to everyone",
+          "Click the link to see more",
+          "Reply and ask who they are"
+        ],
+        "ar": [
+          "أوقف: لا تضغط ولا ترد",
+          "أبلغ الجميع عنها",
+          "اضغط على الرابط لترى المزيد",
+          "رد واسأل من هم"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "You receive a rushed message that asks you to act now. What is the first step in STOP → CHECK → VERIFY → REPORT?",
+        "hint": "The first word of the framework.",
+        "answer": "STOP: do not click, open attachments or reply when you feel rushed."
+      },
+      "ar": {
+        "q": "وصلتك رسالة مستعجلة تطلب منك التصرف فورًا. ما الخطوة الأولى في «أوقف ← افحص ← تحقق ← أبلغ»؟",
+        "hint": "الكلمة الأولى في الإطار.",
+        "answer": "أوقف: لا تضغط على الروابط ولا تفتح المرفقات ولا ترد عندما تشعر بالاستعجال."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "choice",
+      "options": "true-false",
+      "correct": 0,
+      "en": {
+        "q": "True or False: holding a secure door open for someone in a delivery uniform without checking their ID badge is an example of tailgating.",
+        "hint": "It is social engineering in the physical world.",
+        "answer": "True. Tailgating is physical social engineering."
+      },
+      "ar": {
+        "q": "صح أم خطأ: إمساك باب مؤمَّن لشخص يرتدي زي توصيل دون التحقق من بطاقته مثال على التسلل خلف شخص مخوّل (Tailgating).",
+        "hint": "هي هندسة اجتماعية في العالم الحقيقي.",
+        "answer": "صح. التسلل خلف شخص مخوّل هو هندسة اجتماعية في العالم المادي."
+      }
+    },
+    {
+      "id": "p8",
+      "type": "open",
+      "en": {
+        "q": "Your “bank” sends an urgent text asking you to click a link and confirm your card details. Write the steps you would follow: STOP, CHECK, VERIFY, REPORT.",
+        "hint": "Use one short sentence for each step.",
+        "answer": "STOP: do not click or reply. CHECK: the sender number or address, the urgency and the unusual request for card details. VERIFY: call the official number or open the bank's website by typing the address yourself. REPORT: tell the bank or use the official phishing-report tool."
+      },
+      "ar": {
+        "q": "يرسل «مصرفك» رسالة نصية عاجلة تطلب منك الضغط على رابط وتأكيد بيانات بطاقتك. اكتب الخطوات التي ستتبعها: أوقف، افحص، تحقق، أبلغ.",
+        "hint": "استخدم جملة قصيرة لكل خطوة.",
+        "answer": "أوقف: لا تضغط ولا ترد. افحص: رقم المرسل أو عنوانه، والاستعجال، وطلب بيانات البطاقة غير المعتاد. تحقق: اتصل بالرقم الرسمي أو افتح موقع المصرف بكتابة العنوان بنفسك. أبلغ: أخبر المصرف أو استخدم أداة الإبلاغ الرسمية عن التصيّد."
+      }
     }
   ]
 }

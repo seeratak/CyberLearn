@@ -80,8 +80,9 @@ const DEBUG=/[?&]validate=1/.test(location.search);
 const FB={en:{home:"Main menu",lang:"العربية",errTitle:"Content could not be loaded",errHelp:"The content files could not be loaded. Open the site from its GitHub Pages link (not as a file on your computer) and reload the page.",cr:""},ar:{home:"القائمة الرئيسية",lang:"English",errTitle:"تعذّر تحميل المحتوى",errHelp:"تعذّر تحميل ملفات المحتوى. افتح الموقع من رابط GitHub Pages وليس من ملف على جهازك، ثم أعد تحميل الصفحة.",cr:""}};
 let SH,COURSES=[],LES=[],REP,fatal=false,L=st("lang")=="ar"?"ar":"en",view="menu",li=0,tab="over",sl=0,done={},seen={};
 const T=()=>(SH?SH.ui:FB)[L],cur=()=>LES[li],D=()=>cur()[L],A='<span class="arr">→</span>';
-const dk=(l,q)=>l.id+":"+q.id,sk=(l,k)=>l.id+":"+k,reqL=l=>l.qs.filter(q=>q.required);
-const pct=l=>{const ns=l.en.slides.length,n=ns+l.qs.length;let c=0,sv=0;l.en.slides.forEach((_,k)=>seen[sk(l,k)]&&(c++,sv++));l.qs.forEach(q=>done[dk(l,q)]&&c++);return sv==ns&&reqL(l).every(q=>done[dk(l,q)])?100:Math.min(99,Math.round(c/n*100))};
+/* Questions tab = questions NOT marked "homework". Homework tab = questions marked "homework": true. */
+const pq=l=>l.qs.filter(q=>!q.homework),dk=(l,q)=>l.id+":"+q.id,sk=(l,k)=>l.id+":"+k,reqL=l=>pq(l).filter(q=>q.required);
+const pct=l=>{const ns=l.en.slides.length,n=ns+pq(l).length;let c=0,sv=0;l.en.slides.forEach((_,k)=>seen[sk(l,k)]&&(c++,sv++));pq(l).forEach(q=>done[dk(l,q)]&&c++);return sv==ns&&reqL(l).every(q=>done[dk(l,q)])?100:Math.min(99,Math.round(c/n*100))};
 
 /* Older versions saved progress by lesson position (0-3). Copy it to the new lesson-id keys once. */
 function migrate(){if(st("mig2"))return;
@@ -123,19 +124,19 @@ function menu(){const t=T();return`<div class="hero"><h1><span class="g">${t.her
 function lesson(){const t=T(),l=cur(),d=D(),p=pct(l);
  return`<section><div class="top"><h2>${l.icon} ${d.title}</h2><span class="mu">${t.ses} ${l.order}</span></div><div style="margin-top:14px"><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div>
  ${reqHtml()}<div class="tabs">${tabsOf(l,t).map(([k,n])=>`<button class="tab ${tab==k?'on':''}" onclick="setTab('${k}')">${n}</button>`).join("")}</div>${tab=="over"?over():tab=="slides"?slides():tab=="qs"?qs():CLHW.render(l,L,t)}</section>`}
-function tabsOf(l,t){const a=[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+l.qs.length+")"]];if(l.qs.some(q=>q.homework))a.push(["hw","📚 "+t.hw]);return a}
+function tabsOf(l,t){const a=[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+pq(l).length+")"]];if(l.qs.some(q=>q.homework))a.push(["hw","📚 "+t.hw]);return a}
 window.CLHWRerender=()=>render();
 function reqHtml(){const l=cur(),R=reqL(l),d=R.filter(q=>done[dk(l,q)]).length;if(!R.length)return"";return`<div class="pl" style="margin-top:10px"><span>⭐ ${T().rq}</span><span id="rc">${d}/${R.length}</span></div><div class="key" id="cb" style="display:${pct(l)==100?"block":"none"}">🎉 ${T().fin}</div>`}
 function over(){const t=T(),d=D(),l=cur();return`<div class="ov"><div><h4>🎯 ${t.out}</h4><ul>${d.outcomes.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>🗓️ ${t.flow}</h4><ul>${d.flow.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>📄 ${t.del}</h4><p>${d.deliverable}</p><h4 style="margin-top:10px">✅ ${t.ass}</h4><p>${d.assessment}</p></div><div><h4>👩‍🏫 ${t.inst}</h4><p>Hadeel Elshaib</p><h4 style="margin-top:10px">⏭️ ${t.nxt}</h4><p>${d.next}</p></div></div><div class="nav">${l.pdfOk?`<a class="btn" href="${esc(l.pdf)}" download>📥 ${t.pdf}</a>`:"<span></span>"}<button class="btn p" onclick="setTab('slides')">${t.slides} ${A}</button></div>${l.pdfOk?CLLegal.pdfNote(l.pdf,L):""}`}
 function slides(){const t=T(),S=D().slides,n=S.length,s=S[sl];
  return`<div class="bar" style="margin-bottom:16px"><div style="width:${(sl+1)/n*100}%"></div></div><div class="slide"><h2 class="g">${s.title}</h2>${s.body}<div class="key">💡 ${s.key}</div></div><div class="nav"><button class="btn" ${sl?"":"disabled"} onclick="go(-1)"><span class="arr">←</span> ${t.prev}</button><span class="mu">${t.sl} ${sl+1} / ${n}</span><button class="btn" onclick="toggleNotes()">📝 ${t.notes}</button>${sl<n-1?`<button class="btn p" onclick="go(1)">${t.next} ${A}</button>`:`<button class="btn p" onclick="setTab('qs')">${t.pr} ${A}</button>`}</div>`}
 function go(d){sl+=d;render()}
-function qs(){const t=T(),l=cur();if(!l.qs.length)return`<p class="mu">${t.noq}</p>`;
- return l.qs.map((q,k)=>{const o=q.opts?q.opts[L]:null,x=q[L],rq=q.required;
+function qs(){const t=T(),l=cur(),P=pq(l);if(!P.length)return`<p class="mu">${t.noq}</p>`;
+ return P.map((q,k)=>{const o=q.opts?q.opts[L]:null,x=q[L],rq=q.required;
  return`<div class="q"><h3><span>${k+1}.</span>${x.q}${rq?` <span class="rq">⭐ ${t.req}</span>`:""}</h3>${q.message?`<div class="msg"><b>${t.from}</b> ${esc(q.message.from)}<br>“${esc(q.message.text)}”</div>`:""}${o?`<div class="opts">${o.map((y,j)=>`<button class="btn opt" onclick="pick(${k},${j},this)">${esc(y)}</button>`).join("")}</div>`:""}${o?"":`<textarea class="ui" oninput="sv('ua-${l.id}-${q.id}',this.value)" placeholder="${t.yours}">${esc(st("ua-"+l.id+"-"+q.id))}</textarea>`}<div class="acts"><button class="btn" onclick="tg('h${k}')">💡 ${t.hint}</button><button class="btn p" onclick="tg('a${k}'${rq?"":","+k})">✅ ${t.ans}</button></div><div class="hint" id="h${k}">💡 ${x.hint}</div><div class="ans" id="a${k}"><b>${t.a}</b> ${x.answer}</div></div>`}).join("")}
-function mark(k){done[dk(cur(),cur().qs[k])]=1;st("done",JSON.stringify(done))}
+function mark(k){done[dk(cur(),pq(cur())[k])]=1;st("done",JSON.stringify(done))}
 function tg(id,k){$(id).classList.toggle("show");if(k!==undefined){mark(k);upd()}}
-function pick(k,j,b){const ok=cur().qs[k].correct==j;b.classList.add(ok?"ok":"no");if(ok){$("a"+k).classList.add("show");mark(k);upd()}else $("h"+k).classList.add("show")}
+function pick(k,j,b){const ok=pq(cur())[k].correct==j;b.classList.add(ok?"ok":"no");if(ok){$("a"+k).classList.add("show");mark(k);upd()}else $("h"+k).classList.add("show")}
 function upd(){const l=cur(),p=pct(l);document.querySelectorAll(".bar>div")[0].style.width=p+"%";document.querySelectorAll(".pl span")[1].textContent=p+"%";const R=reqL(l);if($("rc")){$("rc").textContent=R.filter(q=>done[dk(l,q)]).length+"/"+R.length;$("cb").style.display=p==100?"block":"none"}}
 function toggleNotes(){if(!cur())return;$("drawer").classList.toggle("open");loadNote()}
 const nk=()=>`note-${cur().id}-${sl}`;
