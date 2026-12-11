@@ -69,6 +69,14 @@ Open `content/manifest.json` and add one block to the `lessons` list (mind the c
 
 `order` decides the position and the "Session 5" label. `pdf` and `questions` are optional.
 
+### 4b. Record the PDF's rights (only if you added a PDF)
+Add an entry for it in `content/legal-config.json` → `materials`, so the Copyright page lists it honestly:
+
+```json
+{ "path": "assets/pdfs/session-5.pdf", "title": "Session 5 — Title (slide deck)", "author": "Author name", "organization": "", "status": "unverified", "license": "Not specified", "modified": false }
+```
+Use `"verified"` (with an `"owner"`) only when you are sure who owns it. See `CONTENT_LICENSING.md`. The validator warns if a PDF has no entry.
+
 ### 5. Check before you upload
 - With Node installed: `node tools/validate.js` — prints every error and warning.
 - On the live site: open `https://seeratak.github.io/CyberLearn/?validate=1` — shows the same report at the top of the page (students never see it).
@@ -96,6 +104,9 @@ index.html              the website (no lesson text inside)
 js/validate.js          loads and checks all content
 content/manifest.json   list of courses and lessons
 content/shared.json     interface texts + answer-option presets (EN/AR)
+content/legal-config.json  copyright notice, contact, credits, PDF rights
+copyright.html, terms.html legal pages (EN/AR)
+js/legal.js, css/legal.css footer notice + legal pages
 content/lessons/        one file per lesson: info + slides (EN/AR)
 content/questions/      one file per lesson: questions (EN/AR)
 content/templates/      copy these to start a new lesson

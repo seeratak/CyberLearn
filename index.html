@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="author" content="Seeratak">
+<meta name="copyright" content="© 2026 CyberLearn. All Rights Reserved.">
+<meta name="description" content="CyberLearn: bilingual (English/Arabic) introductory cybersecurity lessons with slides and practice questions.">
 <meta name="theme-color" content="#0b1020">
 <title>CyberLearn – Introduction to Cybersecurity | مقدمة في الأمن السيبراني</title>
 <style>
@@ -52,6 +54,8 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:22px 16px calc(2
 #drawer{width:100%;top:auto;height:70vh;inset-inline:0;border-radius:20px 20px 0 0;border-inline-start:0;border-top:1px solid var(--bd);transform:translateY(105%);padding-bottom:calc(22px + env(safe-area-inset-bottom))}[dir=rtl] #drawer{transform:translateY(105%)}#drawer.open,[dir=rtl] #drawer.open{transform:none}}
 @media(hover:none){.card:hover{transform:none}}
 [dir=rtl] .arr{display:inline-block;transform:scaleX(-1)}
+footer a{color:var(--ac2);text-underline-offset:3px}footer .notice{color:var(--tx);font-weight:600;margin-bottom:6px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -61,6 +65,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:22px 16px calc(2
 <div id="drawer"><div class="top"><b id="nh"></b><button class="btn" onclick="toggleNotes()">✕</button></div><small class="mu" id="nt"></small><textarea id="note"></textarea></div>
 
 <script src="js/validate.js"></script>
+<script src="js/legal.js"></script>
 <script>
 /* CyberLearn app. All content comes from content/manifest.json (see ADDING_NEW_CONTENT.md). */
 const $=id=>document.getElementById(id);
@@ -85,7 +90,9 @@ function migrate(){if(st("mig2"))return;
  st("done",JSON.stringify(done));st("seen",JSON.stringify(seen));st("mig2","1")}
 
 async function boot(){
+ await CLLegal.load();
  const R=await CLValidate.validateContent(io).catch(e=>({errors:["Unexpected error: "+e.message],warnings:[],shared:null,courses:[]}));
+ if(DEBUG){const X=await CLValidate.validateLegal(io);R.errors.push(...X.errors);R.warnings.push(...X.warnings)}
  REP=R;SH=R.shared;COURSES=R.courses.filter(c=>c.lessons.length);LES=COURSES.flatMap(c=>c.lessons);
  R.errors.forEach(e=>console.error("[CyberLearn content] "+e));R.warnings.forEach(w=>console.warn("[CyberLearn content] "+w));
  fatal=!SH||!LES.length;
@@ -100,7 +107,7 @@ function render(){if(!SH&&!fatal)return;
  if(!fatal&&view=="lesson"&&tab=="slides"){seen[sk(cur(),sl)]=1;st("seen",JSON.stringify(seen))}
  if(fatal||view!="lesson"||tab!="slides")$("drawer").classList.remove("open");
  document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";const t=T();
- $("ft").innerHTML=t.cr||"";$("hb").textContent=t.home;$("hb").style.display=view=="menu"||fatal?"none":"";$("lb").textContent=t.lang;$("nh").textContent="📝 "+(t.myn||"");$("note").placeholder=t.ph||"";
+ $("ft").innerHTML=CLLegal.footerHtml(L);$("hb").textContent=t.home;$("hb").style.display=view=="menu"||fatal?"none":"";$("lb").textContent=t.lang;$("nh").textContent="📝 "+(t.myn||"");$("note").placeholder=t.ph||"";
  $("app").innerHTML=fatal?fatalHtml():view=="menu"?menu():lesson();
  if(!fatal&&view=="lesson"&&tab=="slides")loadNote();window.scrollTo(0,0)}
 function report(){const r=REP;return`<section><h3>Content validation</h3><p class="mu">${LES.length} lessons loaded · ${r.errors.length} errors · ${r.warnings.length} warnings</p>${[...r.errors.map(e=>"❌ "+e),...r.warnings.map(w=>"⚠️ "+w)].map(x=>`<p style="margin:6px 0;font-size:14px">${esc(x)}</p>`).join("")||"<p>✅ All content is valid.</p>"}</section>`}
@@ -111,7 +118,7 @@ function lesson(){const t=T(),l=cur(),d=D(),p=pct(l);
  return`<section><div class="top"><h2>${l.icon} ${d.title}</h2><span class="mu">${t.ses} ${l.order}</span></div><div style="margin-top:14px"><div class="pl"><span>${t.prog}</span><span>${p}%</span></div><div class="bar"><div style="width:${p}%"></div></div></div>
  ${reqHtml()}<div class="tabs">${[["over",t.over],["slides",t.slides],["qs",t.qs+" ("+l.qs.length+")"]].map(([k,n])=>`<button class="tab ${tab==k?'on':''}" onclick="setTab('${k}')">${n}</button>`).join("")}</div>${tab=="over"?over():tab=="slides"?slides():qs()}</section>`}
 function reqHtml(){const l=cur(),R=reqL(l),d=R.filter(q=>done[dk(l,q)]).length;if(!R.length)return"";return`<div class="pl" style="margin-top:10px"><span>⭐ ${T().rq}</span><span id="rc">${d}/${R.length}</span></div><div class="key" id="cb" style="display:${pct(l)==100?"block":"none"}">🎉 ${T().fin}</div>`}
-function over(){const t=T(),d=D(),l=cur();return`<div class="ov"><div><h4>🎯 ${t.out}</h4><ul>${d.outcomes.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>🗓️ ${t.flow}</h4><ul>${d.flow.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>📄 ${t.del}</h4><p>${d.deliverable}</p><h4 style="margin-top:10px">✅ ${t.ass}</h4><p>${d.assessment}</p></div><div><h4>👩‍🏫 ${t.inst}</h4><p>Hadeel Elshaib</p><h4 style="margin-top:10px">⏭️ ${t.nxt}</h4><p>${d.next}</p></div></div><div class="nav">${l.pdfOk?`<a class="btn" href="${esc(l.pdf)}" download>📥 ${t.pdf}</a>`:"<span></span>"}<button class="btn p" onclick="setTab('slides')">${t.slides} ${A}</button></div>`}
+function over(){const t=T(),d=D(),l=cur();return`<div class="ov"><div><h4>🎯 ${t.out}</h4><ul>${d.outcomes.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>🗓️ ${t.flow}</h4><ul>${d.flow.map(x=>`<li>${x}</li>`).join("")}</ul></div><div><h4>📄 ${t.del}</h4><p>${d.deliverable}</p><h4 style="margin-top:10px">✅ ${t.ass}</h4><p>${d.assessment}</p></div><div><h4>👩‍🏫 ${t.inst}</h4><p>Hadeel Elshaib</p><h4 style="margin-top:10px">⏭️ ${t.nxt}</h4><p>${d.next}</p></div></div><div class="nav">${l.pdfOk?`<a class="btn" href="${esc(l.pdf)}" download>📥 ${t.pdf}</a>`:"<span></span>"}<button class="btn p" onclick="setTab('slides')">${t.slides} ${A}</button></div>${l.pdfOk?CLLegal.pdfNote(l.pdf,L):""}`}
 function slides(){const t=T(),S=D().slides,n=S.length,s=S[sl];
  return`<div class="bar" style="margin-bottom:16px"><div style="width:${(sl+1)/n*100}%"></div></div><div class="slide"><h2 class="g">${s.title}</h2>${s.body}<div class="key">💡 ${s.key}</div></div><div class="nav"><button class="btn" ${sl?"":"disabled"} onclick="go(-1)"><span class="arr">←</span> ${t.prev}</button><span class="mu">${t.sl} ${sl+1} / ${n}</span><button class="btn" onclick="toggleNotes()">📝 ${t.notes}</button>${sl<n-1?`<button class="btn p" onclick="go(1)">${t.next} ${A}</button>`:`<button class="btn p" onclick="setTab('qs')">${t.pr} ${A}</button>`}</div>`}
 function go(d){sl+=d;render()}

@@ -121,5 +121,33 @@
       return les;
     }
   }
-  return { validateContent };
+
+  /* ---- content/legal-config.json: ownership, contact and PDF rights ---- */
+  async function validateLegal(io) {
+    const R = { errors: [], warnings: [] }, E = m => R.errors.push("legal-config: " + m), W = m => R.warnings.push("legal-config: " + m);
+    let c; try { c = await io.json("content/legal-config.json"); } catch (e) { E("content/legal-config.json could not be loaded (" + e.message + ")."); return R; }
+    if (!isO(c)) { E("must be a JSON object."); return R; }
+    if (!isS(c.platformName)) E('"platformName" is missing.');
+    if (!isS(c.ownerLabel)) E('"ownerLabel" is missing.');
+    if (!Number.isInteger(c.copyrightYear) || c.copyrightYear < 2000 || c.copyrightYear > 2100) E('"copyrightYear" must be a year such as 2026.');
+    for (const l of LANGS) if (!isO(c.defaultNotice) || !isS(c.defaultNotice[l]) || !c.defaultNotice[l].includes("{year}") || !c.defaultNotice[l].includes("{owner}")) E(`"defaultNotice.${l}" must contain {year} and {owner}.`);
+    if (!/^https:\/\//.test(c.websiteUrl || "")) E('"websiteUrl" must start with https://');
+    for (const k of ["copyright", "terms"]) { const p = c.pages && c.pages[k]; if (!isS(p) || badPath(p)) E(`"pages.${k}" must be a relative file name.`); else if (!(await io.exists(p))) E(`page "${p}" does not exist.`); }
+    const ct = isO(c.contact) ? c.contact : {};
+    if (ct.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(ct.email)) E('"contact.email" is not a valid email address.');
+    if (ct.reportingUrl && !/^https:\/\//.test(ct.reportingUrl)) E('"contact.reportingUrl" must start with https://');
+    if (!ct.email && !ct.reportingUrl) W("no contact email or reporting URL is configured; the copyright pages show a placeholder and the report form cannot open an email draft.");
+    const mats = Array.isArray(c.materials) ? c.materials : [], seen = new Set(), ST = ["verified", "unverified", "third-party", "public-domain"];
+    for (const m of mats) {
+      if (!isO(m) || !isS(m.path) || badPath(m.path)) { E("every material needs a relative \"path\"."); continue; }
+      if (seen.has(m.path)) E(`duplicate material "${m.path}".`); seen.add(m.path);
+      if (!(await io.exists(m.path))) W(`material "${m.path}" does not exist.`);
+      if (!ST.includes(m.status)) E(`material "${m.path}": "status" must be one of ${ST.join(", ")}.`);
+      if (m.status === "verified" && !isS(m.owner)) E(`material "${m.path}" is "verified" but has no "owner".`);
+    }
+    const unv = mats.filter(m => m.status === "unverified").length; if (unv) W(`${unv} material(s) have unverified ownership (no ownership claim is made for them).`);
+    try { const man = await io.json("content/manifest.json"); for (const co of man.courses || []) for (const e of co.lessons || []) if (e.pdf && !seen.has(e.pdf)) W(`PDF "${e.pdf}" has no entry in "materials": add one so its rights status is documented.`); } catch (e) {}
+    return R;
+  }
+  return { validateContent, validateLegal };
 });
