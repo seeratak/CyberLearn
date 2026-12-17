@@ -1,0 +1,310 @@
+{
+  "lesson": "session-5",
+  "questions": [
+    {
+      "id": "h1",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Activity 1 — Digital Footprint Challenge. Study the fictional profile of Sarah Ahmed (sarah.ahmed). Bio: “Proud mom of Max | Al-Azhar University CS Class of '24 | Living in Heliopolis, Cairo | Birthday: May 14, 2001 | Currently vacationing in Sharm El-Sheikh until next Friday!” Story highlights: Max, Al-Azhar, Heliopolis, Sharm, Birthday. Latest post: a photo of her new car keys in front of her house door, with the street sign “Al Nozha St.” visible, and the caption “Just got my new car keys! License plate #XYZ-1234. So happy!” List 3 specific security or privacy risks you find in her profile.",
+        "hint": "Look for personal details an attacker could use for passwords, security questions, or to know when she is away.",
+        "answer": "Possible risks (any three): 1) Birthdate (May 14, 2001): can be used for identity theft or to guess security questions on financial accounts. 2) Location and vacation status (“Sharm El-Sheikh until next Friday”): tells criminals exactly when her home is empty (burglary risk). 3) The pet name “Max”: a classic password hint or security-question answer. 4) Car license plate and the house photo with “Al Nozha St.”: expose her physical location, assets and home details."
+      },
+      "ar": {
+        "q": "النشاط 1 — تحدي البصمة الرقمية. ادرس الملف الشخصي الافتراضي لسارة أحمد (sarah.ahmed).<br>النبذة (بالإنجليزية):<br><bdi dir=\"ltr\">Proud mom of Max | Al-Azhar University CS Class of '24 | Living in Heliopolis, Cairo | Birthday: May 14, 2001 | Currently vacationing in Sharm El-Sheikh until next Friday!</bdi><br>وتعني: أمٌّ فخورة بـ Max، خريجة علوم الحاسب من جامعة الأزهر دفعة 2024، تسكن في مصر الجديدة بالقاهرة، تاريخ ميلادها 14 مايو 2001، وهي حاليًا في إجازة في شرم الشيخ حتى الجمعة القادمة.<br>القصص المثبّتة: <bdi dir=\"ltr\">Max, Al-Azhar, Heliopolis, Sharm, Birthday</bdi><br>آخر منشور: صورة لمفاتيح سيارتها الجديدة أمام باب منزلها، تظهر فيها لافتة الشارع <bdi dir=\"ltr\">Al Nozha St.</bdi> وتعليقها:<br><bdi dir=\"ltr\">Just got my new car keys! License plate #XYZ-1234. So happy!</bdi><br>اذكر 3 مخاطر محددة تتعلق بالأمان أو الخصوصية في ملفها.",
+        "hint": "ابحث عن تفاصيل شخصية يستطيع المهاجم استخدامها لتخمين كلمات المرور أو أسئلة الأمان أو لمعرفة وقت غيابها.",
+        "answer": "المخاطر الممكنة (أي ثلاثة): 1) تاريخ الميلاد (14 مايو 2001): يمكن استخدامه في سرقة الهوية أو تخمين أسئلة الأمان في الحسابات المالية. 2) الموقع وحالة الإجازة («شرم الشيخ حتى الجمعة القادمة»): تخبر اللصوص بالأيام التي يكون فيها المنزل فارغًا (خطر السرقة). 3) اسم الحيوان الأليف «Max»: شائع جدًا كتلميح لكلمة مرور أو إجابة لسؤال أمان. 4) لوحة السيارة وصورة المنزل مع «Al Nozha St.»: تكشف الموقع المادي والممتلكات وتفاصيل المنزل."
+      }
+    },
+    {
+      "id": "h2",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Activity 2 — Mobile App Permissions Audit. On your own phone, open Settings → Privacy / Permission Manager and check 3 installed apps (for example a flashlight, a photo editor or a game). For each app write: the app name, the dangerous permissions it has (location, contacts, camera, microphone…), whether it really needs them to work (Yes / No) and why. Then write which permission you will revoke right now. Do not write any passwords or private data.",
+        "hint": "Ask yourself: does this app really need this access in order to work?",
+        "answer": "This answer is personal. Best practice is the Principle of Least Privilege: only grant the permissions that are strictly necessary for the app to work. For example, a flashlight app does not need your contacts or your precise location, so you would revoke them."
+      },
+      "ar": {
+        "q": "النشاط 2 — مراجعة أذونات تطبيقات الجوال. على هاتفك الشخصي افتح الإعدادات ← الخصوصية / مدير الأذونات وافحص 3 تطبيقات مثبّتة (مثل تطبيق مصباح أو محرر صور أو لعبة). لكل تطبيق اكتب: اسم التطبيق، والأذونات الخطرة التي يملكها (الموقع، جهات الاتصال، الكاميرا، الميكروفون…)، وهل يحتاج إليها فعلًا ليعمل (نعم / لا) ولماذا. ثم اكتب أي إذن ستلغيه الآن. لا تكتب أي كلمات مرور أو بيانات خاصة.",
+        "hint": "اسأل نفسك: هل يحتاج هذا التطبيق فعلًا إلى هذا الوصول ليعمل؟",
+        "answer": "الإجابة شخصية. أفضل ممارسة هي «مبدأ الحد الأدنى من الصلاحيات»: امنح فقط الأذونات الضرورية تمامًا لعمل التطبيق. فمثلًا لا يحتاج تطبيق المصباح إلى جهات اتصالك ولا إلى موقعك الدقيق، لذلك تُلغى هذه الأذونات."
+      }
+    },
+    {
+      "id": "h3",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Scenario A (Digital Footprint): Write five changes that Sarah must make to secure her social-media profile.",
+        "hint": "Take each risk you found in the profile and decide how to remove or limit it.",
+        "answer": "1) Remove the exact birthdate from the public bio (keep birthday settings private, friends only). 2) Stop posting live vacation updates or travel dates publicly; wait until returning home to share photos. 3) Remove pet names, hometown details and graduation years that match common security questions. 4) Change the profile privacy setting from “Public” to “Friends Only”. 5) Remove sensitive photos that show home details, street names, license plates or documents."
+      },
+      "ar": {
+        "q": "السيناريو أ (البصمة الرقمية): اكتب خمسة تغييرات يجب أن تجريها سارة لتأمين ملفها الشخصي على وسائل التواصل.",
+        "hint": "خذ كل خطر وجدته في الملف وقرّر كيف تزيله أو تحدّ منه.",
+        "answer": "1) إزالة تاريخ الميلاد الكامل من النبذة العامة (مع إبقاء إعدادات عيد الميلاد خاصة بالأصدقاء فقط). 2) التوقف عن نشر تحديثات الإجازة أو مواعيد السفر علنًا، وانتظار العودة إلى المنزل لمشاركة الصور. 3) إزالة أسماء الحيوانات الأليفة وتفاصيل مدينة النشأة وسنوات التخرج المطابقة لأسئلة الأمان الشائعة. 4) تغيير إعداد خصوصية الملف من «عام» إلى «الأصدقاء فقط». 5) حذف الصور الحساسة التي تُظهر تفاصيل المنزل أو أسماء الشوارع أو لوحات السيارات أو المستندات."
+      }
+    },
+    {
+      "id": "h4",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Scenario B (App Permissions): Why is it risky to give a mobile game permanent access to your device's microphone and contacts? Give two reasons.",
+        "hint": "Think about what the app could listen to and what it could collect.",
+        "answer": "Possible reasons: data harvesting; unauthorized background listening; privacy breaches; scraping your contact list for phishing campaigns. Best practice: apply the Principle of Least Privilege."
+      },
+      "ar": {
+        "q": "السيناريو ب (أذونات التطبيقات): لماذا يُعدّ منح لعبة جوال وصولًا دائمًا إلى ميكروفون جهازك وجهات اتصالك أمرًا خطرًا؟ اذكر سببين.",
+        "hint": "فكّر فيما يمكن للتطبيق أن يستمع إليه وما يمكنه جمعه.",
+        "answer": "الأسباب الممكنة: جمع البيانات؛ الاستماع في الخلفية دون تصريح؛ انتهاكات الخصوصية؛ سحب قائمة جهات الاتصال لاستخدامها في حملات التصيّد. أفضل ممارسة: تطبيق «مبدأ الحد الأدنى من الصلاحيات»."
+      }
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Governing who may legitimately access and use personal data, and respecting people's rights",
+          "Blocking hackers with firewalls",
+          "Making backup copies of files",
+          "Encrypting every file on a device"
+        ],
+        "ar": [
+          "تنظيم من يحق له الوصول إلى البيانات الشخصية واستخدامها واحترام حقوق الأفراد",
+          "منع المخترقين بجدران الحماية",
+          "عمل نسخ احتياطية من الملفات",
+          "تشفير كل ملف على الجهاز"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "Which statement best describes data privacy?",
+        "hint": "It is about rights and legitimate access, not only about blocking hackers.",
+        "answer": "Data privacy governs the ethical and legal collection, use and sharing of personal data, including who has legitimate access to it."
+      },
+      "ar": {
+        "q": "أي عبارة تصف خصوصية البيانات على أفضل وجه؟",
+        "hint": "تتعلق بالحقوق والوصول المشروع، لا بمنع المخترقين فقط.",
+        "answer": "خصوصية البيانات تنظّم جمع البيانات الشخصية واستخدامها ومشاركتها بطريقة أخلاقية وقانونية، ومنها من يحق له الوصول إليها."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Your data privacy",
+          "The app's availability",
+          "Encryption in transit",
+          "Password strength"
+        ],
+        "ar": [
+          "خصوصية بياناتك",
+          "توافر التطبيق",
+          "التشفير أثناء النقل",
+          "قوة كلمة المرور"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "A mobile health app sells your daily step count to insurance companies without your explicit consent. What does this mainly violate?",
+        "hint": "No hacker is involved; the problem is consent and control over your data.",
+        "answer": "Your data privacy: personal data was shared without explicit consent, even though no hacker was involved."
+      },
+      "ar": {
+        "q": "يبيع تطبيق صحي عدد خطواتك اليومية لشركات التأمين دون موافقتك الصريحة. ما الذي يُنتهك أساسًا؟",
+        "hint": "لا يوجد مخترق هنا؛ المشكلة في الموافقة والتحكم ببياناتك.",
+        "answer": "خصوصية بياناتك: شورِكت بيانات شخصية دون موافقة صريحة رغم عدم وجود مخترق."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": "data-levels",
+      "correct": 2,
+      "required": true,
+      "en": {
+        "q": "Student transcripts belong to which data classification level?",
+        "hint": "They are sensitive internal data that needs access controls.",
+        "answer": "Confidential."
+      },
+      "ar": {
+        "q": "إلى أي مستوى تصنيف تنتمي كشوف درجات الطلاب؟",
+        "hint": "هي بيانات داخلية حساسة تتطلب ضوابط للوصول.",
+        "answer": "سرّية (Confidential)."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": "data-levels",
+      "correct": 3,
+      "required": true,
+      "en": {
+        "q": "National ID numbers and medical records belong to which data classification level?",
+        "hint": "They are legally protected, critical data.",
+        "answer": "Restricted (highly sensitive)."
+      },
+      "ar": {
+        "q": "إلى أي مستوى تصنيف تنتمي أرقام الهوية الوطنية والسجلات الطبية؟",
+        "hint": "هي بيانات حرجة محمية قانونيًا.",
+        "answer": "مقيَّدة / شديدة الحساسية (Restricted)."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "At rest (stored data)",
+          "In transit (data on the move)"
+        ],
+        "ar": [
+          "أثناء التخزين (At rest)",
+          "أثناء النقل (In transit)"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Using BitLocker or FileVault to encrypt your laptop's drive is an example of encryption:",
+        "hint": "The data is stored on the drive.",
+        "answer": "At rest: the stored files stay unreadable if the laptop is stolen."
+      },
+      "ar": {
+        "q": "استخدام BitLocker أو FileVault لتشفير قرص حاسوبك المحمول مثال على التشفير:",
+        "hint": "البيانات مخزّنة على القرص.",
+        "answer": "أثناء التخزين (At rest): تبقى الملفات المخزّنة غير مقروءة إذا سُرق الحاسوب."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": {
+        "en": [
+          "At rest (stored data)",
+          "In transit (data on the move)"
+        ],
+        "ar": [
+          "أثناء التخزين (At rest)",
+          "أثناء النقل (In transit)"
+        ]
+      },
+      "correct": 1,
+      "en": {
+        "q": "Browsing a website with HTTPS (the padlock icon) on public Wi-Fi is an example of encryption:",
+        "hint": "The data travels across a network.",
+        "answer": "In transit: your login or card details cannot easily be intercepted on the network."
+      },
+      "ar": {
+        "q": "تصفّح موقع يستخدم HTTPS (أيقونة القفل) على شبكة واي فاي عامة مثال على التشفير:",
+        "hint": "البيانات تنتقل عبر شبكة.",
+        "answer": "أثناء النقل (In transit): لا يسهل اعتراض بيانات الدخول أو البطاقة على الشبكة."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Physically destroy it (degausser or hard-drive crusher)",
+          "Move the files to the Recycle Bin",
+          "Only empty the Recycle Bin",
+          "Give it away as it is"
+        ],
+        "ar": [
+          "إتلافه ماديًا (جهاز إزالة المغنطة أو كسّارة الأقراص)",
+          "نقل الملفات إلى سلة المحذوفات",
+          "تفريغ سلة المحذوفات فقط",
+          "التبرع به كما هو"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "What is the best way to dispose of an old company hard drive that contains financial records?",
+        "hint": "The data must become unrecoverable.",
+        "answer": "Physically destroy it (for example with a degausser or a hard-drive crusher). Moving files to the Recycle Bin does not remove them securely."
+      },
+      "ar": {
+        "q": "ما أفضل طريقة للتخلص من قرص صلب قديم لشركة يحتوي على سجلات مالية؟",
+        "hint": "يجب أن تصبح البيانات غير قابلة للاسترجاع.",
+        "answer": "إتلافه ماديًا (مثل جهاز إزالة المغنطة أو كسّارة الأقراص). أما نقل الملفات إلى سلة المحذوفات فلا يزيلها بأمان."
+      }
+    },
+    {
+      "id": "p8",
+      "type": "choice",
+      "options": {
+        "en": [
+          "It signals that your home may be empty",
+          "It makes your password stronger",
+          "It encrypts your photos",
+          "It deletes your digital footprint"
+        ],
+        "ar": [
+          "يدل على أن منزلك قد يكون فارغًا",
+          "يجعل كلمة مرورك أقوى",
+          "يشفّر صورك",
+          "يحذف بصمتك الرقمية"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Why is posting live updates that you are travelling out of town risky?",
+        "hint": "Think about who might read the post.",
+        "answer": "It tells strangers, including criminals, that your home may be empty."
+      },
+      "ar": {
+        "q": "لماذا يُعدّ نشر تحديثات مباشرة عن سفرك خارج المدينة أمرًا خطرًا؟",
+        "hint": "فكّر فيمن قد يقرأ المنشور.",
+        "answer": "لأنه يخبر الغرباء، ومنهم اللصوص، بأن منزلك قد يكون فارغًا."
+      }
+    },
+    {
+      "id": "p9",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Does this app really need this access?",
+          "Is the app free?",
+          "Is the icon attractive?",
+          "How many people downloaded it?"
+        ],
+        "ar": [
+          "هل يحتاج هذا التطبيق فعلًا إلى هذا الوصول؟",
+          "هل التطبيق مجاني؟",
+          "هل الأيقونة جذابة؟",
+          "كم شخصًا نزّله؟"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "A flashlight app asks to read your contacts and track your precise GPS location. What should you ask before tapping Allow?",
+        "hint": "Compare the permission with what the app actually does.",
+        "answer": "Ask whether the app really needs this access. A flashlight does not need your contacts or location, so deny the request."
+      },
+      "ar": {
+        "q": "يطلب تطبيق مصباح قراءة جهات اتصالك وتتبّع موقعك الدقيق عبر GPS. ماذا يجب أن تسأل قبل أن تضغط «سماح»؟",
+        "hint": "قارن الإذن بما يفعله التطبيق فعلًا.",
+        "answer": "اسأل: هل يحتاج التطبيق فعلًا إلى هذا الوصول؟ المصباح لا يحتاج إلى جهات اتصالك ولا إلى موقعك، لذا ارفض الطلب."
+      }
+    },
+    {
+      "id": "p10",
+      "type": "open",
+      "en": {
+        "q": "In your own words, explain the difference between security and privacy, and give one example.",
+        "hint": "Security is the lock; privacy is about who may use your information and how.",
+        "answer": "Security defends data assets (the lock and controls that protect data from misuse); privacy governs data rights (control over who uses your information and how). Good security supports privacy, but they are not the same. Example: hackers stealing a customer database is a security failure; a health app selling your step count without consent is a privacy failure."
+      },
+      "ar": {
+        "q": "اشرح بأسلوبك الفرق بين الأمان والخصوصية، واذكر مثالًا واحدًا.",
+        "hint": "الأمان هو القفل، والخصوصية تتعلق بمن يحق له استخدام معلوماتك وكيف.",
+        "answer": "الأمان يدافع عن أصول البيانات (القفل والضوابط التي تحميها من إساءة الاستخدام)، والخصوصية تنظّم حقوق البيانات (تحكّمك في من يستخدم معلوماتك وكيف). الأمان الجيد يدعم الخصوصية لكنهما ليسا الشيء نفسه. مثال: سرقة مخترقين لقاعدة بيانات العملاء إخفاق أمني، وبيع تطبيق صحي لعدد خطواتك دون موافقة إخفاق في الخصوصية."
+      }
+    }
+  ]
+}

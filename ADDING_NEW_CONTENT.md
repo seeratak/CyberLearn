@@ -4,31 +4,31 @@ You never need to edit `index.html` to add a lesson. A lesson is **3 small thing
 
 | # | What | Where |
 |---|------|-------|
-| 1 | The lesson PDF (optional but recommended) | `assets/pdfs/session-5.pdf` |
-| 2 | The lesson text + slides (English and Arabic) | `content/lessons/session-5.json` |
-| 3 | The questions (English and Arabic) | `content/questions/session-5.json` |
+| 1 | The lesson PDF (optional but recommended) | `assets/pdfs/session-6.pdf` |
+| 2 | The lesson text + slides (English and Arabic) | `content/lessons/session-6.json` |
+| 3 | The questions (English and Arabic) | `content/questions/session-6.json` |
 
 …and then **one entry** in `content/manifest.json` that lists them.
 
 ---
 
-## Step by step (example: adding Session 5)
+## Step by step (example: adding Session 6)
 
 ### 1. Add the PDF
-Put the file in `assets/pdfs/`. Use a simple name: lowercase letters, numbers and hyphens, **no spaces** — `session-5.pdf`.
+Put the file in `assets/pdfs/`. Use a simple name: lowercase letters, numbers and hyphens, **no spaces** — `session-6.pdf`.
 
 > ⚠️ Everything in the repository is public. Do not upload worksheets that contain an instructor answer key.
 
 ### 2. Create the lesson file
-Copy `content/templates/lesson.template.json` to `content/lessons/session-5.json` and edit the text.
+Copy `content/templates/lesson.template.json` to `content/lessons/session-6.json` and edit the text.
 
-- `id` must be the same as in the manifest (`session-5`).
+- `id` must be the same as in the manifest (`session-6`).
 - Fill **both** `en` and `ar`. Both must have the **same number of slides**.
 - Slide `body` is HTML: `<p>…</p>`, `<ul><li>…</li></ul>`, `<b>bold</b>`.
 - `key` is the "💡 key idea" box under each slide.
 
 ### 3. Create the questions file
-Copy `content/templates/questions.template.json` to `content/questions/session-5.json`. Each question has:
+Copy `content/templates/questions.template.json` to `content/questions/session-6.json`. Each question has:
 
 | Field | Meaning |
 |-------|---------|
@@ -52,6 +52,7 @@ Copy `content/templates/questions.template.json` to `content/questions/session-5
 | `malware` | Ransomware / Trojan Horse / Phishing / Brute Force Attack |
 | `authn-authz` | Who are you? / What are you allowed to access? |
 | `mfa-factors` | Something you know / have / are |
+| `data-levels` | Public / Internal / Confidential / Restricted |
 
 To add a new preset, add it to `optionSets` in `content/shared.json`.
 
@@ -60,21 +61,21 @@ Open `content/manifest.json` and add one block to the `lessons` list (mind the c
 
 ```json
 {
-  "id": "session-5",
-  "order": 5,
-  "lesson": "content/lessons/session-5.json",
-  "questions": "content/questions/session-5.json",
-  "pdf": "assets/pdfs/session-5.pdf"
+  "id": "session-6",
+  "order": 6,
+  "lesson": "content/lessons/session-6.json",
+  "questions": "content/questions/session-6.json",
+  "pdf": "assets/pdfs/session-6.pdf"
 }
 ```
 
-`order` decides the position and the "Session 5" label. `pdf` and `questions` are optional.
+`order` decides the position and the "Session 6" label. `pdf` and `questions` are optional.
 
 ### 4b. Record the PDF's rights (only if you added a PDF)
 Add an entry for it in `content/legal-config.json` → `materials`, so the Copyright page lists it honestly:
 
 ```json
-{ "path": "assets/pdfs/session-5.pdf", "title": "Session 5 — Title (slide deck)", "author": "Author name", "organization": "", "status": "unverified", "license": "Not specified", "modified": false }
+{ "path": "assets/pdfs/session-6.pdf", "title": "Session 6 — Title (slide deck)", "author": "Author name", "organization": "", "status": "unverified", "license": "Not specified", "modified": false }
 ```
 Use `"verified"` (with an `"owner"`) only when you are sure who owns it. See `CONTENT_LICENSING.md`. The validator warns if a PDF has no entry.
 
@@ -117,7 +118,7 @@ tools/validate.js       command-line content check
 
 ## Uploading to GitHub
 1. Open your repository on github.com → **Add file → Upload files**.
-2. Drag in the new/changed files **keeping the folders** (for example `content/lessons/session-5.json`).
+2. Drag in the new/changed files **keeping the folders** (for example `content/lessons/session-6.json`).
 3. Write a short message and press **Commit changes**.
 4. Wait 1–2 minutes, then reload `https://seeratak.github.io/CyberLearn/` (use a hard refresh: Ctrl+F5, or clear the cache on your phone).
 

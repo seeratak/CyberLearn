@@ -9,8 +9,18 @@
   },
   "websiteUrl": "https://seeratak.github.io/CyberLearn/",
   "lastUpdated": "2026-12-10",
-  "languages": { "supported": ["en", "ar"], "default": "en" },
-  "pages": { "home": "index.html", "copyright": "copyright.html", "terms": "terms.html" },
+  "languages": {
+    "supported": [
+      "en",
+      "ar"
+    ],
+    "default": "en"
+  },
+  "pages": {
+    "home": "index.html",
+    "copyright": "copyright.html",
+    "terms": "terms.html"
+  },
   "contact": {
     "email": "",
     "reportingUrl": ""
@@ -20,9 +30,50 @@
     "ar": "المحتوى العلمي وملفات PDF من إعداد <b><bdi>Hadeel Elshaib</bdi></b><br>تصميم الموقع وبرمجته: <b><bdi>Seeratak</bdi></b>"
   },
   "materials": [
-    { "path": "assets/pdfs/session-1.pdf", "title": "Session 1 — Cybersecurity Foundations (slide deck)", "author": "Hadeel Elshaib", "organization": "PDC", "status": "unverified", "license": "Not specified", "modified": false },
-    { "path": "assets/pdfs/session-2.pdf", "title": "Session 2 — Cyber Threats & Attack Landscape (slide deck)", "author": "Hadeel Elshaib", "organization": "PDC", "status": "unverified", "license": "Not specified", "modified": false },
-    { "path": "assets/pdfs/session-3.pdf", "title": "Session 3 — Social Engineering & Phishing (slide deck)", "author": "Hadeel Elshaib", "organization": "PDC", "status": "unverified", "license": "Not specified", "modified": false },
-    { "path": "assets/pdfs/session-4.pdf", "title": "Session 4 — Identity, Passwords & MFA (slide deck)", "author": "Hadeel Elshaib", "organization": "PDC", "status": "unverified", "license": "Not specified", "modified": false }
+    {
+      "path": "assets/pdfs/session-1.pdf",
+      "title": "Session 1 — Cybersecurity Foundations (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
+    },
+    {
+      "path": "assets/pdfs/session-2.pdf",
+      "title": "Session 2 — Cyber Threats & Attack Landscape (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
+    },
+    {
+      "path": "assets/pdfs/session-3.pdf",
+      "title": "Session 3 — Social Engineering & Phishing (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
+    },
+    {
+      "path": "assets/pdfs/session-4.pdf",
+      "title": "Session 4 — Identity, Passwords & MFA (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
+    },
+    {
+      "path": "assets/pdfs/session-5.pdf",
+      "title": "Session 5 — Data Protection & Privacy (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
+    }
   ]
 }

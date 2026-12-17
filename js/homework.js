@@ -7,7 +7,7 @@
   const RTL = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/, LET = /[A-Za-z\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
   const $ = id => document.getElementById(id);
   const esc = x => String(x == null ? "" : x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const plain = h => { const d = document.createElement("div"); d.innerHTML = h; return d.textContent; };
+  const plain = h => { const d = document.createElement("div"); d.innerHTML = String(h).replace(/<br\s*\/?>/gi, "\n"); return d.textContent; };
   const isRtl = s => { const m = String(s).match(LET); return !!m && RTL.test(m[0]); };
   const fmt = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const rd = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
@@ -120,7 +120,7 @@
     list.forEach((q, k) => {
       const x = q[L];
       d.need(300);
-      d.para(`${k + 1}. ${plain(x.q)}`, { bold: true, rt, gap: 6 });
+      plain(x.q).split("\n").forEach((line, i, all) => d.para((i ? "" : `${k + 1}. `) + line, { bold: true, rt: i ? isRtl(line) : rt, gap: i === all.length - 1 ? 6 : 0 }));
       if (q.message) { d.para(`From: ${q.message.from}`, { size: 25, color: "#444", rt: false, indent: 30, gap: 2 }); d.para(`“${q.message.text}”`, { size: 25, color: "#444", rt: false, indent: 30, gap: 6 }); }
       d.para(`${t.hwAns}:`, { size: 26, bold: true, color: "#0f766e", rt, gap: 2 });
       const v = has(q) ? (q.type === "choice" ? q.opts[L][ans[q.id]] : String(ans[q.id]).trim()) : null;

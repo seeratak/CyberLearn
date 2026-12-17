@@ -20,10 +20,11 @@ This file is for you (the site owner). It records what was checked and what you 
 | session-2.pdf | 14 | same | Unverified |
 | session-3.pdf | 12 | same | Unverified |
 | session-4.pdf | 12 | same | Unverified |
+| session-5.pdf | 14 | same | Unverified |
 
 - No PDF contains a copyright line, a licence, or an "all rights reserved" statement.
 - The metadata has no Author field. Creator = PowerPoint 2016; Producer = ilovepdf.com (a third-party tool re-saved the files).
-- No PDF contains an instructor answer key (searched for "answer key"). The worksheet PDFs that do contain answer keys were **not** copied into the repository.
+- No PDF contains an instructor answer key (searched for "answer key"). The worksheet PDFs that do contain answer keys were **not** copied into the repository (the worksheets' questions are used as Homework, with model answers written into the JSON question files, which are public).
 - **The PDFs were not modified.** Adding a "© CyberLearn" footer would claim ownership that has not been verified. They are shown with the original attribution instead.
 
 ### How to change a PDF's status

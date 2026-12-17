@@ -1,0 +1,134 @@
+{
+  "id": "session-5",
+  "icon": "🔏",
+  "en": {
+    "title": "Data Protection & Privacy",
+    "sub": "Make safer decisions about personal data, footprints and permissions",
+    "outcomes": [
+      "Define data privacy and explain why protecting personal and corporate data matters",
+      "Classify data into sensitivity levels",
+      "Recognize the risks of oversharing and digital footprints",
+      "Review app permissions and third-party access critically"
+    ],
+    "flow": [
+      "Recap",
+      "Data types, value & data classification levels",
+      "Privacy vs security, data encryption",
+      "Break",
+      "Footprint & oversharing",
+      "App permissions and third-party access",
+      "Challenge & activity",
+      "Debrief"
+    ],
+    "deliverable": "Digital Footprint Risk Sheet",
+    "assessment": "Five recommended changes to the fictional profile",
+    "next": "Session 6 — Device, Network & Web Security",
+    "slides": [
+      {
+        "title": "What is data privacy, and why is data valuable?",
+        "body": "<p><b>Data privacy</b> governs the ethical and legal collection, use and sharing of personal data. Data is valuable because it drives targeted monetization and also malicious identity theft.</p><p>Cybersecurity defends data against hackers; data privacy governs who has legitimate access and makes sure personal rights are respected.</p><ul><li><b>Example 1:</b> a mobile health app sells your daily step count to insurance companies without your explicit consent</li><li><b>Example 2:</b> hackers steal customer databases to commit financial fraud</li></ul>",
+        "key": "Your data has value to attackers."
+      },
+      {
+        "title": "Data classification levels",
+        "body": "<p>Categorizing data by its sensitivity and by the impact if it is accidentally exposed or stolen.</p><ul><li><b>Public:</b> meant for public release (a university course catalog)</li><li><b>Internal:</b> meant only for internal use (office cafeteria menus)</li><li><b>Confidential:</b> sensitive internal data that needs access controls (student transcripts)</li><li><b>Restricted / highly sensitive:</b> legally protected critical data (national ID numbers, medical records)</li></ul>",
+        "key": "Your data has value to attackers."
+      },
+      {
+        "title": "Privacy vs. security",
+        "body": "<ul><li><b>Security</b> is defending data assets: the lock, the controls that protect data from misuse</li><li><b>Privacy</b> is governing data rights: the policy, your control over who uses your information and how</li></ul><p>Good security supports privacy, but they are not the same.</p>",
+        "key": "Privacy is your choice. Security is the protection."
+      },
+      {
+        "title": "Data encryption: at rest vs. in transit",
+        "body": "<p>Converting readable data into unreadable ciphertext with mathematical algorithms and cryptographic keys, so only authorized parties can decrypt it.</p><ul><li><b>At rest:</b> protects stored data (hard drives, databases, cloud storage). Example: BitLocker or FileVault encrypts your laptop's drive, so a thief cannot read your files without your login password</li><li><b>In transit:</b> protects data moving across a network. Example: HTTPS (the padlock icon) keeps your login or card details from being intercepted on public Wi-Fi</li></ul>",
+        "key": "Data needs protection both when it's sitting still and when it's moving."
+      },
+      {
+        "title": "Secure data disposal",
+        "body": "<p>Permanently deleting or destroying data and storage media so unauthorized people cannot recover it.</p><ul><li><b>Digital shredding / secure wiping:</b> overwriting files with random binary data several times, instead of just moving tax documents to the Recycle Bin and emptying it</li><li><b>Physical destruction:</b> destroying the hardware itself, for example with an industrial degausser, a paper shredder or a hard-drive crusher, before recycling an old company drive with financial records</li></ul>",
+        "key": "When data is no longer needed, make sure it is truly gone."
+      },
+      {
+        "title": "Digital footprint & oversharing",
+        "body": "<ul><li><b>Digital footprint:</b> everything you leave behind online, on purpose or not: public comments, cached web pages, search histories and location check-ins</li><li><b>Oversharing</b> (location, travel, contact and identity information) gives strangers the puzzle pieces of your life, for example posting that you are travelling out of town (an empty home) or publishing your phone number and home address on a forum</li></ul>",
+        "key": "Think before you post, and before you tap Allow."
+      },
+      {
+        "title": "App permissions & third-party access",
+        "body": "<p>The privileges given to mobile apps and external services to reach device features (microphone, camera, contacts, location) or personal profile data.</p><ul><li>A flashlight app asking to read your contacts and track your precise GPS location</li><li>A third-party social media quiz harvesting your friends list</li></ul>",
+        "key": "Before clicking “Allow,” ask: “Does this app really need this access?”"
+      },
+      {
+        "title": "Activity: Digital Footprint Challenge",
+        "body": "<p>Study a fictional social-media profile, then:</p><ul><li>Mark every detail that creates a privacy or security risk</li><li>Recommend five changes to the profile</li><li>Complete your Digital Footprint Risk Sheet</li></ul>",
+        "key": "Then check the permissions of 3 apps on your own phone."
+      }
+    ]
+  },
+  "ar": {
+    "title": "حماية البيانات والخصوصية",
+    "sub": "اتخذ قرارات أكثر أمانًا بشأن البيانات الشخصية والبصمة الرقمية والأذونات",
+    "outcomes": [
+      "تعريف خصوصية البيانات وشرح أهمية حماية البيانات الشخصية وبيانات المؤسسات",
+      "تصنيف البيانات إلى مستويات حساسية",
+      "التعرّف على مخاطر الإفراط في المشاركة والبصمة الرقمية",
+      "مراجعة أذونات التطبيقات وصلاحيات الأطراف الثالثة بعين ناقدة"
+    ],
+    "flow": [
+      "مراجعة",
+      "أنواع البيانات وقيمتها ومستويات تصنيف البيانات",
+      "الخصوصية مقابل الأمان وتشفير البيانات",
+      "استراحة",
+      "البصمة الرقمية والإفراط في المشاركة",
+      "أذونات التطبيقات وصلاحيات الأطراف الثالثة",
+      "التحدي والنشاط",
+      "مراجعة ختامية"
+    ],
+    "deliverable": "ورقة مخاطر البصمة الرقمية",
+    "assessment": "خمسة تغييرات موصى بها للملف الشخصي الافتراضي",
+    "next": "الجلسة 6 — أمان الأجهزة والشبكات والويب",
+    "slides": [
+      {
+        "title": "ما خصوصية البيانات؟ ولماذا للبيانات قيمة؟",
+        "body": "<p><b>خصوصية البيانات</b> تنظّم جمع البيانات الشخصية واستخدامها ومشاركتها بطريقة أخلاقية وقانونية. وللبيانات قيمة لأنها تُستخدم في الاستثمار التجاري الموجَّه، وأيضًا في سرقة الهوية لأغراض خبيثة.</p><p>يهتم الأمن السيبراني بحماية البيانات من المخترقين، أما خصوصية البيانات فتنظّم من يحق له الوصول إليها وتضمن احترام حقوق الأفراد.</p><ul><li><b>مثال 1:</b> تطبيق صحي يبيع عدد خطواتك اليومية لشركات التأمين دون موافقتك الصريحة</li><li><b>مثال 2:</b> مخترقون يسرقون قواعد بيانات العملاء لارتكاب احتيال مالي</li></ul>",
+        "key": "بياناتك لها قيمة عند المهاجمين."
+      },
+      {
+        "title": "مستويات تصنيف البيانات",
+        "body": "<p>تصنيف البيانات بحسب درجة حساسيتها وأثر كشفها أو سرقتها عن غير قصد.</p><ul><li><b>عامة (Public):</b> معدّة للنشر العام (دليل مقررات الجامعة)</li><li><b>داخلية (Internal):</b> للاستخدام الداخلي فقط (قوائم طعام كافتيريا المكتب)</li><li><b>سرّية (Confidential):</b> بيانات داخلية حساسة تتطلب ضوابط للوصول (كشوف درجات الطلاب)</li><li><b>مقيَّدة / شديدة الحساسية (Restricted):</b> بيانات حرجة محمية قانونيًا (أرقام الهوية الوطنية والسجلات الطبية)</li></ul>",
+        "key": "بياناتك لها قيمة عند المهاجمين."
+      },
+      {
+        "title": "الخصوصية مقابل الأمان",
+        "body": "<ul><li><b>الأمان</b> هو الدفاع عن أصول البيانات: القفل والضوابط التي تحمي البيانات من إساءة الاستخدام</li><li><b>الخصوصية</b> هي تنظيم حقوق البيانات: السياسة، أي تحكّمك في من يستخدم معلوماتك وكيف</li></ul><p>الأمان الجيد يدعم الخصوصية، لكنهما ليسا الشيء نفسه.</p>",
+        "key": "الخصوصية خيارك، والأمان هو الحماية."
+      },
+      {
+        "title": "تشفير البيانات: أثناء التخزين وأثناء النقل",
+        "body": "<p>تحويل البيانات المقروءة إلى نص مشفَّر غير مقروء باستخدام خوارزميات رياضية ومفاتيح تشفير، بحيث لا يستطيع فك التشفير إلا الأطراف المصرّح لها.</p><ul><li><b>التشفير أثناء التخزين (At rest):</b> يحمي البيانات المخزّنة (الأقراص الصلبة وقواعد البيانات والتخزين السحابي). مثال: يشفّر BitLocker أو FileVault قرص حاسوبك، فلا يستطيع السارق قراءة ملفاتك دون كلمة مرور تسجيل الدخول</li><li><b>التشفير أثناء النقل (In transit):</b> يحمي البيانات وهي تنتقل عبر الشبكة. مثال: بروتوكول HTTPS (أيقونة القفل) يمنع اعتراض بيانات الدخول أو البطاقة على شبكة واي فاي عامة</li></ul>",
+        "key": "تحتاج البيانات إلى الحماية وهي ساكنة وهي منتقلة."
+      },
+      {
+        "title": "التخلص الآمن من البيانات",
+        "body": "<p>حذف البيانات ووسائط التخزين أو إتلافها نهائيًا بحيث لا يتمكن أشخاص غير مصرّح لهم من استرجاعها.</p><ul><li><b>التمزيق الرقمي / المسح الآمن:</b> الكتابة فوق الملفات ببيانات ثنائية عشوائية عدة مرات، بدل الاكتفاء بنقل المستندات الضريبية إلى سلة المحذوفات وتفريغها</li><li><b>الإتلاف المادي:</b> تدمير الوسيط نفسه، مثل استخدام جهاز إزالة المغنطة الصناعي أو آلة تمزيق الورق أو كسّارة الأقراص الصلبة، قبل إعادة تدوير قرص قديم يحتوي سجلات مالية</li></ul>",
+        "key": "عندما لا تعود البيانات مطلوبة، تأكد من أنها اختفت فعلًا."
+      },
+      {
+        "title": "البصمة الرقمية والإفراط في المشاركة",
+        "body": "<ul><li><b>البصمة الرقمية:</b> كل ما تتركه خلفك على الإنترنت، عمدًا أو دون قصد: التعليقات العامة والصفحات المخزَّنة مؤقتًا وسجلات البحث وتسجيلات الموقع</li><li><b>الإفراط في المشاركة</b> (الموقع والسفر والتواصل والهوية) يعطي الغرباء قطع أحجية حياتك، مثل نشر أنك مسافر خارج المدينة (بيت فارغ) أو نشر رقم هاتفك وعنوان منزلك في منتدى</li></ul>",
+        "key": "فكّر قبل أن تنشر، وقبل أن تضغط «سماح»."
+      },
+      {
+        "title": "أذونات التطبيقات وصلاحيات الأطراف الثالثة",
+        "body": "<p>الصلاحيات الممنوحة لتطبيقات الجوال والخدمات الخارجية للوصول إلى ميزات الجهاز (الميكروفون والكاميرا وجهات الاتصال والموقع) أو بيانات الملف الشخصي.</p><ul><li>تطبيق مصباح يطلب قراءة جهات اتصالك وتتبّع موقعك الدقيق عبر GPS</li><li>اختبار تابع لطرف ثالث على وسائل التواصل يجمع قائمة أصدقائك</li></ul>",
+        "key": "قبل أن تضغط «سماح»، اسأل: هل يحتاج هذا التطبيق فعلًا إلى هذا الوصول؟"
+      },
+      {
+        "title": "النشاط: تحدي البصمة الرقمية",
+        "body": "<p>ادرس ملفًا شخصيًا افتراضيًا على وسائل التواصل، ثم:</p><ul><li>حدّد كل تفصيلة تشكّل خطرًا على الخصوصية أو الأمان</li><li>اقترح خمسة تغييرات على الملف</li><li>أكمل ورقة مخاطر البصمة الرقمية</li></ul>",
+        "key": "ثم راجع أذونات 3 تطبيقات مثبّتة على هاتفك."
+      }
+    ]
+  }
+}

@@ -36,6 +36,13 @@
           "lesson": "content/lessons/session-4.json",
           "questions": "content/questions/session-4.json",
           "pdf": "assets/pdfs/session-4.pdf"
+        },
+        {
+          "id": "session-5",
+          "order": 5,
+          "lesson": "content/lessons/session-5.json",
+          "questions": "content/questions/session-5.json",
+          "pdf": "assets/pdfs/session-5.pdf"
         }
       ]
     }
