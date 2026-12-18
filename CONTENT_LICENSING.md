@@ -21,6 +21,7 @@ This file is for you (the site owner). It records what was checked and what you 
 | session-3.pdf | 12 | same | Unverified |
 | session-4.pdf | 12 | same | Unverified |
 | session-5.pdf | 14 | same | Unverified |
+| session-6.pdf | 22 | same | Unverified |
 
 - No PDF contains a copyright line, a licence, or an "all rights reserved" statement.
 - The metadata has no Author field. Creator = PowerPoint 2016; Producer = ilovepdf.com (a third-party tool re-saved the files).

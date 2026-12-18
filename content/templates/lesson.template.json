@@ -1,5 +1,5 @@
 {
-  "id": "session-6",
+  "id": "session-7",
   "icon": "📘",
   "en": {
     "title": "Lesson title",
@@ -8,7 +8,7 @@
     "flow": ["Recap", "Main topic", "Activity", "Debrief"],
     "deliverable": "What the student hands in",
     "assessment": "How the lesson is assessed",
-    "next": "Session 7 — Next topic",
+    "next": "Session 8 — Next topic",
     "slides": [
       {
         "title": "Slide title",
@@ -24,7 +24,7 @@
     "flow": ["مراجعة", "الموضوع الرئيسي", "النشاط", "مراجعة ختامية"],
     "deliverable": "ما يسلّمه الطالب",
     "assessment": "طريقة تقييم الدرس",
-    "next": "الجلسة 7 — الموضوع التالي",
+    "next": "الجلسة 8 — الموضوع التالي",
     "slides": [
       {
         "title": "عنوان الشريحة",

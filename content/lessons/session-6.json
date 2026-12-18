@@ -1,0 +1,200 @@
+{
+  "id": "session-6",
+  "icon": "🌐",
+  "en": {
+    "title": "Device, Network & Web Security",
+    "sub": "How data travels, where attacks happen, and how to defend each layer",
+    "outcomes": [
+      "Describe the 7 layers of the OSI model and the job of each",
+      "Explain what common network protocols are used for",
+      "Link common attacks to the layer they target",
+      "Choose a suitable defense for devices, networks and websites"
+    ],
+    "flow": [
+      "Recap + network basics",
+      "OSI (Open Systems Interconnection) model + encapsulation",
+      "Break",
+      "Network protocols",
+      "Attacks and defenses: network, web, device",
+      "Activity, debrief and exit quiz"
+    ],
+    "deliverable": "Completed Network Detective worksheet",
+    "assessment": "5-question quiz + one scenario question",
+    "next": "Session 7 — Risk, Incident Response & Organizations",
+    "slides": [
+      {
+        "title": "Network basics: the words we need",
+        "body": "<ul><li><b>Network:</b> two or more devices connected to share data</li><li><b>IP (Internet Protocol) address:</b> the logical address of a device on a network, like a street address</li><li><b>MAC (Media Access Control) address:</b> the hardware identifier of a network card</li><li><b>Switch:</b> connects devices inside the same local network</li><li><b>Router:</b> connects different networks, e.g. your home to the internet</li><li><b>Port:</b> a number that directs data to the right service, like a flat number in a building</li><li><b>Protocol:</b> agreed rules for how devices communicate</li></ul>",
+        "key": "IP finds the building; the port finds the flat."
+      },
+      {
+        "title": "Bits, MAC addresses and IP addresses",
+        "body": "<ul><li><b>Bit (binary digit):</b> the smallest piece of data, 0 or 1 (off / on). 8 bits = 1 byte. Letter A = 01000001. Number 192 = 11000000 (128 + 64)</li><li><b>MAC address:</b> 48 bits = 6 bytes, written as 6 hexadecimal pairs (for example 00:1A:2B:3C:4D:5E). The first half (OUI, Organizationally Unique Identifier) identifies the manufacturer; the second half is assigned by the manufacturer. It is used inside the local network only, it can be faked (spoofed), and many phones use a random MAC on Wi-Fi for privacy</li><li><b>IPv4 (IP version 4) address:</b> 32 bits = 4 numbers from 0 to 255, for example 192.168.1.10, which is 11000000 . 10101000 . 00000001 . 00001010. In a /24 network the first 24 bits are the network part (like the street name) and the last 8 bits are the device part</li><li><b>Private addresses</b> (home / office): 192.168.x.x, 10.x.x.x, 172.16–31.x.x. <b>Public</b> addresses are seen on the internet, e.g. 8.8.8.8</li><li><b>IPv6 (IP version 6):</b> 128 bits, many more addresses, e.g. 2001:db8::1</li></ul>",
+        "key": "On the wire, bits travel as electrical pulses, light flashes or radio waves."
+      },
+      {
+        "title": "Why do we need the OSI model?",
+        "body": "<ul><li><b>OSI (Open Systems Interconnection) model:</b> a reference map that splits communication into 7 layers; each layer has one job and passes the data to the next</li><li><b>Troubleshooting:</b> “No internet?” Check the cable first, then the address, then the application</li><li><b>Security:</b> knowing the layer of an attack helps us choose the right defense</li><li>The real internet runs on the TCP/IP (Transmission Control Protocol / Internet Protocol) model; OSI is the clearest way to learn it</li><li><b>Analogy:</b> sending a parcel: write, pack, address, transport, deliver</li></ul>",
+        "key": "Break a big problem into layers."
+      },
+      {
+        "title": "The 7 layers at a glance",
+        "body": "<ul><li><b>7 Application:</b> services the user's apps use (HTTP, DNS, SMTP). Data</li><li><b>6 Presentation:</b> format, compress, encrypt (JPEG, UTF-8, TLS*). Data</li><li><b>5 Session:</b> open, manage and close a conversation (login session, video call). Data</li><li><b>4 Transport:</b> deliver between applications (TCP, UDP, ports). Segment / Datagram</li><li><b>3 Network:</b> find a path between networks (IP, router). Packet</li><li><b>2 Data Link:</b> delivery inside the local network (MAC, switch, Ethernet). Frame</li><li><b>1 Physical:</b> send signals (cables, radio waves). Bits</li></ul><p><em>*TLS = Transport Layer Security (its placement is approximate).</em></p>",
+        "key": "Seven layers, one job each."
+      },
+      {
+        "title": "Upper layers: 7, 6 and 5",
+        "body": "<ul><li><b>7 Application:</b> where apps meet the network. Your browser asks for a web page; your mail app sends a message. (The layer is not the app itself.)</li><li><b>6 Presentation:</b> the “translator”. It makes sure both sides read data the same way: text encoding such as UTF-8 (Unicode Transformation Format, 8-bit), JPEG (Joint Photographic Experts Group) images, compression and encryption</li><li><b>5 Session:</b> the “meeting organizer”. It starts, keeps and ends a conversation, so your download or video call is not mixed with others</li></ul>",
+        "key": "These layers deal with meaning: what is being said."
+      },
+      {
+        "title": "Lower layers: 4, 3, 2 and 1",
+        "body": "<ul><li><b>4 Transport:</b> splits data into pieces and uses port numbers to reach the right application</li><li><b>3 Network:</b> adds source and destination IP addresses; routers choose the path</li><li><b>2 Data Link:</b> adds source and destination MAC addresses; a switch delivers the frame to the next device. MAC addresses change at every hop; IP addresses usually stay end to end (home routers translate them)</li><li><b>1 Physical:</b> turns bits into electricity, light or radio signals</li></ul>",
+        "key": "These layers deal with delivery: how it gets there."
+      },
+      {
+        "title": "Encapsulation: data changes shape",
+        "body": "<ul><li><b>Layers 7–5:</b> your message, formatted and encrypted → Data</li><li><b>Layer 4:</b> a TCP header (port numbers, order) is added → Segment</li><li><b>Layer 3:</b> an IP header (source and destination IP) is added → Packet</li><li><b>Layer 2:</b> a MAC header and an error-check trailer (FCS, Frame Check Sequence) are added → Frame</li><li><b>Layer 1:</b> converted into signals → Bits</li></ul><p>The sender goes top → bottom. The receiver reverses it (decapsulation), going from layer 1 up to 7. Like envelopes inside envelopes.</p>",
+        "key": "Sender: down the layers. Receiver: up the layers."
+      },
+      {
+        "title": "What happens when you open a website?",
+        "body": "<ol><li><b>DNS (Domain Name System):</b> “What is the IP address of example.com?”</li><li><b>TCP handshake:</b> SYN (synchronize) → SYN-ACK (synchronize-acknowledge) → ACK (acknowledge). The connection is open</li><li><b>TLS:</b> the server shows its digital certificate and both sides agree on encryption keys</li><li><b>HTTPS (Hypertext Transfer Protocol Secure):</b> the browser requests the page and the server replies</li><li><b>Underneath:</b> every message goes down the layers, across routers, and up again</li></ol>",
+        "key": "One click = many protocols working together."
+      },
+      {
+        "title": "Protocols: moving and finding data",
+        "body": "<ul><li><b>TCP (Transmission Control Protocol):</b> reliable, ordered delivery for web, email and files</li><li><b>UDP (User Datagram Protocol):</b> fast, no delivery guarantee; live video and games</li><li><b>DNS (Domain Name System):</b> turns names into IP addresses. Port 53</li><li><b>DHCP (Dynamic Host Configuration Protocol):</b> gives your device an IP address automatically. Ports 67/68</li><li><b>ARP (Address Resolution Protocol):</b> finds the MAC address for a local IP address</li><li><b>ICMP (Internet Control Message Protocol):</b> error messages and “ping” tests</li></ul>",
+        "key": "TCP is like registered mail; UDP is like a live broadcast."
+      },
+      {
+        "title": "Protocols: services we use daily",
+        "body": "<ul><li><b>HTTP / HTTPS:</b> web pages (plain / encrypted). Ports 80 / 443</li><li><b>SMTP (Simple Mail Transfer Protocol):</b> sending email. Ports 25, 587</li><li><b>IMAP (Internet Message Access Protocol):</b> reading email, synced on all devices. Port 993</li><li><b>POP3 (Post Office Protocol version 3):</b> downloading email to one device. Port 995</li><li><b>FTP (File Transfer Protocol):</b> file transfer, not encrypted. Port 21</li><li><b>SSH / SFTP (Secure Shell / SSH File Transfer Protocol):</b> secure remote control and file transfer. Port 22</li><li><b>Telnet (Teletype Network):</b> old remote control, not encrypted. Port 23</li><li><b>RDP (Remote Desktop Protocol):</b> remote Windows desktop. Port 3389</li></ul>",
+        "key": "Prefer the secure option: SSH over Telnet, SFTP over FTP."
+      },
+      {
+        "title": "Attacks layer by layer",
+        "body": "<ul><li><b>7 Application — DNS spoofing:</b> a false answer sends you to a fake server</li><li><b>6 Presentation — SSL (Secure Sockets Layer) stripping*:</b> the connection is pushed down to unencrypted HTTP</li><li><b>5 Session — session hijacking:</b> a stolen session ID lets the attacker act as you</li><li><b>4 Transport — SYN flood:</b> many half-open connections exhaust a server</li><li><b>3 Network — IP spoofing:</b> a forged source address hides the sender</li><li><b>2 Data Link — ARP spoofing:</b> local traffic is redirected through the attacker</li><li><b>1 Physical — cable tapping, jamming:</b> signals are intercepted or blocked</li></ul><p><em>*The layer mapping is approximate: many attacks cross layers. ARP spoofing is one way to do a Man-in-the-Middle attack.</em></p>",
+        "key": "Know the layer, choose the defense."
+      },
+      {
+        "title": "Defense in depth: protect every layer",
+        "body": "<ul><li><b>7 Application:</b> DNSSEC (DNS Security Extensions), WAF (Web Application Firewall)</li><li><b>6 Presentation:</b> HSTS (HTTP Strict Transport Security), which forces HTTPS</li><li><b>5 Session:</b> session timeout, log out, secure cookies</li><li><b>4 Transport:</b> firewall rules on ports, SYN cookies</li><li><b>3 Network:</b> packet filtering, VPN (Virtual Private Network), network segmentation</li><li><b>2 Data Link:</b> switch port security, ARP inspection, separate guest Wi-Fi</li><li><b>1 Physical:</b> locked server rooms and cabinets</li></ul><p>Also: IDS / IPS (Intrusion Detection / Prevention System) alert on or block attacks.</p>",
+        "key": "No single control is enough."
+      },
+      {
+        "title": "Web security: when the website is the target",
+        "body": "<ul><li><b>SQL (Structured Query Language) injection:</b> text typed into a form is treated as a database command, exposing records</li><li><b>XSS (Cross-Site Scripting):</b> a malicious script planted in a page runs in other visitors' browsers</li><li><b>Cookies and sessions:</b> after login, a session cookie proves it is you. If it is stolen, no password is needed</li><li><b>Developer defenses:</b> validate input, use parameterized queries, encode output, protect cookies</li><li><b>User habits:</b> log out on shared devices and keep the browser updated</li></ul>",
+        "key": "Never trust user input."
+      },
+      {
+        "title": "Device security: one level up",
+        "body": "<ul><li><b>Least privilege:</b> do daily work on a standard account, so malware gets less power</li><li><b>Attack surface:</b> every extra app, open port or service is another door. Disable what you don't use</li><li><b>Secure Boot:</b> the device starts only trusted, signed software</li><li><b>EDR (Endpoint Detection and Response):</b> watches behavior, not only known malware files</li><li><b>MDM (Mobile Device Management):</b> an organization can enforce settings and wipe a lost phone</li><li><b>Zero Trust:</b> “never trust, always verify”, even inside the network</li></ul>",
+        "key": "Reduce the doors, then watch the ones left."
+      },
+      {
+        "title": "Activity: Network Detective",
+        "body": "<p>In groups of 3–4, on paper, with no tools:</p><ol><li>Put a data journey in the correct layer order</li><li>Investigate incident cards: layer, attack, evidence</li><li>Recommend a defense for each incident</li></ol>",
+        "key": "Then complete your Network Detective worksheet."
+      }
+    ]
+  },
+  "ar": {
+    "title": "أمان الأجهزة والشبكات والويب",
+    "sub": "كيف تنتقل البيانات، وأين تحدث الهجمات، وكيف ندافع عن كل طبقة",
+    "outcomes": [
+      "وصف طبقات نموذج OSI السبع ووظيفة كل منها",
+      "شرح استخدامات بروتوكولات الشبكة الشائعة",
+      "ربط الهجمات الشائعة بالطبقة التي تستهدفها",
+      "اختيار دفاع مناسب للأجهزة والشبكات والمواقع"
+    ],
+    "flow": [
+      "مراجعة وأساسيات الشبكات",
+      "نموذج OSI (ربط الأنظمة المفتوحة) والتغليف (Encapsulation)",
+      "استراحة",
+      "بروتوكولات الشبكة",
+      "الهجمات والدفاعات: الشبكة والويب والأجهزة",
+      "النشاط والمراجعة والاختبار القصير"
+    ],
+    "deliverable": "ورقة عمل «المحقق الشبكي» مكتملة",
+    "assessment": "اختبار من 5 أسئلة + سؤال سيناريو واحد",
+    "next": "الجلسة 7 — المخاطر والاستجابة للحوادث والمؤسسات",
+    "slides": [
+      {
+        "title": "أساسيات الشبكات: المصطلحات التي نحتاجها",
+        "body": "<ul><li><b>الشبكة (Network):</b> جهازان أو أكثر متصلة لتبادل البيانات</li><li><b>عنوان IP (بروتوكول الإنترنت):</b> العنوان المنطقي للجهاز على الشبكة، كعنوان الشارع</li><li><b>عنوان MAC (التحكم في الوصول إلى الوسط):</b> المعرّف المادي لبطاقة الشبكة</li><li><b>المحوّل (Switch):</b> يربط الأجهزة داخل الشبكة المحلية نفسها</li><li><b>الموجّه (Router):</b> يربط شبكات مختلفة، مثل شبكة منزلك بالإنترنت</li><li><b>المنفذ (Port):</b> رقم يوجّه البيانات إلى الخدمة الصحيحة، كرقم الشقة في المبنى</li><li><b>البروتوكول (Protocol):</b> قواعد متفق عليها لكيفية تواصل الأجهزة</li></ul>",
+        "key": "عنوان IP يجد المبنى، والمنفذ يجد الشقة."
+      },
+      {
+        "title": "البتات وعناوين MAC وعناوين IP",
+        "body": "<ul><li><b>البت (Bit):</b> أصغر وحدة بيانات، إما 0 أو 1 (إيقاف / تشغيل). كل 8 بتات = بايت واحد. الحرف A = 01000001. الرقم 192 = 11000000 (128 + 64)</li><li><b>عنوان MAC:</b> 48 بتًا = 6 بايتات، يُكتب في 6 أزواج سداسية عشرية (مثل 00:1A:2B:3C:4D:5E). النصف الأول (OUI، المعرّف الفريد للمؤسسة) يحدد الشركة المصنّعة، والنصف الثاني تحدده الشركة المصنّعة. يُستخدم داخل الشبكة المحلية فقط، ويمكن تزييفه (انتحاله)، وتستخدم هواتف كثيرة عنوان MAC عشوائيًا على الواي فاي حفاظًا على الخصوصية</li><li><b>عنوان IPv4 (الإصدار الرابع):</b> 32 بتًا = 4 أرقام من 0 إلى 255، مثل 192.168.1.10 أي 11000000 . 10101000 . 00000001 . 00001010. في شبكة /24 تمثّل أول 24 بتًا جزء الشبكة (كاسم الشارع) وآخر 8 بتات جزء الجهاز</li><li><b>العناوين الخاصة</b> (المنزل / المكتب): 192.168.x.x و 10.x.x.x و 172.16–31.x.x. أما <b>العناوين العامة</b> فتُرى على الإنترنت، مثل 8.8.8.8</li><li><b>IPv6 (الإصدار السادس):</b> 128 بتًا وعدد عناوين أكبر بكثير، مثل 2001:db8::1</li></ul>",
+        "key": "على الأسلاك تنتقل البتات نبضات كهربائية أو ومضات ضوء أو موجات راديو."
+      },
+      {
+        "title": "لماذا نحتاج إلى نموذج OSI؟",
+        "body": "<ul><li><b>نموذج OSI (ربط الأنظمة المفتوحة):</b> خريطة مرجعية تقسّم الاتصال إلى 7 طبقات؛ لكل طبقة وظيفة واحدة وتمرّر البيانات إلى التي تليها</li><li><b>اكتشاف الأعطال:</b> «لا يوجد إنترنت؟» افحص الكابل أولًا، ثم العنوان، ثم التطبيق</li><li><b>الأمان:</b> معرفة طبقة الهجوم تساعدنا على اختيار الدفاع المناسب</li><li>الإنترنت الفعلي يعمل بنموذج TCP/IP، ونموذج OSI هو أوضح وسيلة لتعلّمه</li><li><b>تشبيه:</b> إرسال طرد: اكتب، ثم عبّئ، ثم اكتب العنوان، ثم انقل، ثم سلّم</li></ul>",
+        "key": "قسّم المشكلة الكبيرة إلى طبقات."
+      },
+      {
+        "title": "الطبقات السبع في نظرة سريعة",
+        "body": "<ul><li><b>7 التطبيق (Application):</b> خدمات تستخدمها تطبيقات المستخدم (HTTP وَ DNS وَ SMTP). الوحدة: بيانات</li><li><b>6 العرض (Presentation):</b> التنسيق والضغط والتشفير (JPEG وَ UTF-8 وَ *TLS). الوحدة: بيانات</li><li><b>5 الجلسة (Session):</b> فتح المحادثة وإدارتها وإغلاقها (جلسة تسجيل الدخول، مكالمة فيديو). الوحدة: بيانات</li><li><b>4 النقل (Transport):</b> التسليم بين التطبيقات (TCP وَ UDP والمنافذ). الوحدة: مقطع / حزمة بيانات (Datagram)</li><li><b>3 الشبكة (Network):</b> إيجاد مسار بين الشبكات (IP، الموجّه). الوحدة: حزمة (Packet)</li><li><b>2 ربط البيانات (Data Link):</b> التسليم داخل الشبكة المحلية (MAC، المحوّل، Ethernet). الوحدة: إطار (Frame)</li><li><b>1 المادية (Physical):</b> إرسال الإشارات (الكابلات وموجات الراديو). الوحدة: بتات</li></ul><p><em>*TLS = أمان طبقة النقل (موضعه تقريبي).</em></p>",
+        "key": "سبع طبقات، ولكل منها وظيفة واحدة."
+      },
+      {
+        "title": "الطبقات العليا: 7 و 6 و 5",
+        "body": "<ul><li><b>7 التطبيق:</b> حيث تلتقي التطبيقات بالشبكة. يطلب متصفحك صفحة ويب، ويرسل تطبيق البريد رسالة. (الطبقة ليست التطبيق نفسه)</li><li><b>6 العرض:</b> «المترجم». يضمن أن يقرأ الطرفان البيانات بالطريقة نفسها: ترميز النصوص مثل UTF-8، وصور JPEG، والضغط والتشفير</li><li><b>5 الجلسة:</b> «منظّم الاجتماع». تبدأ المحادثة وتحافظ عليها وتنهيها، فلا يختلط تنزيلك أو مكالمة الفيديو بغيرهما</li></ul>",
+        "key": "تتعامل هذه الطبقات مع المعنى: ما الذي يُقال."
+      },
+      {
+        "title": "الطبقات الدنيا: 4 و 3 و 2 و 1",
+        "body": "<ul><li><b>4 النقل:</b> يقسّم البيانات إلى أجزاء ويستخدم أرقام المنافذ للوصول إلى التطبيق الصحيح</li><li><b>3 الشبكة:</b> يضيف عنواني IP للمصدر والوجهة؛ وتختار الموجّهات المسار</li><li><b>2 ربط البيانات:</b> يضيف عنواني MAC للمصدر والوجهة؛ ويسلّم المحوّل الإطار إلى الجهاز التالي. تتغير عناوين MAC عند كل قفزة، بينما تبقى عناوين IP عادةً كما هي من الطرف إلى الطرف (وتترجمها الموجّهات المنزلية)</li><li><b>1 المادية:</b> تحوّل البتات إلى كهرباء أو ضوء أو إشارات راديو</li></ul>",
+        "key": "تتعامل هذه الطبقات مع التوصيل: كيف تصل البيانات."
+      },
+      {
+        "title": "التغليف (Encapsulation): تغيّر شكل البيانات",
+        "body": "<ul><li><b>الطبقات 7–5:</b> رسالتك بعد تنسيقها وتشفيرها ← بيانات</li><li><b>الطبقة 4:</b> تُضاف ترويسة TCP (أرقام المنافذ والترتيب) ← مقطع (Segment)</li><li><b>الطبقة 3:</b> تُضاف ترويسة IP (عنوانا المصدر والوجهة) ← حزمة (Packet)</li><li><b>الطبقة 2:</b> تُضاف ترويسة MAC وذيل فحص الأخطاء (FCS) ← إطار (Frame)</li><li><b>الطبقة 1:</b> تُحوَّل إلى إشارات ← بتات</li></ul><p>يتحرك المرسِل من الأعلى إلى الأسفل. ويعكس المستقبِل العملية (فك التغليف) صعودًا من الطبقة 1 إلى 7. كمظاريف داخل مظاريف.</p>",
+        "key": "المرسِل ينزل عبر الطبقات، والمستقبِل يصعد عبرها."
+      },
+      {
+        "title": "ماذا يحدث عندما تفتح موقعًا؟",
+        "body": "<ol><li><b>DNS (نظام أسماء النطاقات):</b> «ما عنوان IP للموقع example.com؟»</li><li><b>مصافحة TCP:</b> SYN (مزامنة) ← SYN-ACK (مزامنة وإقرار) ← ACK (إقرار). يُفتح الاتصال</li><li><b>TLS:</b> يعرض الخادم شهادته الرقمية ويتفق الطرفان على مفاتيح التشفير</li><li><b>HTTPS (بروتوكول نقل النص التشعبي الآمن):</b> يطلب المتصفح الصفحة ويرد الخادم</li><li><b>في الأسفل:</b> تنزل كل رسالة عبر الطبقات، وتمر عبر الموجّهات، ثم تصعد من جديد</li></ol>",
+        "key": "نقرة واحدة = بروتوكولات كثيرة تعمل معًا."
+      },
+      {
+        "title": "البروتوكولات: نقل البيانات وإيجادها",
+        "body": "<ul><li><b>TCP (بروتوكول التحكم في النقل):</b> تسليم موثوق ومرتّب للويب والبريد والملفات</li><li><b>UDP (بروتوكول بيانات المستخدم):</b> سريع دون ضمان التسليم؛ للفيديو المباشر والألعاب</li><li><b>DNS (نظام أسماء النطاقات):</b> يحوّل الأسماء إلى عناوين IP. المنفذ 53</li><li><b>DHCP (بروتوكول التهيئة الديناميكية للمضيف):</b> يمنح جهازك عنوان IP تلقائيًا. المنفذان 67/68</li><li><b>ARP (بروتوكول تحليل العناوين):</b> يجد عنوان MAC المقابل لعنوان IP محلي</li><li><b>ICMP (بروتوكول رسائل التحكم في الإنترنت):</b> رسائل الأخطاء واختبارات «ping»</li></ul>",
+        "key": "TCP كالبريد المسجّل، وUDP كالبث المباشر."
+      },
+      {
+        "title": "البروتوكولات: خدمات نستخدمها يوميًا",
+        "body": "<ul><li><b>HTTP / HTTPS:</b> صفحات الويب (عادية / مشفّرة). المنفذان 80 / 443</li><li><b>SMTP (بروتوكول نقل البريد البسيط):</b> إرسال البريد. المنفذان 25 و 587</li><li><b>IMAP (بروتوكول الوصول إلى رسائل الإنترنت):</b> قراءة البريد مع مزامنته على كل الأجهزة. المنفذ 993</li><li><b>POP3 (الإصدار الثالث من بروتوكول مكتب البريد):</b> تنزيل البريد إلى جهاز واحد. المنفذ 995</li><li><b>FTP (بروتوكول نقل الملفات):</b> نقل الملفات دون تشفير. المنفذ 21</li><li><b>SSH / SFTP (الصدفة الآمنة / نقل الملفات عبر SSH):</b> تحكّم عن بُعد ونقل ملفات بأمان. المنفذ 22</li><li><b>Telnet:</b> تحكّم قديم عن بُعد دون تشفير. المنفذ 23</li><li><b>RDP (بروتوكول سطح المكتب البعيد):</b> سطح مكتب ويندوز عن بُعد. المنفذ 3389</li></ul>",
+        "key": "فضّل الخيار الآمن: SSH بدل Telnet، وSFTP بدل FTP."
+      },
+      {
+        "title": "الهجمات طبقةً بطبقة",
+        "body": "<ul><li><b>7 التطبيق — انتحال DNS:</b> إجابة كاذبة تقودك إلى خادم مزيف</li><li><b>6 العرض — إزالة تشفير SSL (SSL stripping)*:</b> يُدفع الاتصال إلى HTTP غير المشفّر</li><li><b>5 الجلسة — اختطاف الجلسة:</b> معرّف جلسة مسروق يتيح للمهاجم التصرف باسمك</li><li><b>4 النقل — إغراق SYN:</b> اتصالات نصف مفتوحة كثيرة تستنزف الخادم</li><li><b>3 الشبكة — انتحال IP:</b> عنوان مصدر مزوّر يخفي هوية المرسِل</li><li><b>2 ربط البيانات — انتحال ARP:</b> تُحوَّل الحركة المحلية عبر المهاجم</li><li><b>1 المادية — التنصّت على الكابلات والتشويش:</b> تُعترض الإشارات أو تُحجب</li></ul><p><em>*تصنيف الطبقات تقريبي: كثير من الهجمات يعبر عدة طبقات. انتحال ARP إحدى طرق تنفيذ هجوم الرجل في المنتصف.</em></p>",
+        "key": "اعرف الطبقة، ثم اختر الدفاع."
+      },
+      {
+        "title": "الدفاع المتعمّق: احمِ كل طبقة",
+        "body": "<ul><li><b>7 التطبيق:</b> DNSSEC (امتدادات أمان DNS)، وجدار حماية تطبيقات الويب (WAF)</li><li><b>6 العرض:</b> HSTS (أمان النقل الصارم عبر HTTP) الذي يفرض HTTPS</li><li><b>5 الجلسة:</b> مهلة انتهاء الجلسة، وتسجيل الخروج، وملفات تعريف الارتباط الآمنة</li><li><b>4 النقل:</b> قواعد جدار الحماية على المنافذ، وSYN cookies</li><li><b>3 الشبكة:</b> تصفية الحزم، وVPN (الشبكة الخاصة الافتراضية)، وتجزئة الشبكة</li><li><b>2 ربط البيانات:</b> أمان منافذ المحوّل، وفحص ARP، وشبكة واي فاي منفصلة للضيوف</li><li><b>1 المادية:</b> غرف خوادم وخزائن مقفلة</li></ul><p>وأيضًا: أنظمة IDS / IPS (الكشف عن التسلل / منعه) تنبّه إلى الهجمات أو تحظرها.</p>",
+        "key": "لا يكفي ضابط واحد."
+      },
+      {
+        "title": "أمان الويب: عندما يكون الموقع هو الهدف",
+        "body": "<ul><li><b>حقن SQL (لغة الاستعلام الهيكلية):</b> يُعامَل النص المكتوب في نموذج على أنه أمر لقاعدة البيانات فتنكشف السجلات</li><li><b>XSS (البرمجة النصية عبر المواقع):</b> سكربت خبيث مزروع في صفحة يعمل في متصفحات الزوار الآخرين</li><li><b>ملفات تعريف الارتباط والجلسات:</b> بعد تسجيل الدخول يثبت ملف الجلسة أنك أنت. وإذا سُرق فلا حاجة إلى كلمة المرور</li><li><b>دفاعات المطوّرين:</b> التحقق من المدخلات، واستخدام الاستعلامات المهيّأة (parameterized)، وترميز المخرجات، وحماية ملفات الارتباط</li><li><b>عادات المستخدم:</b> سجّل الخروج على الأجهزة المشتركة وحدّث المتصفح</li></ul>",
+        "key": "لا تثق أبدًا بمدخلات المستخدم."
+      },
+      {
+        "title": "أمان الأجهزة: مستوى أعلى",
+        "body": "<ul><li><b>أقل الصلاحيات (Least privilege):</b> اعمل يوميًا بحساب عادي ليحصل البرنامج الخبيث على قوة أقل</li><li><b>سطح الهجوم (Attack surface):</b> كل تطبيق أو منفذ مفتوح أو خدمة إضافية هو باب آخر. عطّل ما لا تستخدمه</li><li><b>الإقلاع الآمن (Secure Boot):</b> لا يبدأ الجهاز إلا ببرامج موثوقة وموقّعة</li><li><b>EDR (الكشف عن التهديدات في الأجهزة الطرفية والاستجابة لها):</b> يراقب السلوك وليس ملفات البرمجيات الخبيثة المعروفة فقط</li><li><b>MDM (إدارة الأجهزة المحمولة):</b> تستطيع المؤسسة فرض الإعدادات ومسح هاتف مفقود</li><li><b>انعدام الثقة (Zero Trust):</b> «لا تثق أبدًا، تحقق دائمًا»، حتى داخل الشبكة</li></ul>",
+        "key": "قلّل الأبواب، ثم راقب ما تبقّى منها."
+      },
+      {
+        "title": "النشاط: المحقق الشبكي (Network Detective)",
+        "body": "<p>في مجموعات من 3–4 أشخاص، على الورق ودون أدوات:</p><ol><li>رتّب رحلة البيانات بحسب ترتيب الطبقات الصحيح</li><li>حقّق في بطاقات الحوادث: الطبقة والهجوم والدليل</li><li>اقترح دفاعًا لكل حادثة</li></ol>",
+        "key": "ثم أكمل ورقة عمل «المحقق الشبكي»."
+      }
+    ]
+  }
+}

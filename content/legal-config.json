@@ -74,6 +74,15 @@
       "status": "unverified",
       "license": "Not specified",
       "modified": false
+    },
+    {
+      "path": "assets/pdfs/session-6.pdf",
+      "title": "Session 6 — Device, Network & Web Security (slide deck)",
+      "author": "Hadeel Elshaib",
+      "organization": "PDC",
+      "status": "unverified",
+      "license": "Not specified",
+      "modified": false
     }
   ]
 }

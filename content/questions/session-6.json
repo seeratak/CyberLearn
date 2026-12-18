@@ -1,0 +1,554 @@
+{
+  "lesson": "session-6",
+  "questions": [
+    {
+      "id": "h1",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 1 — The Data Journey. You send a message from a web app. Number the steps from 1 to 5 in the order they happen:<br>• Converted into signals on the cable or Wi-Fi<br>• IP (Internet Protocol) addresses are added<br>• You write the message and it is encrypted<br>• MAC (Media Access Control) addresses are added<br>• TCP (Transmission Control Protocol) adds port numbers<br>Write the steps in the correct order, from 1 to 5.",
+        "hint": "The message is created first and the signals are sent last. Think of encapsulation going down the layers.",
+        "answer": "1) You write the message and it is encrypted. 2) TCP adds port numbers. 3) IP addresses are added. 4) MAC addresses are added. 5) It is converted into signals on the cable or Wi-Fi. (In the order the steps are listed, from top to bottom: 5, 3, 1, 4, 2.)"
+      },
+      "ar": {
+        "q": "الجزء 1 — رحلة البيانات. ترسل رسالة من تطبيق ويب. رتّب الخطوات من 1 إلى 5 بحسب ترتيب حدوثها:<br>• تحويلها إلى إشارات على الكابل أو شبكة الواي فاي<br>• إضافة عناوين IP (بروتوكول الإنترنت)<br>• كتابة الرسالة وتشفيرها<br>• إضافة عناوين MAC (التحكم في الوصول إلى الوسط)<br>• إضافة أرقام المنافذ بواسطة TCP (بروتوكول التحكم في النقل)<br>اكتب الخطوات بالترتيب الصحيح من 1 إلى 5.",
+        "hint": "تُكتب الرسالة أولًا وتُرسَل الإشارات أخيرًا. تذكّر التغليف وهو ينزل عبر الطبقات.",
+        "answer": "1) كتابة الرسالة وتشفيرها. 2) إضافة أرقام المنافذ بواسطة TCP. 3) إضافة عناوين IP. 4) إضافة عناوين MAC. 5) تحويلها إلى إشارات على الكابل أو الواي فاي. (بحسب ترتيب الخطوات في القائمة من الأعلى إلى الأسفل: 5 ثم 3 ثم 1 ثم 4 ثم 2.)"
+      }
+    },
+    {
+      "id": "h2",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 2 — Incident Card 1. At a café, a laptop suddenly learns that the router has a new MAC address: the same as a stranger's laptop. Write the OSI (Open Systems Interconnection) layer, the likely attack and one defense.",
+        "hint": "Ask yourself what is being attacked: the signal, the address, the connection, the session or the name.",
+        "answer": "Layer 2 (Data Link). Attack: ARP (Address Resolution Protocol) spoofing. Defense: ARP inspection, or a VPN (Virtual Private Network) to protect the traffic."
+      },
+      "ar": {
+        "q": "الجزء 2 — بطاقة الحادث 1. في مقهى، يكتشف حاسوب محمول فجأة أن للموجّه (الراوتر) عنوان MAC جديدًا، وهو نفسه عنوان حاسوب شخص غريب. اكتب طبقة OSI (ربط الأنظمة المفتوحة)، والهجوم المحتمل، ودفاعًا واحدًا.",
+        "hint": "اسأل نفسك: ما الذي يتعرض للهجوم؟ الإشارة أم العنوان أم الاتصال أم الجلسة أم الاسم.",
+        "answer": "الطبقة 2 (ربط البيانات). الهجوم: انتحال ARP (بروتوكول تحليل العناوين). الدفاع: فحص ARP، أو استخدام VPN (شبكة خاصة افتراضية) لحماية الحركة."
+      }
+    },
+    {
+      "id": "h3",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 2 — Incident Card 2. A shop's web server receives thousands of connection requests that are never completed. Customers cannot enter. Write the OSI (Open Systems Interconnection) layer, the likely attack and one defense.",
+        "hint": "Ask yourself what is being attacked: the signal, the address, the connection, the session or the name.",
+        "answer": "Layer 4 (Transport). Attack: SYN (synchronize) flood. Defense: SYN cookies, firewall rate limits."
+      },
+      "ar": {
+        "q": "الجزء 2 — بطاقة الحادث 2. يتلقى خادم الويب في أحد المتاجر آلاف طلبات الاتصال التي لا تكتمل أبدًا، فلا يستطيع العملاء الدخول. اكتب طبقة OSI (ربط الأنظمة المفتوحة)، والهجوم المحتمل، ودفاعًا واحدًا.",
+        "hint": "اسأل نفسك: ما الذي يتعرض للهجوم؟ الإشارة أم العنوان أم الاتصال أم الجلسة أم الاسم.",
+        "answer": "الطبقة 4 (النقل). الهجوم: إغراق SYN (هجوم طلبات المزامنة). الدفاع: SYN cookies وتحديد معدل الطلبات في جدار الحماية."
+      }
+    },
+    {
+      "id": "h4",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 2 — Incident Card 3. A user types the correct website name but arrives at a fake copy, because the name was translated to the wrong IP address. Write the OSI (Open Systems Interconnection) layer, the likely attack and one defense.",
+        "hint": "Ask yourself what is being attacked: the signal, the address, the connection, the session or the name.",
+        "answer": "Layer 7 (Application). Attack: DNS (Domain Name System) spoofing. Defense: DNSSEC (DNS Security Extensions), and check certificate warnings."
+      },
+      "ar": {
+        "q": "الجزء 2 — بطاقة الحادث 3. يكتب مستخدم اسم الموقع الصحيح لكنه يصل إلى نسخة مزيفة، لأن الاسم تُرجم إلى عنوان IP خاطئ. اكتب طبقة OSI (ربط الأنظمة المفتوحة)، والهجوم المحتمل، ودفاعًا واحدًا.",
+        "hint": "اسأل نفسك: ما الذي يتعرض للهجوم؟ الإشارة أم العنوان أم الاتصال أم الجلسة أم الاسم.",
+        "answer": "الطبقة 7 (التطبيق). الهجوم: انتحال DNS (نظام أسماء النطاقات). الدفاع: DNSSEC (امتدادات أمان DNS)، والانتباه إلى تحذيرات الشهادات."
+      }
+    },
+    {
+      "id": "h5",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 2 — Incident Card 4. A student does not log out. Someone copies the session cookie and enters the account without the password. Write the OSI (Open Systems Interconnection) layer, the likely attack and one defense.",
+        "hint": "Ask yourself what is being attacked: the signal, the address, the connection, the session or the name.",
+        "answer": "Layer 5 (Session). Attack: session hijacking. Defense: log out, session timeout, secure cookies."
+      },
+      "ar": {
+        "q": "الجزء 2 — بطاقة الحادث 4. طالب لا يسجّل الخروج. ينسخ شخص ما ملف تعريف ارتباط الجلسة (session cookie) ويدخل الحساب دون كلمة المرور. اكتب طبقة OSI (ربط الأنظمة المفتوحة)، والهجوم المحتمل، ودفاعًا واحدًا.",
+        "hint": "اسأل نفسك: ما الذي يتعرض للهجوم؟ الإشارة أم العنوان أم الاتصال أم الجلسة أم الاسم.",
+        "answer": "الطبقة 5 (الجلسة). الهجوم: اختطاف الجلسة. الدفاع: تسجيل الخروج، ومهلة انتهاء الجلسة، وملفات تعريف الارتباط الآمنة."
+      }
+    },
+    {
+      "id": "h6",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 2 — Incident Card 5. All users near one room lose Wi-Fi because a device is flooding the radio channel with noise. Write the OSI (Open Systems Interconnection) layer, the likely attack and one defense.",
+        "hint": "Ask yourself what is being attacked: the signal, the address, the connection, the session or the name.",
+        "answer": "Layer 1 (Physical). Attack: jamming. Defense: locate and remove the source; use a wired connection meanwhile."
+      },
+      "ar": {
+        "q": "الجزء 2 — بطاقة الحادث 5. يفقد جميع المستخدمين قرب إحدى القاعات شبكة الواي فاي لأن جهازًا يغمر قناة الراديو بالضجيج. اكتب طبقة OSI (ربط الأنظمة المفتوحة)، والهجوم المحتمل، ودفاعًا واحدًا.",
+        "hint": "اسأل نفسك: ما الذي يتعرض للهجوم؟ الإشارة أم العنوان أم الاتصال أم الجلسة أم الاسم.",
+        "answer": "الطبقة 1 (المادية). الهجوم: التشويش (Jamming). الدفاع: تحديد مصدر التشويش وإزالته، واستخدام اتصال سلكي مؤقتًا."
+      }
+    },
+    {
+      "id": "h7",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Part 3 — Choose the Protocol. Write the best protocol for each need:<br>• Remotely manage a server securely<br>• Live video call where speed matters most<br>• Read the same email on phone and laptop<br>• Give a new device an IP address automatically",
+        "hint": "Use the two protocol tables from the lesson.",
+        "answer": "SSH (Secure Shell); UDP (User Datagram Protocol); IMAP (Internet Message Access Protocol); DHCP (Dynamic Host Configuration Protocol)."
+      },
+      "ar": {
+        "q": "الجزء 3 — اختر البروتوكول. اكتب أنسب بروتوكول لكل حاجة:<br>• إدارة خادم عن بُعد بأمان<br>• مكالمة فيديو مباشرة تكون فيها السرعة هي الأهم<br>• قراءة البريد نفسه على الهاتف والحاسوب المحمول<br>• منح جهاز جديد عنوان IP تلقائيًا",
+        "hint": "استعن بجدولي البروتوكولات في الدرس.",
+        "answer": "SSH (الصدفة الآمنة)؛ UDP (بروتوكول بيانات المستخدم)؛ IMAP (بروتوكول الوصول إلى رسائل الإنترنت)؛ DHCP (بروتوكول التهيئة الديناميكية للمضيف)."
+      }
+    },
+    {
+      "id": "h8",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Data Link",
+          "Network",
+          "Transport",
+          "Session"
+        ],
+        "ar": [
+          "ربط البيانات",
+          "الشبكة",
+          "النقل",
+          "الجلسة"
+        ]
+      },
+      "correct": 1,
+      "homework": true,
+      "en": {
+        "q": "Exit quiz 1. Which layer do routers mainly work at?",
+        "hint": "Routers choose the path between networks.",
+        "answer": "B. Network. Routers choose the path between networks using IP addresses."
+      },
+      "ar": {
+        "q": "اختبار الخروج 1. في أي طبقة تعمل الموجّهات (الراوترات) أساسًا؟",
+        "hint": "تختار الموجّهات المسار بين الشبكات.",
+        "answer": "ب. الشبكة. يختار الموجّه المسار بين الشبكات باستخدام عناوين IP."
+      }
+    },
+    {
+      "id": "h9",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Packet",
+          "Segment",
+          "Frame",
+          "Bit"
+        ],
+        "ar": [
+          "حزمة (Packet)",
+          "مقطع (Segment)",
+          "إطار (Frame)",
+          "بت (Bit)"
+        ]
+      },
+      "correct": 2,
+      "homework": true,
+      "en": {
+        "q": "Exit quiz 2. What is the data unit at layer 2?",
+        "hint": "Layer 2 adds MAC addresses.",
+        "answer": "C. Frame."
+      },
+      "ar": {
+        "q": "اختبار الخروج 2. ما وحدة البيانات في الطبقة 2؟",
+        "hint": "تضيف الطبقة 2 عناوين MAC.",
+        "answer": "ج. الإطار (Frame)."
+      }
+    },
+    {
+      "id": "h10",
+      "type": "choice",
+      "options": {
+        "en": [
+          "DHCP",
+          "ARP",
+          "DNS",
+          "SMTP"
+        ],
+        "ar": [
+          "DHCP",
+          "ARP",
+          "DNS",
+          "SMTP"
+        ]
+      },
+      "correct": 2,
+      "homework": true,
+      "en": {
+        "q": "Exit quiz 3. Which protocol turns a website name into an IP address?",
+        "hint": "It works like a phone book for names.",
+        "answer": "C. DNS (Domain Name System)."
+      },
+      "ar": {
+        "q": "اختبار الخروج 3. أي بروتوكول يحوّل اسم الموقع إلى عنوان IP؟",
+        "hint": "يعمل كدليل هاتف للأسماء.",
+        "answer": "ج. DNS (نظام أسماء النطاقات)."
+      }
+    },
+    {
+      "id": "h11",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Guarantees delivery",
+          "Faster, with no delivery guarantee",
+          "Encrypts data",
+          "Sends email only"
+        ],
+        "ar": [
+          "يضمن التسليم",
+          "أسرع ولا يضمن التسليم",
+          "يشفّر البيانات",
+          "يرسل البريد الإلكتروني فقط"
+        ]
+      },
+      "correct": 1,
+      "homework": true,
+      "en": {
+        "q": "Exit quiz 4. Which is true about UDP (User Datagram Protocol)?",
+        "hint": "Compare it with registered mail (TCP) and a live broadcast.",
+        "answer": "B. UDP is faster and gives no delivery guarantee."
+      },
+      "ar": {
+        "q": "اختبار الخروج 4. أي عبارة صحيحة عن UDP (بروتوكول بيانات المستخدم)؟",
+        "hint": "قارنه بالبريد المسجّل (TCP) وبالبث المباشر.",
+        "answer": "ب. UDP أسرع ولا يضمن التسليم."
+      }
+    },
+    {
+      "id": "h12",
+      "type": "choice",
+      "options": {
+        "en": [
+          "XSS",
+          "SYN flood",
+          "SQL injection",
+          "ARP spoofing"
+        ],
+        "ar": [
+          "XSS",
+          "إغراق SYN",
+          "حقن SQL",
+          "انتحال ARP"
+        ]
+      },
+      "correct": 2,
+      "homework": true,
+      "en": {
+        "q": "Exit quiz 5. Text in a login form that changes a database command is:",
+        "hint": "Text typed into a form is treated as a command.",
+        "answer": "C. SQL injection."
+      },
+      "ar": {
+        "q": "اختبار الخروج 5. النص الموجود في نموذج تسجيل الدخول والذي يغيّر أمرًا في قاعدة البيانات هو:",
+        "hint": "يُعامَل النص المكتوب في النموذج على أنه أمر.",
+        "answer": "ج. حقن SQL."
+      }
+    },
+    {
+      "id": "h13",
+      "type": "open",
+      "homework": true,
+      "en": {
+        "q": "Scenario: A company has one Wi-Fi network for staff, guests and servers. Give two improvements and explain why.",
+        "hint": "Think about who should be able to reach the servers.",
+        "answer": "Separate the networks (segmentation) so a guest cannot reach the servers, and add firewall rules between them using least privilege. Other justified answers are accepted."
+      },
+      "ar": {
+        "q": "سيناريو: لدى شركة شبكة واي فاي واحدة للموظفين والضيوف والخوادم. اذكر تحسينين واشرح السبب.",
+        "hint": "فكّر فيمن ينبغي أن يصل إلى الخوادم.",
+        "answer": "فصل الشبكات (تجزئة الشبكة) حتى لا يتمكن الضيف من الوصول إلى الخوادم، وإضافة قواعد جدار حماية بينها بمبدأ أقل الصلاحيات. تُقبل إجابات أخرى مبررة."
+      }
+    },
+    {
+      "id": "p1",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Switch",
+          "Router",
+          "Port",
+          "Protocol"
+        ],
+        "ar": [
+          "المحوّل (Switch)",
+          "الموجّه (Router)",
+          "المنفذ (Port)",
+          "البروتوكول (Protocol)"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Which device connects different networks, for example your home network to the internet?",
+        "hint": "A switch stays inside one local network.",
+        "answer": "The router."
+      },
+      "ar": {
+        "q": "أي جهاز يربط شبكات مختلفة، مثل شبكة منزلك بالإنترنت؟",
+        "hint": "المحوّل (السويتش) يبقى داخل شبكة محلية واحدة.",
+        "answer": "الموجّه (الراوتر)."
+      }
+    },
+    {
+      "id": "p2",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Directs data to the right service on a device",
+          "Identifies the manufacturer of a network card",
+          "Connects devices inside one local network",
+          "Translates names into IP addresses"
+        ],
+        "ar": [
+          "يوجّه البيانات إلى الخدمة الصحيحة على الجهاز",
+          "يحدد الشركة المصنّعة لبطاقة الشبكة",
+          "يربط الأجهزة داخل شبكة محلية واحدة",
+          "يحوّل الأسماء إلى عناوين IP"
+        ]
+      },
+      "correct": 0,
+      "required": true,
+      "en": {
+        "q": "“IP finds the building; the port finds the flat.” What does a port do?",
+        "hint": "It is like a flat number in a building.",
+        "answer": "A port is a number that directs data to the right service on a device."
+      },
+      "ar": {
+        "q": "«عنوان IP يجد المبنى، والمنفذ يجد الشقة.» ماذا يفعل المنفذ (Port)؟",
+        "hint": "هو كرقم الشقة في المبنى.",
+        "answer": "المنفذ رقم يوجّه البيانات إلى الخدمة الصحيحة على الجهاز."
+      }
+    },
+    {
+      "id": "p3",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Layer 7, Application",
+          "Layer 6, Presentation",
+          "Layer 5, Session",
+          "Layer 4, Transport"
+        ],
+        "ar": [
+          "الطبقة 7، التطبيق",
+          "الطبقة 6، العرض",
+          "الطبقة 5، الجلسة",
+          "الطبقة 4، النقل"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Which OSI layer formats, compresses and encrypts data (the “translator”)?",
+        "hint": "It makes sure both sides read data the same way.",
+        "answer": "Layer 6, Presentation."
+      },
+      "ar": {
+        "q": "أي طبقة في OSI تنسّق البيانات وتضغطها وتشفّرها («المترجم»)؟",
+        "hint": "تضمن أن يقرأ الطرفان البيانات بالطريقة نفسها.",
+        "answer": "الطبقة 6، العرض (Presentation)."
+      }
+    },
+    {
+      "id": "p4",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Layer 1, Physical",
+          "Layer 2, Data Link",
+          "Layer 3, Network",
+          "Layer 4, Transport"
+        ],
+        "ar": [
+          "الطبقة 1، المادية",
+          "الطبقة 2، ربط البيانات",
+          "الطبقة 3، الشبكة",
+          "الطبقة 4، النقل"
+        ]
+      },
+      "correct": 1,
+      "required": true,
+      "en": {
+        "q": "Which layer adds the source and destination MAC addresses?",
+        "hint": "A switch delivers its frames.",
+        "answer": "Layer 2, Data Link."
+      },
+      "ar": {
+        "q": "أي طبقة تضيف عنواني MAC للمصدر والوجهة؟",
+        "hint": "يسلّم المحوّل إطاراتها.",
+        "answer": "الطبقة 2، ربط البيانات (Data Link)."
+      }
+    },
+    {
+      "id": "p5",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Bit",
+          "Frame",
+          "Packet",
+          "Segment"
+        ],
+        "ar": [
+          "بت (Bit)",
+          "إطار (Frame)",
+          "حزمة (Packet)",
+          "مقطع (Segment)"
+        ]
+      },
+      "correct": 2,
+      "en": {
+        "q": "What is the data unit at layer 3 (Network)?",
+        "hint": "It carries the IP header.",
+        "answer": "The packet."
+      },
+      "ar": {
+        "q": "ما وحدة البيانات في الطبقة 3 (الشبكة)؟",
+        "hint": "تحمل ترويسة IP.",
+        "answer": "الحزمة (Packet)."
+      }
+    },
+    {
+      "id": "p6",
+      "type": "choice",
+      "options": {
+        "en": [
+          "SYN → SYN-ACK → ACK",
+          "ACK → SYN → SYN-ACK",
+          "SYN-ACK → SYN → ACK",
+          "SYN → ACK → SYN-ACK"
+        ],
+        "ar": [
+          "SYN ← SYN-ACK ← ACK",
+          "ACK ← SYN ← SYN-ACK",
+          "SYN-ACK ← SYN ← ACK",
+          "SYN ← ACK ← SYN-ACK"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "When your browser opens a website, which is the correct order of the TCP handshake?",
+        "hint": "The client starts, the server answers, the client confirms.",
+        "answer": "SYN → SYN-ACK → ACK."
+      },
+      "ar": {
+        "q": "عندما يفتح متصفحك موقعًا، ما الترتيب الصحيح لمصافحة TCP؟",
+        "hint": "يبدأ العميل ويرد الخادم ثم يؤكد العميل.",
+        "answer": "SYN ← SYN-ACK ← ACK."
+      }
+    },
+    {
+      "id": "p7",
+      "type": "choice",
+      "options": {
+        "en": [
+          "SSL stripping",
+          "SYN flood",
+          "IP spoofing",
+          "Session hijacking"
+        ],
+        "ar": [
+          "إزالة تشفير SSL (SSL stripping)",
+          "إغراق SYN",
+          "انتحال IP",
+          "اختطاف الجلسة"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which attack pushes a secure connection down to unencrypted HTTP?",
+        "hint": "The connection loses its encryption.",
+        "answer": "SSL stripping (its layer mapping is approximate; it is usually shown at layer 6)."
+      },
+      "ar": {
+        "q": "أي هجوم يدفع اتصالًا آمنًا إلى HTTP غير مشفّر؟",
+        "hint": "يفقد الاتصال تشفيره.",
+        "answer": "إزالة تشفير SSL (SSL stripping). وتصنيف طبقته تقريبي، ويُعرض عادةً في الطبقة 6."
+      }
+    },
+    {
+      "id": "p8",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Zero Trust",
+          "Secure Boot",
+          "MDM",
+          "Least privilege"
+        ],
+        "ar": [
+          "انعدام الثقة (Zero Trust)",
+          "الإقلاع الآمن (Secure Boot)",
+          "إدارة الأجهزة المحمولة (MDM)",
+          "أقل الصلاحيات (Least privilege)"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which security idea says “never trust, always verify”, even inside the network?",
+        "hint": "It assumes nobody is trusted by default.",
+        "answer": "Zero Trust."
+      },
+      "ar": {
+        "q": "أي فكرة أمنية تقول «لا تثق أبدًا، تحقق دائمًا» حتى داخل الشبكة؟",
+        "hint": "تفترض أنه لا أحد موثوق افتراضيًا.",
+        "answer": "انعدام الثقة (Zero Trust)."
+      }
+    },
+    {
+      "id": "p9",
+      "type": "choice",
+      "options": {
+        "en": [
+          "Validate input and use parameterized queries",
+          "Accept any text typed in forms",
+          "Turn off HTTPS",
+          "Share the session cookie"
+        ],
+        "ar": [
+          "التحقق من المدخلات واستخدام الاستعلامات المهيّأة",
+          "قبول أي نص يُكتب في النماذج",
+          "إيقاف HTTPS",
+          "مشاركة ملف تعريف ارتباط الجلسة"
+        ]
+      },
+      "correct": 0,
+      "en": {
+        "q": "Which developer defense helps protect a website from SQL injection?",
+        "hint": "The key idea is “never trust user input”.",
+        "answer": "Validate input and use parameterized queries."
+      },
+      "ar": {
+        "q": "أي دفاع يطبّقه المطوّر يحمي الموقع من حقن SQL؟",
+        "hint": "الفكرة الأساسية: «لا تثق أبدًا بمدخلات المستخدم».",
+        "answer": "التحقق من المدخلات واستخدام الاستعلامات المهيّأة (parameterized queries)."
+      }
+    },
+    {
+      "id": "p10",
+      "type": "open",
+      "en": {
+        "q": "Explain “defense in depth” in your own words and name two controls that protect different layers.",
+        "hint": "One control is never enough; think of locked rooms, firewalls and DNSSEC.",
+        "answer": "Defense in depth means protecting every layer, because no single control is enough. Examples: locked server rooms and cabinets (layer 1), firewall rules on ports or SYN cookies (layer 4), VPN or network segmentation (layer 3), DNSSEC or a WAF (layer 7). IDS / IPS can also alert on or block attacks."
+      },
+      "ar": {
+        "q": "اشرح «الدفاع المتعمّق» (Defense in depth) بأسلوبك، واذكر ضابطين يحميان طبقتين مختلفتين.",
+        "hint": "لا يكفي ضابط واحد؛ فكّر في الغرف المقفلة وجدران الحماية وDNSSEC.",
+        "answer": "الدفاع المتعمّق يعني حماية كل طبقة، لأن ضابطًا واحدًا لا يكفي. أمثلة: غرف الخوادم والخزائن المقفلة (الطبقة 1)، وقواعد جدار الحماية على المنافذ أو SYN cookies (الطبقة 4)، وVPN أو تجزئة الشبكة (الطبقة 3)، وDNSSEC أو جدار حماية تطبيقات الويب WAF (الطبقة 7). ويمكن لأنظمة IDS / IPS أيضًا أن تنبّه إلى الهجمات أو تحظرها."
+      }
+    }
+  ]
+}
